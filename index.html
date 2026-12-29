@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+  <title>Kobzar · Lithuania · Malamud · Shub · Levin — Family Heritage Tree (1649–2026)</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --bg-grid: rgba(148, 163, 184, 0.08);
+      --surface: #151f32;
+      --surface-2: #1e2b44;
+      --surface-glass: rgba(21, 31, 50, 0.93);
+      --border: #2d3f5e;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --gold: #f59e0b;
+      --line: #52637a;
+      --line-hi: #f59e0b;
+      --c-kobzar: #f59e0b;
+      --c-lithuania: #10b981;
+      --c-malamud: #38bdf8;
+      --c-shub: #a78bfa;
+      --c-levin: #fb7185;
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.42);
+    }
+    body.light {
+      --bg: #f1f5f9;
+      --bg-grid: rgba(15, 23, 42, 0.07);
+      --surface: #ffffff;
+      --surface-2: #f8fafc;
+      --surface-glass: rgba(255, 255, 255, 0.94);
+      --border: #cbd5e1;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --gold: #d97706;
+      --line: #94a3b8;
+      --line-hi: #d97706;
+      --shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0; height: 100%;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg); color: var(--text); overflow: hidden;
+    }
+    .app { display: flex; flex-direction: column; height: 100dvh; width: 100vw; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 9px 12px; background: var(--surface); border-bottom: 1px solid var(--border);
+      z-index: 30; flex-shrink: 0;
+    }
+    .brand { display: flex; align-items: center; gap: 9px; min-width: 0; }
+    .brand-logo {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--gold), var(--c-shub));
+      display: flex; align-items: center; justify-content: center; font-size: 17px; flex-shrink: 0;
+    }
+    .brand-titles { min-width: 0; }
+    .brand-titles h1 { margin: 0; font-size: 14.5px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .brand-titles p { margin: 0; font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    .top-controls { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .lang-switch {
+      display: inline-flex; background: var(--bg); border: 1px solid var(--border);
+      border-radius: 9px; padding: 2px; gap: 2px;
+    }
+    .lang-btn {
+      cursor: pointer; border: none; background: transparent; color: var(--muted);
+      padding: 4px 7px; border-radius: 7px; font-size: 11.5px; font-weight: 800;
+    }
+    .lang-btn.active { background: var(--accent); color: #fff; }
+
+    .search-wrap { position: relative; width: 185px; }
+    .search-input {
+      width: 100%; padding: 6px 10px; border-radius: 9px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text); font-size: 12px; outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); }
+    .search-results {
+      position: absolute; top: calc(100% + 5px); right: 0; left: 0;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+      max-height: 260px; overflow-y: auto; box-shadow: var(--shadow); display: none; z-index: 65;
+    }
+    .search-results.open { display: block; }
+    .sr-item {
+      padding: 8px 10px; font-size: 12px; border-bottom: 1px solid var(--border);
+      cursor: pointer; display: flex; justify-content: space-between; gap: 6px;
+    }
+    .sr-item:hover { background: var(--surface-2); }
+
+    .btn {
+      cursor: pointer; border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+      padding: 6px 10px; border-radius: 9px; font-size: 12px; font-weight: 700;
+      display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+    }
+    .btn:hover { border-color: var(--accent); }
+    .btn-primary { background: linear-gradient(135deg, #0284c7, #2563eb); color: #fff; border-color: transparent; }
+
+    .subbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 6px 12px; background: var(--surface-2); border-bottom: 1px solid var(--border);
+      overflow-x: auto; flex-shrink: 0; z-index: 25;
+    }
+    .nav-tabs { display: flex; gap: 5px; }
+    .tab-btn {
+      cursor: pointer; border: 1px solid transparent; background: transparent; color: var(--muted);
+      padding: 5px 11px; border-radius: 8px; font-size: 12px; font-weight: 700; white-space: nowrap;
+    }
+    .tab-btn.active { background: var(--surface); color: var(--text); border-color: var(--border); }
+    .legend { display: flex; align-items: center; gap: 9px; font-size: 11px; white-space: nowrap; }
+    .leg-item { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; padding: 2px 6px; border-radius: 6px; }
+    .leg-item:hover { background: var(--surface); }
+    .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+
+    .workspace { flex: 1; position: relative; overflow: hidden; display: flex; }
+    .view-panel { display: none; width: 100%; height: 100%; overflow-y: auto; }
+    .view-panel.active { display: block; }
+
+    #view-visual.active {
+      display: block; overflow: hidden; position: relative;
+      background-color: var(--bg);
+      background-image: radial-gradient(circle, var(--bg-grid) 1.5px, transparent 1.5px);
+      background-size: 26px 26px;
+      touch-action: none; cursor: grab; user-select: none;
+    }
+    #view-visual.dragging { cursor: grabbing; }
+    #tree-stage { position: absolute; top: 0; left: 0; transform-origin: 0 0; direction: ltr; will-change: transform; }
+    #tree-svg { position: absolute; top: 0; left: 0; pointer-events: none; overflow: visible; }
+    .gen-band-bg {
+      position: absolute; left: 0; right: 0; height: 176px;
+      border-top: 1px dashed var(--border); pointer-events: none;
+    }
+    .gen-band-bg.alt { background: rgba(148, 163, 184, 0.035); }
+    .gen-band-label {
+      position: absolute; padding: 4px 10px; border-radius: 8px;
+      background: var(--surface-glass); border: 1px solid var(--border);
+      color: var(--muted); font-size: 11.5px; font-weight: 700; pointer-events: none; z-index: 2;
+    }
+    .union-ring {
+      position: absolute; width: 26px; height: 26px; margin-left: -13px; margin-top: -13px;
+      border-radius: 50%; background: var(--surface); border: 2px solid var(--gold);
+      display: flex; align-items: center; justify-content: center; font-size: 12px;
+      z-index: 4; box-shadow: 0 2px 8px rgba(0,0,0,0.35); pointer-events: none;
+    }
+    .union-ring.divorced { border-color: var(--muted); font-size: 11px; }
+    .node-card {
+      position: absolute; width: 206px; height: 120px; background: var(--surface);
+      border: 1.5px solid var(--border); border-radius: 14px; box-shadow: var(--shadow);
+      padding: 10px 11px 8px; display: flex; flex-direction: column; justify-content: space-between;
+      cursor: pointer; transition: box-shadow 0.18s, border-color 0.18s, opacity 0.2s; z-index: 5; overflow: hidden;
+    }
+    .node-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; }
+    .node-card.b-kobzar::before { background: var(--c-kobzar); }
+    .node-card.b-lithuania::before { background: var(--c-lithuania); }
+    .node-card.b-malamud::before { background: var(--c-malamud); }
+    .node-card.b-shub::before { background: var(--c-shub); }
+    .node-card.b-levin::before { background: var(--c-levin); }
+    .node-card:hover { border-color: var(--accent); z-index: 8; }
+    .node-card.is-me { border: 2px solid var(--gold); box-shadow: 0 0 0 4px rgba(245,158,11,0.22), var(--shadow); }
+    .node-card.selected { border: 2px solid var(--accent); box-shadow: 0 0 0 4px rgba(56,189,248,0.28), var(--shadow); z-index: 10; }
+    .node-card.dimmed { opacity: 0.26; }
+    .node-card.highlighted { border-color: var(--gold); box-shadow: 0 0 18px rgba(245,158,11,0.34); }
+
+    .nc-top { display: flex; align-items: center; gap: 9px; margin-top: 2px; }
+    .nc-avatar {
+      width: 45px; height: 45px; border-radius: 50%; object-fit: cover;
+      border: 2px solid var(--border); background: var(--surface-2); flex-shrink: 0;
+    }
+    .nc-titles { min-width: 0; flex: 1; }
+    .nc-name {
+      font-size: 12.6px; font-weight: 800; line-height: 1.22;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .nc-orig { font-size: 10.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 2px; }
+    .nc-bottom {
+      display: flex; align-items: center; justify-content: space-between; gap: 4px;
+      border-top: 1px solid var(--border); padding-top: 5px; font-size: 10.8px; color: var(--muted);
+    }
+    .nc-years { font-weight: 700; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .nc-badge {
+      font-size: 10px; padding: 1px 6px; border-radius: 99px;
+      background: var(--surface-2); border: 1px solid var(--border); color: var(--gold); font-weight: 700; white-space: nowrap;
+    }
+    .collapse-pill {
+      position: absolute; bottom: -11px; left: 50%; transform: translateX(-50%);
+      height: 21px; padding: 0 9px; border-radius: 99px;
+      background: var(--surface-2); border: 1.5px solid var(--border); color: var(--text);
+      font-size: 10.5px; font-weight: 800; cursor: pointer; z-index: 9;
+      display: inline-flex; align-items: center; gap: 3px; box-shadow: 0 2px 6px rgba(0,0,0,0.35);
+    }
+    .collapse-pill:hover { border-color: var(--accent); color: var(--accent); }
+    .collapse-pill.is-collapsed { background: var(--gold); color: #000; border-color: var(--gold); }
+    .layers-panel {
+      position: absolute; bottom: 56px; right: 14px; width: 270px; max-width: calc(100vw - 28px);
+      background: var(--surface); border: 1px solid var(--border); border-radius: 13px;
+      padding: 12px; box-shadow: var(--shadow); z-index: 28; display: none;
+    }
+    .layers-panel.open { display: block; }
+    .layer-row {
+      display: flex; align-items: center; gap: 8px; padding: 6px 4px; font-size: 12.5px;
+      cursor: pointer; border-bottom: 1px solid var(--border);
+    }
+    .layer-row:last-of-type { border-bottom: none; }
+    .layer-row input { accent-color: var(--accent); width: 15px; height: 15px; cursor: pointer; }
+
+    .canvas-hud { position: absolute; bottom: 16px; left: 14px; display: flex; flex-direction: column; gap: 7px; z-index: 20; }
+    .hud-btn {
+      width: 40px; height: 40px; border-radius: 11px; background: var(--surface-glass);
+      border: 1px solid var(--border); color: var(--text); font-size: 17px; font-weight: 800;
+      cursor: pointer; box-shadow: var(--shadow); display: flex; align-items: center; justify-content: center;
+    }
+    .hud-pill { position: absolute; bottom: 16px; right: 14px; display: flex; gap: 7px; z-index: 20; flex-wrap: wrap; }
+
+    .inspector {
+      width: 375px; max-width: 100vw; background: var(--surface);
+      border-inline-start: 1px solid var(--border); height: 100%; overflow-y: auto;
+      padding: 18px; z-index: 35; display: none; flex-shrink: 0; box-shadow: 0 0 26px rgba(0,0,0,0.35);
+    }
+    .inspector.open { display: block; }
+    .insp-hero { display: flex; flex-direction: column; align-items: center; text-align: center; padding-bottom: 14px; border-bottom: 1px solid var(--border); position: relative; }
+    .insp-close { position: absolute; top: 0; inset-inline-end: 0; }
+    .insp-photo { width: 98px; height: 98px; border-radius: 50%; object-fit: cover; border: 3px solid var(--gold); background: var(--surface-2); cursor: zoom-in; box-shadow: var(--shadow); }
+    .insp-name { font-size: 17.5px; font-weight: 800; margin: 10px 0 3px; }
+    .insp-orig { font-family: monospace; font-size: 12px; color: var(--muted); }
+    .insp-role { margin-top: 7px; display: inline-block; padding: 3px 10px; border-radius: 99px; font-size: 12px; font-weight: 700; background: var(--surface-2); color: var(--accent); border: 1px solid var(--border); }
+    .insp-sec { margin-top: 14px; font-size: 13px; line-height: 1.56; }
+    .insp-sec h4 { margin: 0 0 7px; font-size: 12px; color: var(--muted); text-transform: uppercase; }
+    .rel-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .rel-chip { cursor: pointer; padding: 5px 10px; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--border); font-size: 12px; font-weight: 600; display: inline-flex; align-items: center; gap: 5px; }
+    .rel-chip:hover { border-color: var(--accent); color: var(--accent); }
+    .doc-thumb { width: 100%; max-height: 200px; object-fit: cover; border-radius: 10px; border: 1px solid var(--border); cursor: zoom-in; margin-top: 6px; }
+
+    .page-wrap { max-width: 1140px; margin: 0 auto; padding: 18px 14px 90px; }
+    .card-box { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; margin-bottom: 16px; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(265px, 1fr)); gap: 14px; }
+    .gal-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+    .gal-card img { width: 100%; height: 195px; object-fit: cover; cursor: zoom-in; background: #000; }
+    .gal-body { padding: 12px; font-size: 12.5px; }
+    .gal-title { font-weight: 800; font-size: 13.5px; margin-bottom: 4px; }
+    .list-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 10px; }
+    .list-item { background: var(--surface-2); border: 1px solid var(--border); border-radius: 11px; padding: 12px; display: flex; align-items: center; gap: 11px; cursor: pointer; }
+    .list-item:hover { border-color: var(--accent); }
+
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 720px; }
+    th, td { padding: 9px 10px; border-bottom: 1px solid var(--border); text-align: start; }
+    th { background: var(--surface-2); font-weight: 700; }
+    tr.hi-row { background: rgba(245,158,11,0.12); }
+    a { color: var(--accent); }
+
+    .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.9); z-index: 100; align-items: center; justify-content: center; flex-direction: column; padding: 16px; }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 95vw; max-height: 80vh; border-radius: 10px; }
+    .lightbox-cap { color: #f8fafc; margin-top: 12px; font-size: 13.5px; text-align: center; max-width: 680px; }
+
+    .toast {
+      position: fixed; bottom: 72px; left: 50%; transform: translateX(-50%);
+      background: var(--surface); color: var(--text); border: 1px solid var(--accent);
+      padding: 8px 16px; border-radius: 99px; font-size: 12.5px; font-weight: 700;
+      box-shadow: var(--shadow); z-index: 120; display: none; white-space: nowrap;
+    }
+    .toast.open { display: block; }
+    .mobile-nav { display: none; background: var(--surface); border-top: 1px solid var(--border); z-index: 40; flex-shrink: 0; }
+    @media (max-width: 820px) {
+      .subbar .nav-tabs { display: none; }
+      .brand-titles p { display: none; }
+      .search-wrap { width: 115px; }
+      .hide-sm { display: none; }
+      .mobile-nav { display: grid; grid-template-columns: repeat(5, 1fr); padding: 4px 2px calc(4px + env(safe-area-inset-bottom)); }
+      .m-nav-btn { background: transparent; border: none; color: var(--muted); display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 10.5px; font-weight: 700; padding: 5px 2px; cursor: pointer; }
+      .m-nav-btn.active { color: var(--accent); }
+      .m-nav-icon { font-size: 17px; }
+      .inspector {
+        position: fixed; left: 0; right: 0; bottom: 0; width: 100%; height: 74dvh;
+        border: none; border-top: 2px solid var(--accent); border-radius: 20px 20px 0 0;
+        box-shadow: 0 -10px 35px rgba(0,0,0,0.6); z-index: 55;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo">🌳</div>
+        <div class="brand-titles">
+          <h1 id="ui-title"></h1>
+          <p id="ui-subtitle"></p>
+        </div>
+      </div>
+      <div class="top-controls">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn active" data-lang="he" onclick="setLang('he')">עב</button>
+          <button class="lang-btn" data-lang="ru" onclick="setLang('ru')">РУ</button>
+          <button class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
+        </div>
+        <div class="search-wrap">
+          <input id="search-box" class="search-input" type="text" oninput="onSearchInput()" />
+          <div id="search-dd" class="search-results"></div>
+        </div>
+        <button class="btn btn-primary" onclick="shareTree()">📲 <span class="hide-sm" id="ui-share"></span></button>
+        <button class="btn" onclick="document.body.classList.toggle('light')" title="Theme">🌓</button>
+      </div>
+    </header>
+
+    <div class="subbar">
+      <div class="nav-tabs">
+        <button class="tab-btn active" data-view="visual" onclick="switchView('visual')" id="tab-visual"></button>
+        <button class="tab-btn" data-view="list" onclick="switchView('list')" id="tab-list"></button>
+        <button class="tab-btn" data-view="gallery" onclick="switchView('gallery')" id="tab-gallery"></button>
+        <button class="tab-btn" data-view="doc1942" onclick="switchView('doc1942')" id="tab-doc1942"></button>
+        <button class="tab-btn" data-view="history" onclick="switchView('history')" id="tab-history"></button>
+      </div>
+      <div class="legend" id="ui-legend"></div>
+    </div>
+
+    <div class="workspace">
+      <!-- VIEW 1: VISUAL CANVAS -->
+      <div id="view-visual" class="view-panel active">
+        <div id="tree-stage">
+          <svg id="tree-svg"></svg>
+          <div id="tree-nodes"></div>
+        </div>
+        <div class="canvas-hud">
+          <button class="hud-btn" onclick="zoomBy(1.22)" title="Zoom In">+</button>
+          <button class="hud-btn" onclick="zoomBy(0.82)" title="Zoom Out">−</button>
+          <button class="hud-btn" onclick="fitFullTree()" title="Fit All" style="font-size:14px;">⛶</button>
+        </div>
+        <div class="hud-pill" onclick="event.stopPropagation()">
+          <button class="btn" onclick="fitFullTree()" id="ui-center-me" style="background:var(--surface-glass)"></button>
+          <button class="btn" onclick="toggleLayersPanel()" id="ui-layers-btn" style="background:var(--surface-glass)"></button>
+          <button class="btn" onclick="showAllBranches()" id="btn-show-all" style="display:none;background:var(--gold);color:#000;border-color:transparent"></button>
+          <button class="btn" onclick="clearHighlight()" id="btn-clear-hi" style="display:none;background:var(--surface-glass)"></button>
+        </div>
+        <div id="layers-panel" class="layers-panel" onclick="event.stopPropagation()"></div>
+      </div>
+
+      <!-- VIEW 2: DIRECTORY -->
+      <div id="view-list" class="view-panel"><div class="page-wrap" id="directory-container"></div></div>
+
+      <!-- VIEW 3: GALLERY -->
+      <div id="view-gallery" class="view-panel">
+        <div class="page-wrap">
+          <div class="card-box">
+            <h2 style="margin-top:0;" id="ui-gal-title"></h2>
+            <p style="color:var(--muted);font-size:13.5px;" id="ui-gal-desc"></p>
+            <div class="gallery-grid" id="gallery-container"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIEW 4: 1942 LEDGER -->
+      <div id="view-doc1942" class="view-panel"><div class="page-wrap" id="doc1942-container"></div></div>
+
+      <!-- VIEW 5: HISTORY & TIMELINE -->
+      <div id="view-history" class="view-panel"><div class="page-wrap" id="history-container"></div></div>
+
+      <!-- PROFILE INSPECTOR -->
+      <aside id="inspector" class="inspector">
+        <div class="insp-hero">
+          <button class="btn insp-close" onclick="closeInspector()" id="ui-close-insp">✕</button>
+          <img id="insp-img" class="insp-photo" src="" alt="" onclick="openLightboxFromInspector()" />
+          <div id="insp-name" class="insp-name"></div>
+          <div id="insp-orig" class="insp-orig"></div>
+          <div id="insp-role" class="insp-role"></div>
+        </div>
+        <div id="insp-content"></div>
+      </aside>
+    </div>
+
+    <nav class="mobile-nav">
+      <button class="m-nav-btn active" data-view="visual" onclick="switchView('visual')"><span class="m-nav-icon">🌳</span><span id="m-visual"></span></button>
+      <button class="m-nav-btn" data-view="list" onclick="switchView('list')"><span class="m-nav-icon">👨‍👩‍👧‍👦</span><span id="m-list"></span></button>
+      <button class="m-nav-btn" data-view="gallery" onclick="switchView('gallery')"><span class="m-nav-icon">🖼️</span><span id="m-gallery"></span></button>
+      <button class="m-nav-btn" data-view="doc1942" onclick="switchView('doc1942')"><span class="m-nav-icon">📜</span><span id="m-doc1942"></span></button>
+      <button class="m-nav-btn" data-view="history" onclick="switchView('history')"><span class="m-nav-icon">🏛️</span><span id="m-history"></span></button>
+    </nav>
+  </div>
+
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lb-img" src="" alt="" onclick="event.stopPropagation()" />
+    <div id="lb-cap" class="lightbox-cap"></div>
+    <button class="btn" style="margin-top:12px;" onclick="closeLightbox()">✕</button>
+  </div>
+  <div id="toast" class="toast"></div>
+
+  <script>
+    // Verified Real Archival, Gravestone & Historical Images
+    const IMG = {
+      doc1942: "https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/documentation4/2/microfilm2/production/pdf/jm/m33/5267268_08041991/00261.jpg?_a=DAKMO2FAZAA0",
+      pot1996: "https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/23031226_334_5453/69.jpg?_a=DAKMO2FAZAA0",
+      graveBoris: "https://s3-eu-west-1.amazonaws.com/coridotombimages/Medium/2B/2BDC9630-E2F6-4B1E-B00D-CE6BFEDA99F4_hzF25L4JNp.jpeg",
+      graveMikhail: "https://s3-eu-west-1.amazonaws.com/coridotombimages/Medium/8B/8B74659E-E040-40B3-9CF2-91C7A6D07175_gJTqHiH5v9.jpg",
+      kobzar1880: "https://commons.wikimedia.org/wiki/Special:FilePath/Ostap_Veresai_Pandora_um_1880_pho04952.jpg?width=420",
+      bykhovSyn: "https://commons.wikimedia.org/wiki/Special:FilePath/Bykhov_Synagogue_(aerial_view)_01.jpg?width=420",
+      tzemach: "https://commons.wikimedia.org/wiki/Special:FilePath/Tzemachtzedek2.jpg?width=420",
+      vilnius: "https://commons.wikimedia.org/wiki/Special:FilePath/Vilnius_city.jpg?width=420",
+      simferopol: "https://commons.wikimedia.org/wiki/Special:FilePath/Simferopol.jpg?width=420",
+      shchedrin1914: "https://kehilalinks.jewishgen.org/Scadryn/FamilyPics/dobrushin.jpg",
+      shchedrinMon: "https://kehilalinks.jewishgen.org/Scadryn/rabkin-photos/slide1.jpg",
+      shchedrinStreet: "https://kehilalinks.jewishgen.org/Scadryn/rabkin-photos/slide8.jpg"
+    };
+
+    const UI = {
+      he: {
+        dir: "rtl",
+        title: "עץ המשפחה המורחבת · קובזר · ליטא · מלמוד · שוב · לוין",
+        subtitle: "7 דורות ו-{N} כרטיסים מחוברים (1649 – 2026) · לחץ על כרטיס להארת קו הדם",
+        searchPh: "🔍 חפש בן משפחה...",
+        noResults: "לא נמצאו תוצאות",
+        share: "שתף למשפחה",
+        copied: "הקישור הועתק! ניתן להדביק ולשלוח בווטסאפ",
+        tabs: { visual:"🌳 עץ ויזואלי", list:"👨‍👩‍👧‍👦 כל הדורות ({N})", gallery:"🖼️ תמונות ומצבות", doc1942:"📜 מסמך 1942", history:"🏛️ שושלות וציר זמן" },
+        mtabs: { visual:"עץ", list:"דורות", gallery:"תמונות", doc1942:"1942", history:"שושלות" },
+        legend: [
+          ["kobzar", "קובזר (אוקראינה)"],
+          ["lithuania", "לנה קובזר (ליטא)"],
+          ["malamud", "מלמוד (שנדרובקה/גר\"ס)"],
+          ["shub", "שוב (ביחוב/שצ'דרין/ניילבן)"],
+          ["levin", "ענף ברוניה ומיטיה לוין"]
+        ],
+        centerMe: "🌳 הצג את כל העץ",
+        layersBtn: "🗂️ הסתר/הצג ענפים",
+        layersTitle: "בחר ענפים להצגה (או לחץ ▾ על כרטיס לקיפול צאצאים):",
+        showAllBtn: "👁️ הצג הכל",
+        clearHi: "✕ נקה הדגשה",
+        newBadge: "✨ חדש",
+        insp: {
+          spouse:"💍 בן / בת זוג", formerSpouse:"💔 נישואים קודמים", parents:"⬆️ הורים", kids:"⬇️ ילדים", sibs:"↔️ אחים ואחיות",
+          years:"📅 תקופת חיים:", place:"📍 אזור / מסלול:", bio:"📖 סיפור חיים וממצאים",
+          photo:"🖼️ צילום מצבה / מסמך / תמונה (לחץ להגדלה)", source:"🔎 מקור תיעודי:", viewRec:"לצפייה ברשומה המקורית ↗"
+        },
+        gens: {
+          1:"דור 1 · שורשי השושלות (1649 – ~1840)",
+          2:"דור 2 · שלהי המאה ה-19 (~1860–1880)",
+          3:"דור 3 · ראשית המאה ה-20 ומלחה\"ע ה-2",
+          4:"דור 4 · דור ותיקי המאה ה-20",
+          5:"דור 5 · דור הביניים (שנות ה-60–70)",
+          6:"דור 6 · דור הצעירים (שנות ה-80–90)",
+          7:"דור 7 · דור ההמשך (2022–2026)"
+        },
+        galTitle: "🖼️ גלריית מצבות המשפחה, מסמכי ארכיון מקוריים ותמונות היסטוריות",
+        galDesc: "לחץ על כל תמונה להגדלה במסך מלא. כולל צילומי המצבות של בוריס וציליה שוב (חיפה) ומיכאל שוב (פתח תקווה), סריקת המיקרופילם מ-1942, דף העד מ-1996 ותמונות היסטוריות של הקובזרים, ליטא, ביחוב, שצ'דרין וסימפרופול."
+      },
+      ru: {
+        dir: "ltr",
+        title: "Родословное древо: Кобзарь · Литва · Маламуд · Шуб · Левин",
+        subtitle: "7 поколений и {N} карточек на древе (1649 – 2026) · Нажмите на карточку, чтобы подсветить ветвь",
+        searchPh: "🔍 Поиск родственника...",
+        noResults: "Ничего не найдено",
+        share: "Поделиться",
+        copied: "Ссылка скопирована! Можно отправить в WhatsApp",
+        tabs: { visual:"🌳 Визуальное древо", list:"👨‍👩‍👧‍👦 Все поколения ({N})", gallery:"🖼️ Фото и памятники", doc1942:"📜 Список 1942 г.", history:"🏛️ Династии и хронология" },
+        mtabs: { visual:"Древо", list:"Люди", gallery:"Фото", doc1942:"1942", history:"История" },
+        legend: [
+          ["kobzar", "Кобзарь (Украина)"],
+          ["lithuania", "Елена Кобзарь (Литва)"],
+          ["malamud", "Маламуд (Шендеровка/ГРЭС)"],
+          ["shub", "Шуб (Быхов/Щедрин/Найлебен)"],
+          ["levin", "Ветвь Брони и Мити Левиных"]
+        ],
+        centerMe: "🌳 Показать всё древо",
+        layersBtn: "🗂️ Скрыть/показать ветви",
+        layersTitle: "Видимость ветвей (или нажмите ▾ на карточке для сворачивания):",
+        showAllBtn: "👁️ Показать все",
+        clearHi: "✕ Сбросить подсветку",
+        newBadge: "✨ Новое",
+        insp: {
+          spouse:"💍 Супруг(а)", formerSpouse:"💔 Предыдущий брак", parents:"⬆️ Родители", kids:"⬇️ Дети", sibs:"↔️ Братья и сёстры",
+          years:"📅 Годы жизни:", place:"📍 Места:", bio:"📖 Биография и архивные находки",
+          photo:"🖼️ Фото памятника / документа (нажмите для увеличения)", source:"🔎 Источник:", viewRec:"Открыть архивную запись ↗"
+        },
+        gens: {
+          1:"Поколение 1 · Истоки родов (1649 – ~1840)",
+          2:"Поколение 2 · Конец XIX века (~1860–1880)",
+          3:"Поколение 3 · Начало XX века и ВОВ",
+          4:"Поколение 4 · Старшее поколение XX века",
+          5:"Поколение 5 · Среднее поколение (1960–70-е)",
+          6:"Поколение 6 · Молодое поколение (1980–90-е)",
+          7:"Поколение 7 · Новое поколение (2022–2026)"
+        },
+        galTitle: "🖼️ Галерея семейных памятников, архивных сканов и исторических фото",
+        galDesc: "Нажмите на любое изображение для просмотра на весь экран: реальные фотографии памятников Бориса и Цили Шуб (Хайфа) и Михаила Шуба (Петах-Тиква), микрофильм эвакуации 1942 г., лист показаний 1996 г., фото кобзарей, Вильнюса, Быхова, Щедрина и Симферополя."
+      },
+      en: {
+        dir: "ltr",
+        title: "Extended Family Tree: Kobzar · Lithuania · Malamud · Shub · Levin",
+        subtitle: "7 Generations & {N} Connected Cards (1649 – 2026) · Tap any card to trace bloodline",
+        searchPh: "🔍 Search relative...",
+        noResults: "No matches found",
+        share: "Share Tree",
+        copied: "Link copied! Paste anywhere to share",
+        tabs: { visual:"🌳 Visual Tree", list:"👨‍👩‍👧‍👦 All Generations ({N})", gallery:"🖼️ Photos & Graves", doc1942:"📜 1942 Ledger", history:"🏛️ Dynasties & Timeline" },
+        mtabs: { visual:"Tree", list:"People", gallery:"Photos", doc1942:"1942", history:"History" },
+        legend: [
+          ["kobzar", "Kobzar (Ukraine)"],
+          ["lithuania", "Lena Kobzar (Lithuania)"],
+          ["malamud", "Malamud (Shenderovka/GRES)"],
+          ["shub", "Shub (Bykhov/Shchedrin/Crimea)"],
+          ["levin", "Bronya & Mitya Levin Branch"]
+        ],
+        centerMe: "🌳 Fit Full Tree",
+        layersBtn: "🗂️ Show/Hide Branches",
+        layersTitle: "Toggle branches (or tap ▾ on any parent card to collapse):",
+        showAllBtn: "👁️ Show All",
+        clearHi: "✕ Clear Highlight",
+        newBadge: "✨ New",
+        insp: {
+          spouse:"💍 Spouse", formerSpouse:"💔 Former Marriage", parents:"⬆️ Parents", kids:"⬇️ Children", sibs:"↔️ Siblings",
+          years:"📅 Life Dates:", place:"📍 Places:", bio:"📖 Biography & Archival Discoveries",
+          photo:"🖼️ Gravestone / Archival Photo (tap to zoom)", source:"🔎 Archival Source:", viewRec:"Open Original Record ↗"
+        },
+        gens: {
+          1:"Generation 1 · Ancestral Roots (1649 – ~1840)",
+          2:"Generation 2 · Late 19th Century (~1860–1880)",
+          3:"Generation 3 · Early 20th Century & WWII",
+          4:"Generation 4 · 20th-Century Grandparents & Siblings",
+          5:"Generation 5 · Middle Generation (1960s–70s)",
+          6:"Generation 6 · Younger Adult Generation (1980s–90s)",
+          7:"Generation 7 · Youngest Generation (2022–2026)"
+        },
+        galTitle: "🖼️ Family Gravestones, Original Archival Scans & Historical Photos",
+        galDesc: "Tap any image to view full screen: photographs of Boris & Tsilya Shub's gravestone (Haifa) and Mikhail Shub's gravestone (Petah Tikva), the 1942 Russian evacuation microfilm, 1996 Yad Vashem testimony, Ukrainian Kobzars, Lithuania, Bykhov, Shchedrin, and Simferopol."
+      }
+    };
+
+    function makeAvatar(initials, branch) {
+      const palettes = {
+        kobzar: ["#f59e0b", "#78350f"], lithuania: ["#10b981", "#064e3b"],
+        malamud: ["#38bdf8", "#0c4a6e"], shub: ["#a78bfa", "#4c1d95"], levin: ["#fb7185", "#881337"]
+      };
+      const [c1, c2] = palettes[branch] || ["#38bdf8", "#1e3a8a"];
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/></linearGradient></defs>
+        <rect width="120" height="120" rx="60" fill="url(#g)"/>
+        <circle cx="60" cy="43" r="19" fill="rgba(255,255,255,0.22)"/>
+        <path d="M24 108 C24 80, 96 80, 96 108" fill="rgba(255,255,255,0.22)"/>
+        <text x="60" y="73" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-weight="800" font-size="25">${initials}</text>
+      </svg>`;
+      return "data:image/svg+xml;utf8," + encodeURIComponent(svg);
+    }
+
+    // 36 Trilingual Nodes
+    const nodes = [
+      { id:"kobzar_roots", gen:1, col:1.5, branch:"kobzar", isNew:true, photo:IMG.kobzar1880, initials:"KB", orig:"Рід Кобзарів (1649, 1756)",
+        t:{
+          he:{ name:"שושלת קובזר הקוזאקית", years:"1649 – המאה ה-19", flag:"🇺🇦 אוקראינה", role:"שורשי ענף אבא בפנקסי הקוזאקים", bio:"לוחמים בשם קובזר מתועדים במרשם הצבא הקוזאקי הזפורוז'י מ-1649 (ואסיל, פיודור ויאצקו קובזר) ובסיץ' הזפורוז'י מ-1756. הפייטנים הקובזרים היו מאוגדים בגילדות חשאיות ודיברו בשפת הסתרים 'לבייסקיה מובה'.", src:"פנקסי הצבא הזפורוז'י 1649 ו-1756" },
+          ru:{ name:"Казацкий род Кобзарей", years:"1649 – XIX век", flag:"🇺🇦 Украина", role:"Истоки отцовской линии в казацких реестрах", bio:"Казаки с фамилией Кобзарь зафиксированы в Реестре Войска Запорожского 1649 г. (Василь, Фёдор и Яцко Кобзари) и в реестре Сечи 1756 г. Странствующие кобзари объединялись в закрытые цехи и владели тайным «лебийским языком».", src:"Реестры Войска Запорожского 1649 и 1756 гг." },
+          en:{ name:"Zaporozhian Cossack Kobzar Lineage", years:"1649 – 19th C.", flag:"🇺🇦 Ukraine", role:"Paternal Cossack & Bardic Roots", bio:"Cossacks surnamed Kobzar appear in the 1649 Register of the Zaporozhian Host (Vasyl, Fedor & Yatsko Kobzar) and the 1756 Sich Register. Kobzar bards belonged to secretive guilds speaking the coded language 'Lebiiska mova'.", src:"Zaporozhian Cossack Registers (1649, 1756)" }
+        }
+      },
+      { id:"lithuania_roots", gen:1, col:3.6, branch:"lithuania", isNew:true, photo:IMG.vilnius, initials:"LT", orig:"Lietuva / Литва (Прибалтика)",
+        t:{
+          he:{ name:"שורשי משפחת קובזר בליטא (לנה)", years:"המאה ה-19 – ה-20", flag:"🇱🇹 ליטא", role:"שורשי לנה קובזר בפריבלטיקה", bio:"שורשיה של לנה (אלנה) קובזר בליטא (פריבלטיקה). בתקופה הסובייטית הגיעו יוצאי ליטא לחצי האי קרים בשיבוצי מקצוע או לאחר גלי ההגליה לסיביר (1941–1951) שמהם עברו משפחות לקרים.", src:"ממצא משפחתי חדש + היסטוריית קהילת ליטא בסימפרופול" },
+          ru:{ name:"Литовские корни Елены Кобзарь", years:"XIX – XX вв.", flag:"🇱🇹 Литва", role:"Литовская линия (Прибалтика)", bio:"Прибалтийские корни Елены (Лены) Кобзарь из Литвы. В советский период выходцы из Литвы попадали в Симферополь по распределению специалистов либо после сибирских депортаций 1940–50-х гг.", src:"Семейные сведения + история литовской общины Крыма" },
+          en:{ name:"Lena Kobzar's Lithuanian Roots", years:"19th – 20th C.", flag:"🇱🇹 Lithuania", role:"Lithuanian / Baltic Lineage", bio:"Ancestral roots of Elena (Lena) Kobzar in Lithuania (the Baltics), prior to settling in Simferopol, Crimea.", src:"Family testimony & Crimean Lithuanian community history" }
+        }
+      },
+      { id:"malamud_roots", gen:1, col:6.7, branch:"malamud", isNew:true, photo:"", initials:"MM", orig:"Маламуд (Шендеровка, 1897)",
+        t:{
+          he:{ name:"שושלת מלמוד בשנדרובקה", years:"המאה ה-19", flag:"🇺🇦 אוקראינה", role:"שורשי משפחת מלמוד", bio:"הכתיב 'מלמוד' (Маламуд) משקף הגיית יידיש אוקראינית ומתאים לזיכרונה של אינה על 'מחוז שנדרין באוקראינה' – העיירה שנדרובקה (Шендеровка) בפלך קייב, שבה מתועדות משפחות Маламуд במפקד 1897.", src:"מפקד 1897 (ארכיון קייב ДАКО Ф. 384)" },
+          ru:{ name:"Род Маламуд в Шендеровке", years:"XIX век", flag:"🇺🇦 Украина", role:"Истоки семьи Маламуд", bio:"Написание «Маламуд» характерно для украинского диалекта идиша и совпадает с семейной памятью Инны о «Шендрине на Украине» — местечке Шендеровка Киевской губернии (перепись 1897 г., ДАКО Ф. 384).", src:"Перепись 1897 г. (ДАКО Ф. 384)" },
+          en:{ name:"Malamud Lineage of Shenderovka", years:"19th Century", flag:"🇺🇦 Ukraine", role:"Origins of the Malamud Family", bio:"The 'Malamud' spelling reflects Ukrainian Yiddish phonetics (Beider) and matches Ina's memory of 'Shandrin in Ukraine'—the shtetl Shenderovka (Kaniv district, Kyiv gubernia), where Malamud families appear in the 1897 Census.", src:"1897 Russian Empire Census (DAKO Fond 384)" }
+        }
+      },
+      { id:"bykhov_shchedrin_roots", gen:1, col:11.1, branch:"shub", isNew:true, photo:IMG.tzemach, initials:"SH", orig:"Шуб (Щедрин 1842 · Быхов 1861)",
+        t:{
+          he:{ name:"מייסדי שושלת שוב (שצ'דרין וביחוב)", years:"1842 – 1861", flag:"🇧🇾 בלארוס", role:"דור המייסדים בחב\"ד שצ'דרין ובסטארי ביחוב", bio:"השם שוב (שו\"ב = שוחט ובודק) מתועד במושבת חב\"ד שצ'דרין שייסד האדמו\"ר ה'צמח צדק' ב-1842 (כולל עץ חיים יעקב שוב יליד ~1850) ובפנקס יהודי סטארי ביחוב משנת 1861 (ארכיון מינסק НИАБ 2151-1-82).", src:"ארכיון מינסק НИАБ Ф. 2151 ו-333" },
+          ru:{ name:"Основатели рода Шуб (Щедрин и Быхов)", years:"1842 – 1861", flag:"🇧🇾 Беларусь", role:"Первые поколения в колонии Хабада Щедрин и Быхове", bio:"Фамилия Шуб (шохет у-бодек) зафиксирована в хабадской колонии Щедрин, основанной ребе Цемах Цедеком в 1842 г., и в податной тетради евреев г. Старый Быхов за 1861 г. (НИАБ 2151-1-82).", src:"НИАБ (Минск) Ф. 2151 и Ф. 333" },
+          en:{ name:"Founders of the Shub Clan (Shchedrin & Bykhov)", years:"1842 – 1861", flag:"🇧🇾 Belarus", role:"Early Chabad Settlers & Ritual Slaughterers", bio:"Shub (acronym for Shochet u-Bodek) is documented in the Chabad colony of Shchedrin founded by the Tzemach Tzedek in 1842 and in the 1861 Jewish tax roll of Stary Bykhov (NIAB Minsk 2151-1-82).", src:"NIAB Minsk Fonds 2151 & 333" }
+        }
+      },
+      { id:"betzalel", gen:1, col:14.5, branch:"shub", isNew:true, photo:IMG.bykhovSyn, initials:"BZ", orig:"Цалер / Цалель (Бецалель)",
+        t:{
+          he:{ name:"בצלאל (צאלל / צאלר)", years:"נולד סביב 1835–1840", flag:"🇧🇾 בלארוס", role:"סבא-רבא-רבא-רבא (אביה של חיה שוב)", bio:"האב הקדמון הישיר המוקדם ביותר הידוע בשמו הפרטי! שמו נחשף מתוך הפטרונים של בתו 'חיה צאלרובנה שוב' (ילידת 1865) בשורה 141 של מסמך הפינוי הסרוק מ-1942.", src:"מסמך פינוי 1942 (יד ושם תיק 7050340)" },
+          ru:{ name:"Бецалель (Цалер / Цалель)", years:"род. ок. 1835–1840", flag:"🇧🇾 Беларусь", role:"Прапрапрадед (отец Хаи Цалеровны Шуб)", bio:"Самый ранний прямой предок, чьё личное имя документально установлено! Восстановлен по отчеству дочери «Шуб Хая Цалеровна» (1865 г.р.) в строке 141 эвакуационного списка 1942 года.", src:"Список эвакуации 1942 г. (Яд Вашем 7050340)" },
+          en:{ name:"Betzalel (Tzaler / Tzalel)", years:"b. circa 1835–1840", flag:"🇧🇾 Belarus", role:"3rd-Great-Grandfather (Father of Khaya Shub)", bio:"Earliest named direct ancestor on the tree, uncovered via the patronymic of his daughter 'Khaya Tsalerovna Shub' (b. 1865) on Row 141 of the 1942 Soviet evacuation ledger.", src:"1942 Evacuation Ledger (Yad Vashem 7050340)" }
+        }
+      },
+
+      // GEN 2
+      { id:"kobzar_parents", gen:2, col:1.5, branch:"kobzar", isNew:false, photo:"", initials:"КБ", orig:"Родители Александра Кобзаря",
+        t:{
+          he:{ name:"הורי אלכסנדר קובזר", years:"סוף המאה ה-19 / תחילת ה-20", flag:"🇺🇦 אוקראינה", role:"דור ההורים של אלכסנדר קובזר", bio:"דור הוריו של אלכסנדר קובזר.", src:"שושלת קובזר" },
+          ru:{ name:"Родители Александра Кобзаря", years:"кон. XIX – нач. XX в.", flag:"🇺🇦 Украина", role:"Поколение родителей Александра Кобзаря", bio:"Родители Александра Кобзаря.", src:"Семейное древо" },
+          en:{ name:"Parents of Alexander Kobzar", years:"Late 19th / Early 20th C.", flag:"🇺🇦 Ukraine", role:"Parents of Alexander Kobzar", bio:"Parents of Alexander Kobzar.", src:"Family records" }
+        }
+      },
+      { id:"lena_parents", gen:2, col:3.6, branch:"lithuania", isNew:true, photo:IMG.vilnius, initials:"EL", orig:"Родители Елены (Литва)",
+        t:{
+          he:{ name:"הורי לנה קובזר (ליטא)", years:"ראשית המאה ה-20", flag:"🇱🇹 ליטא", role:"משפחה מליטא (פריבלטיקה)", bio:"הוריה של לנה (אלנה) קובזר מליטא.", src:"ממצא משפחתי חדש" },
+          ru:{ name:"Родители Елены Кобзарь (Литва)", years:"нач. XX века", flag:"🇱🇹 Литва", role:"Семья из Литвы (Прибалтика)", bio:"Родители Елены (Лены) Кобзарь из Литвы (Прибалтика).", src:"Новые семейные данные" },
+          en:{ name:"Parents of Lena Kobzar (Lithuania)", years:"Early 20th C.", flag:"🇱🇹 Lithuania", role:"Lithuanian Ancestors", bio:"Parents of Lena (Elena) Kobzar in Lithuania.", src:"New family finding" }
+        }
+      },
+      { id:"grigory_parents", gen:2, col:6.7, branch:"malamud", isNew:false, photo:"", initials:"ГМ", orig:"Родители Григория Маламуда",
+        t:{
+          he:{ name:"הורי גריגורי מלמוד", years:"סביב 1875–1885", flag:"🇺🇦 אוקראינה/בלארוס", role:"דור ההורים של גריגורי מלמוד", bio:"הוריו של גריגורי מלמוד (יעד חיפוש בארכיון קייב ДАКО 384).", src:"מחקר ארכיוני" },
+          ru:{ name:"Родители Григория Маламуда", years:"ок. 1875–1885", flag:"🇺🇦 Украина/Беларусь", role:"Поколение родителей Григория Маламуда", bio:"Родители Григория Маламуда (направление поиска: перепись 1897 г. ДАКО Ф. 384).", src:"Архивный поиск" },
+          en:{ name:"Parents of Grigory Malamud", years:"circa 1875–1885", flag:"🇺🇦 Ukraine/Belarus", role:"Parents of Grigory Malamud", bio:"Parents of Grigory Malamud; prime archival target in the 1897 Shenderovka/Kaniv census (DAKO Fond 384).", src:"Archival research target" }
+        }
+      },
+      { id:"moisey_shub", gen:2, col:13.3, branch:"shub", isNew:false, photo:IMG.bykhovSyn, initials:"МШ", orig:"Моисей (Мовша) Шуб",
+        t:{
+          he:{ name:"מויסיי (מובשה) שוב", years:"נולד סביב 1860–1870", flag:"🇧🇾 סטארי ביחוב", role:"בעלה של חיה שוב ואביו של ישראל שוב", bio:"תושב סטארי ביחוב שבפלך מוהילב, בעלה של חיה שוב ואביו של ישראל שוב (יליד 1899).", src:"תיעוד משפחתי + ארכיון ביחוב" },
+          ru:{ name:"Моисей (Мовша) Шуб", years:"род. ок. 1860–1870", flag:"🇧🇾 Старый Быхов", role:"Супруг Хаи Шуб, отец Израиля Шуба", bio:"Житель Старого Быхова Могилевской губернии, супруг Хаи Шуб и отец Израиля Шуба (1899 г.р.).", src:"Семейные документы + НИАБ Ф. 2151" },
+          en:{ name:"Moisey (Movsha) Shub", years:"b. circa 1860–1870", flag:"🇧🇾 Stary Bykhov", role:"Husband of Khaya Shub & Father of Israel Shub", bio:"Resident of Stary Bykhov (Mogilev gubernia), husband of Khaya Shub, and father of Israel Shub (b. 1899).", src:"Family records & NIAB Fond 2151" }
+        }
+      },
+      { id:"khaya_shub", gen:2, col:14.5, branch:"shub", isNew:true, photo:IMG.doc1942, initials:"ХШ", orig:"Шуб Хая",
+        t:{
+          he:{ name:"חיה שוב", years:"נולדה ב-1865 ✨", flag:"🇧🇾 ביחוב ← קרים", role:"בתו של בצלאל ואמו של ישראל שוב", bio:"התגלתה בשורה 141 של מסמך הפינוי מ-1942 כ'סבתא' (бабушка)! בגיל 77 התפנתה מקולחוז מולוטוב (ניילבן) בקרים לחבל קרסנודאר עם כלתה שרה ו-5 הנכדים.", src:"יד ושם תיק 7050340 (GARF דף 8)" },
+          ru:{ name:"Хая Шуб", years:"род. 1865 ✨", flag:"🇧🇾 Быхов → Крым", role:"Дочь Бецалеля, мать Израиля Шуба", bio:"Обнаружена в строке 141 эвакуационного списка 1942 г. со статусом «бабушка»! В 77 лет эвакуировалась из колхоза им. Молотова (Найлебен) в Краснодарский край с невесткой Сарой и 5 внуками.", src:"Яд Вашем 7050340 (ГАРФ л. 8)" },
+          en:{ name:"Khaya Shub", years:"b. 1865 ✨", flag:"🇧🇾 Bykhov → Crimea", role:"Daughter of Betzalel & Mother of Israel Shub", bio:"Discovered on Row 141 of the 1942 evacuation microfilm explicitly listed as 'grandmother' (бабушка)! At age 77 she evacuated from Kolkhoz Molotova (Nayleben, Crimea) to Krasnodar Kray with daughter-in-law Sara and 5 grandchildren.", src:"Yad Vashem 7050340 (GARF Sheet 8)" }
+        }
+      },
+      { id:"shaya", gen:2, col:16.0, branch:"shub", isNew:false, photo:"", initials:"ША", orig:"Шая",
+        t:{
+          he:{ name:"שייע (ישעיהו / Шая)", years:"נולד סביב 1870–1880", flag:"🇧🇾 בלארוס", role:"אביה של שרה (סרפימה) שוב", bio:"אביה של שרה (סרפימה) שוב (ילידת 1903).", src:"תיעוד משפחתי + תיק 7050276" },
+          ru:{ name:"Шая", years:"род. ок. 1870–1880", flag:"🇧🇾 Беларусь", role:"Отец Сары (Серафимы) Шуб", bio:"Отец Сары (Серафимы) Шуб (1903 г.р.).", src:"Семейные записи + дело 7050276" },
+          en:{ name:"Shaya", years:"b. circa 1870–1880", flag:"🇧🇾 Belarus", role:"Father of Sara (Serafima) Shub", bio:"Father of Sara (Serafima) Shub (b. 1903).", src:"Family records & YV 7050276" }
+        }
+      },
+
+      // GEN 3
+      { id:"grigory_malamud", gen:3, col:6.7, branch:"malamud", isNew:false, photo:"", initials:"ГМ", orig:"Григорий Маламуд",
+        t:{
+          he:{ name:"גריגורי (הירש?) מלמוד", years:"סביב 1905–1915", flag:"🇺🇦 שנדרובקה / בלארוס", role:"אביהם של ולנטין וסוניה מלמוד", bio:"אביהם של ולנטין מלמוד (1937) ושל סוניה מלמוד.", src:"תיעוד משפחתי" },
+          ru:{ name:"Григорий (Гирш?) Маламуд", years:"ок. 1905–1915", flag:"🇺🇦 Шендеровка / Беларусь", role:"Отец Валентина и Сони Маламуд", bio:"Отец Валентина Маламуда (1937 г.р.) и Сони Маламуд.", src:"Семейные документы" },
+          en:{ name:"Grigory (Girsh?) Malamud", years:"circa 1905–1915", flag:"🇺🇦 Shenderovka / Belarus", role:"Father of Valentin & Sonya Malamud", bio:"Father of Valentin Malamud (b. 1937) and Sonya Malamud.", src:"Family records" }
+        }
+      },
+      { id:"bykhov_cousins", gen:3, col:11.1, branch:"shub", isNew:true, photo:IMG.shchedrin1914, initials:"ШБ", orig:"Афроим, Сарра и Самуил Шуб",
+        t:{
+          he:{ name:"ענפי שוב בביחוב ובשצ'דרין", years:"1850 – 1942 ✨", flag:"🇧🇾 ביחוב ושצ'דרין", role:"קרובי משפחת שוב בביחוב ובמושבת שצ'דרין", bio:"בביחוב: ילדי יעקב שוב – אפרים ושרה פודולסקאיה שנרצחו ב-1941 (העידה אחייניתם מריה סטרלצינה לבית שוב במוהילב). בשצ'דרין: עץ חיים יעקב שוב (יליד ~1850) ואוליה אפשטיין, בנו שמואל (1892–1942) ובתו בסיה לבוביץ', וכן המחנך סמואיל שוב (1897), חנה, ליה ובסיה שנרצחו בגטו שצ'דרין במרץ 1942.", src:"יד ושם 8588876, 9823883 + KehilaLinks Shchedrin" },
+          ru:{ name:"Ветви Шуб в Быхове и Щедрине", years:"1850 – 1942 ✨", flag:"🇧🇾 Быхов и Щедрин", role:"Родственники Шуб в Быхове и Щедрине", bio:"В Быхове: дети Якова Шуба — Афроим и Сарра Подольская (погибли в 1941 г.; свидетель — племянница Мария Стрельцына-Шуб, Могилёв). В Щедрине: ветвь Хаима-Якова Шуба (~1850) и Оли Эпштейн (сын Шмуэль 1892–1942, дочь Бася Львович), а также учитель Самуил Шуб (1897), Хана, Лия и Бася (погибли в марте 1942 г.).", src:"Яд Вашем 8588876, 9823883 + KehilaLinks Щедрин" },
+          en:{ name:"Bykhov & Shchedrin Shub Branches", years:"1850 – 1942 ✨", flag:"🇧🇾 Bykhov & Shchedrin", role:"Extended Shub Clan in Belarus", bio:"In Bykhov: Yakov Shub's children Afroim & Sarra Podolskaya (murdered 1941; testified by surviving niece Mariya Streltsina née Shub in Mogilev). In Shchedrin: Chaim Yakov Shub (~1850) & Olya Epstein's lineage (son Shmuel 1892–1942, daughter Basia Lvovich), plus educator Samuil Shub (1897), Khana, Liya & Basya (murdered March 1942).", src:"Yad Vashem 8588876, 9823883 & KehilaLinks Shchedrin" }
+        }
+      },
+      { id:"israel_shub", gen:3, col:13.7, branch:"shub", isNew:false, photo:IMG.pot1996, initials:"ИШ", orig:"Шуб Израиль",
+        t:{
+          he:{ name:"ישראל שוב", years:"1899 – נוב' 1941", flag:"🇧🇾 ביחוב ← ניילבן", role:"בנם של מויסיי וחיה שוב · נפל בחזית", bio:"נולד ב-1899 בסטארי ביחוב. חי עם שרה בשצ'דרין ועבר לניילבן (קולחוז מולוטוב) בקרים. נעדר בחזית בנובמבר 1941 (הודעה נשלחה ב-26.4.1946). הונצח בדף עד ע\"י נכדתו גלינה וולקובה (שוב).", src:"הודעת חזית 1946 + דף עד 1182270" },
+          ru:{ name:"Израиль Шуб", years:"1899 – ноябрь 1941", flag:"🇧🇾 Быхов → Найлебен", role:"Сын Моисея и Хаи Шуб · Пропал на фронте ВОВ", bio:"Родился в 1899 г. в Старом Быхове. Жил в Щедрине, затем в еврейском колхозе им. Молотова (Найлебен) в Крыму. Пропал без вести на фронте в ноябре 1941 г. (извещение от 26.4.1946). Увековечен внучкой Галиной Волковой (Шуб).", src:"Извещение 1946 г. + Яд Вашем 1182270" },
+          en:{ name:"Israel Shub", years:"1899 – Nov 1941", flag:"🇧🇾 Bykhov → Crimea", role:"Son of Moisey & Khaya Shub · MIA in WWII", bio:"Born 1899 in Stary Bykhov, Belarus; lived in Shchedrin and moved to Jewish colony Nayleben (Kolkhoz Molotova) in Crimea. Missing at the front in Nov 1941 (official notice 26.4.1946). Memorialized by granddaughter Galina Volkova (née Shub).", src:"1946 Front Notice & Yad Vashem 1182270" }
+        }
+      },
+      { id:"sara_shub", gen:3, col:15.1, branch:"shub", isNew:true, photo:IMG.doc1942, initials:"СШ", orig:"Шуб Сара (Серафима)",
+        t:{
+          he:{ name:"שרה (סרפימה) שוב", years:"נולדה ב-1903 ✨", flag:"🌊 ניילבן (קרים)", role:"בתו של שייע ואשתו של ישראל שוב", bio:"נרשמה בפינוי 1942 כ'סרפימה שייבנה שוב, ילידת 1903', עובדת שדה בקולחוז מולוטוב. הצילה בפינוי חמישה ילדים ואת חמותה בת ה-77, וחזרה לניילבן/ווסחוד ב-1945–1968.", src:"יד ושם תיק 7050276" },
+          ru:{ name:"Сара (Серафима) Шуб", years:"род. 1903 ✨", flag:"🌊 Найлебен (Крым)", role:"Дочь Шаи, супруга Израиля Шуба", bio:"В списке эвакуации 1942 г. записана как «Серафима Шаевна Шуб, 1903 г.р.», полевод колхоза им. Молотова. Спасла пятерых детей и 77-летнюю свекровь Хаю, вернувшись в Найлебен (Восход) в 1945–1968 гг.", src:"Яд Вашем 7050276 (ГАРФ л. 8)" },
+          en:{ name:"Sara (Serafima) Shub", years:"b. 1903 ✨", flag:"🌊 Nayleben (Crimea)", role:"Daughter of Shaya & Wife of Israel Shub", bio:"Recorded in the 1942 evacuation list as 'Serafima Shaevna Shub, b. 1903', field worker at Kolkhoz Molotova. Saved 5 children and her 77-year-old mother-in-law Khaya during WWII evacuation, returning to Nayleben/Voskhod (1945–1968).", src:"Yad Vashem 7050276" }
+        }
+      },
+
+      // GEN 4
+      { id:"alexander_kobzar", gen:4, col:1.6, branch:"kobzar", isNew:false, photo:IMG.simferopol, initials:"АК", orig:"Александр Кобзарь",
+        t:{
+          he:{ name:"אלכסנדר קובזר", years:"המאה ה-20", flag:"🌊 סימפרופול", role:"בעלה של לנה ואביו של ויאצ'סלב קובזר", bio:"חי בסימפרופול שבקרים יחד עם אשתו לנה (אלנה) מליטא, ואביו של ויאצ'סלב קובזר.", src:"מסמכי משפחה" },
+          ru:{ name:"Александр Кобзарь", years:"XX век", flag:"🌊 Симферополь", role:"Супруг Елены и отец Вячеслава Кобзаря", bio:"Жил в Симферополе с супругой Еленой (Леной) из Литвы, отец Вячеслава Кобзаря.", src:"Семейные документы" },
+          en:{ name:"Alexander Kobzar", years:"20th Century", flag:"🌊 Simferopol", role:"Husband of Lena & Father of Vyacheslav", bio:"Lived in Simferopol, Crimea with wife Lena from Lithuania; father of Vyacheslav Kobzar.", src:"Family documents" }
+        }
+      },
+      { id:"lena_kobzar", gen:4, col:2.8, branch:"lithuania", isNew:true, photo:IMG.vilnius, initials:"ЕК", orig:"Елена (Лена) Кобзарь",
+        t:{
+          he:{ name:"לנה (אלנה) קובזר", years:"המאה ה-20 ✨", flag:"🇱🇹 ליטא ← קרים", role:"אשתו של אלכסנדר קובזר · במקור מליטא", bio:"במקור מליטא (פריבלטיקה), נישאה לאלכסנדר קובזר ואמו של ויאצ'סלב קובזר בסימפרופול.", src:"ממצא משפחתי חדש" },
+          ru:{ name:"Лена (Елена) Кобзарь", years:"XX век ✨", flag:"🇱🇹 Литва → Крым", role:"Супруга Александра Кобзаря · родом из Литвы", bio:"Родом из Литвы (Прибалтика), супруга Александра Кобзаря и мать Вячеслава в Симферополе.", src:"Новые семейные сведения" },
+          en:{ name:"Lena (Elena) Kobzar", years:"20th Century ✨", flag:"🇱🇹 Lithuania → Crimea", role:"Wife of Alexander Kobzar · Originally from Lithuania", bio:"Originally from Lithuania (the Baltics), married Alexander Kobzar and mother of Vyacheslav in Simferopol.", src:"New family finding" }
+        }
+      },
+      { id:"sonya_malamud", gen:4, col:5.0, branch:"malamud", isNew:false, photo:"", initials:"СМ", orig:"Соня (Софья) Маламуд",
+        t:{
+          he:{ name:"סוניה מלמוד", years:"נפטרה בישראל", flag:"🇮🇱 אשדוד", role:"בתו של גריגורי ואחותו של ולנטין · אמא של דינה שרי", bio:"בתו של גריגורי ואחותו של ולנטין מלמוד. עלתה לישראל, התגוררה באשדוד ונפטרה בארץ. אמא של דינה שרי וסבתו של ניק שרי.", src:"תיעוד משפחתי (אשדוד)" },
+          ru:{ name:"Соня (Софья) Маламуд", years:"умерла в Израиле", flag:"🇮🇱 Ашдод", role:"Дочь Григория, сестра Валентина · мать Дины Шери", bio:"Дочь Григория и сестра Валентина Маламуда. Репатриировалась в Израиль, жила в Ашдоде. Мать Дины Шери и бабушка Ника Шери.", src:"Семейные записи (Ашдод)" },
+          en:{ name:"Sonya Malamud", years:"Deceased in Israel", flag:"🇮🇱 Ashdod", role:"Daughter of Grigory · Mother of Dina Sheri", bio:"Daughter of Grigory Malamud and sister of Valentin; immigrated to Israel and lived in Ashdod. Mother of Dina Sheri and grandmother of Nick Sheri.", src:"Family records (Ashdod)" }
+        }
+      },
+      { id:"valentin_malamud", gen:4, col:7.2, branch:"malamud", isNew:false, photo:IMG.simferopol, initials:"ВМ", orig:"Маламуд Валентин",
+        t:{
+          he:{ name:"ולנטין (פאלי) מלמוד", years:"נולד ב-1937", flag:"🌊 גר\"ס ← ישראל", role:"בנו של גריגורי מלמוד · בעלה של אולגה", bio:"נולד ב-1937 לגריגורי מלמוד (בארץ עוברת שמו לפאלי). חי עם אולגה ביישוב האנרגיה גר\"ס (Грэсовский) בסימפרופול, שם נולדו סבטלנה ואינה, וב-1984 עוטר במדליית 'ותיק העבודה'.", src:"תעודת מדליית ותיק עבודה (1984)" },
+          ru:{ name:"Валентин (Пали) Маламуд", years:"род. 1937", flag:"🌊 ГРЭС → Израиль", role:"Сын Григория Маламуда · «Ветеран труда» (1984)", bio:"Родился в 1937 г., сын Григория Маламуда (в Израиле ивритское имя — Пали). Жил с Ольгой в пос. Грэсовский (Симферополь), награждён медалью «Ветеран труда» в 1984 г.", src:"Удостоверение «Ветеран труда» (1984)" },
+          en:{ name:"Valentin (Pali) Malamud", years:"b. 1937", flag:"🌊 GRES → Israel", role:"Son of Grigory Malamud · Veteran of Labor (1984)", bio:"Born 1937 to Grigory Malamud (Hebraized in Israel to Pali). Lived with Olga in Gresovskiy (Simferopol GRES) and awarded the Veteran of Labor medal in 1984.", src:"1984 Veteran of Labor Certificate" }
+        }
+      },
+      { id:"olga_shub", gen:4, col:8.4, branch:"shub", isNew:false, photo:IMG.doc1942, initials:"ОШ", orig:"Маламуд (Шуб) Ольга",
+        t:{
+          he:{ name:"אולגה שוב-מלמוד", years:"נולדה ב-12.9.1935", flag:"🇧🇾 שצ'דרין ← ישראל", role:"בתם של ישראל ושרה שוב · אשתו של ולנטין", bio:"נולדה ב-12.9.1935 במושבת חב\"ד שצ'דרין בבלארוס. גדלה בניילבן בקרים, ניצלה בפינוי לקרסנודאר ב-1942, חיה בגר\"ס סימפרופול עם ולנטין (שינתה פטרונים ב-1987 לאיבנובנה) ועלתה לישראל.", src:"תיעוד משפחתי + יד ושם 7050330" },
+          ru:{ name:"Ольга Шуб-Маламуд", years:"род. 12.09.1935", flag:"🇧🇾 Щедрин → Израиль", role:"Дочь Израиля и Сары Шуб · супруга Валентина", bio:"Родилась 12.09.1935 в м. Щедрин (Беларусь). Выросла в Найлебене (Крым), пережила эвакуацию 1941–1942 гг., жила в пос. ГРЭС (Симферополь) с Валентином (с 1987 г. — Ивановна).", src:"Семейные документы + Яд Вашем 7050330" },
+          en:{ name:"Olga Shub-Malamud", years:"b. 12 Sep 1935", flag:"🇧🇾 Shchedrin → Israel", role:"Daughter of Israel & Sara Shub · Wife of Valentin", bio:"Born 12 Sep 1935 in Chabad colony Shchedrin, Belarus. Raised in Nayleben (Crimea), survived 1941–42 WWII evacuation, lived in Gresovskiy (Simferopol) with Valentin, and immigrated to Israel.", src:"Family records & Yad Vashem 7050330" }
+        }
+      },
+      { id:"aleksandr_shub_1926", gen:4, col:10.1, branch:"shub", isNew:true, photo:IMG.doc1942, initials:"АШ", orig:"Шуб Александр",
+        t:{
+          he:{ name:"אלכסנדר שוב", years:"נולד ב-1926 ✨", flag:"🌊 פאודוסיה / ניילבן", role:"בנם הבכור של ישראל ושרה שוב", bio:"נחשף בשורה 136 של מסמך הפינוי מ-1942! למד בכיתה ה' בפאודוסיה לפני המלחמה ועבד בגיל 16 בקולחוז המפונים בחבל קרסנודאר.", src:"יד ושם תיק 7050291" },
+          ru:{ name:"Александр Шуб", years:"род. 1926 ✨", flag:"🌊 Феодосия / Найлебен", role:"Старший сын Израиля и Сары Шуб", bio:"Обнаружен в строке 136 списка эвакуации 1942 г.! До войны учился в 5 классе в Феодосии, в 16 лет работал в колхозе «II пятилетки» в эвакуации в Краснодарском крае.", src:"Яд Вашем 7050291 (ГАРФ л. 8)" },
+          en:{ name:"Aleksandr Shub", years:"b. 1926 ✨", flag:"🌊 Feodosia / Nayleben", role:"Oldest Son of Israel & Sara Shub", bio:"Uncovered on Row 136 of the 1942 evacuation microfilm! Attended 5th grade in Feodosia before WWII and worked at Kolkhoz 2nd Five-Year Plan in Krasnodar Kray at age 16.", src:"Yad Vashem 7050291" }
+        }
+      },
+      { id:"boris_shub", gen:4, col:11.7, branch:"shub", isNew:true, photo:IMG.graveBoris, initials:"БШ", orig:"Шуб Борис",
+        link:"https://gravez.me/en/deceased/2BDC9630-E2F6-4B1E-B00D-CE6BFEDA99F4",
+        t:{
+          he:{ name:"בוריס שוב", years:"6.11.1930 – 6.8.2000 ✨", flag:"🇮🇱 סימפרופול ← חיפה", role:"בנם של ישראל ושרה שוב · בעלה של ציליה", bio:"מצבתו נמצאה בשדה יהושע בחיפה (חלקה סט, שורה 73, קבר 66 – 'בן ישראל ושרה')! על המצבה חקוק 6.11.1930–6.8.2000 והקדשה ברוסית לזכר אשתו ציליה שוב (1929–1991, סימפרופול).", src:"צילום מצבה ב-Gravez חיפה + יד ושם 7050322" },
+          ru:{ name:"Борис Шуб", years:"06.11.1930 – 06.08.2000 ✨", flag:"🇮🇱 Симферополь → Хайфа", role:"Сын Израиля и Сары Шуб · супруг Цили", bio:"Найдено фото памятника на кладбище Сде-Йеошуа в Хайфе («сын Исраэля и Сары», уч. סט, ряд 73, место 66): 6.11.1930 – 6.8.2000 и надпись «в память о ШУБ ЦИЛЕ 1929–1991 г. Симферополь».", src:"Фото памятника Gravez (Хайфа) + Яд Вашем 7050322" },
+          en:{ name:"Boris Shub", years:"6 Nov 1930 – 6 Aug 2000 ✨", flag:"🇮🇱 Simferopol → Haifa", role:"Son of Israel & Sara Shub · Husband of Tsilya", bio:"Gravestone photographed at Haifa Sde Yehoshua Cemetery ('son of Israel and Sara', Plot סט, Row 73, Spot 66): 6.11.1930 – 6.8.2000, with memorial inscription to his wife Tsilya Shub (1929–1991, Simferopol).", src:"Gravez Haifa Gravestone Photo & YV 7050322" }
+        }
+      },
+      { id:"tsilya_shub", gen:4, col:12.9, branch:"shub", isNew:true, photo:IMG.graveBoris, initials:"ЦШ", orig:"Шуб Циля",
+        t:{
+          he:{ name:"ציליה שוב", years:"1929 – 1991 ✨", flag:"🌊 סימפרופול", role:"אשתו של בוריס שוב", bio:"נחשפה מתוך ההקדשה ברוסית על מצבת בעלה בוריס שוב בחיפה: 'לזכר שוב ציליה, 1929–1991, העיר סימפרופול'.", src:"צילום מצבת בוריס שוב בחיפה" },
+          ru:{ name:"Циля Шуб", years:"1929 – 1991 ✨", flag:"🌊 Симферополь", role:"Супруга Бориса Шуба", bio:"Установлена благодаря мемориальной надписи на памятнике мужа Бориса Шуба в Хайфе: «в память о ШУБ ЦИЛЕ 1929–1991 г. Симферополь».", src:"Памятник Бориса Шуба в Хайфе" },
+          en:{ name:"Tsilya Shub", years:"1929 – 1991 ✨", flag:"🌊 Simferopol", role:"Wife of Boris Shub", bio:"Discovered via the Russian memorial inscription engraved on her husband Boris Shub's gravestone in Haifa: 'In memory of Shub Tsilya, 1929–1991, city of Simferopol'.", src:"Boris Shub's Haifa Gravestone" }
+        }
+      },
+      { id:"bronya_shub", gen:4, col:14.5, branch:"levin", isNew:false, photo:IMG.doc1942, initials:"БЛ", orig:"Левина (Шуб) Броня",
+        t:{
+          he:{ name:"ברוניה לוינה (שוב)", years:"1928 – 2022", flag:"🇮🇱 ניילבן ← אשדוד", role:"בתם של ישראל ושרה שוב · אשתו של מיטיה לוין", bio:"נולדה ב-1928 (מופיעה בפינוי 1942 כ'טוניה שוב'). נישאה למיטיה (דמיטרי) לוין, גידלה משפחה ענפה, עלתה לאשדוד ונפטרה ב-2022.", src:"תיעוד משפחתי + יד ושם 7050304" },
+          ru:{ name:"Броня Левина (Шуб)", years:"1928 – 2022", flag:"🇮🇱 Найлебен → Ашдод", role:"Дочь Израиля и Сары Шуб · супруга Мити Левина", bio:"Родилась в 1928 г. (в списке 1942 г. — «Тоня Шуб»). Вышла замуж за Митю (Дмитрия) Левина, жила в Ашдоде, скончалась в 2022 г.", src:"Семейные данные + Яд Вашем 7050304" },
+          en:{ name:"Bronya Levina (née Shub)", years:"1928 – 2022", flag:"🇮🇱 Crimea → Ashdod", role:"Daughter of Israel & Sara Shub · Wife of Mitya", bio:"Born 1928 (listed as 'Tonya Shub' in 1942 evacuation). Married Mitya (Dmitry) Levin, lived in Ashdod, Israel, and passed away in 2022.", src:"Family records & Yad Vashem 7050304" }
+        }
+      },
+      { id:"mitya_levin", gen:4, col:15.7, branch:"levin", isNew:true, photo:"", initials:"МЛ", orig:"Дмитрий (Митя) Левин",
+        t:{
+          he:{ name:"מיטיה (דמיטרי) לוין", years:"המאה ה-20 ✨", flag:"🇮🇱 אשדוד", role:"בעלה של ברוניה לוינה (שוב)", bio:"בעלה של ברוניה לוינה (לבית שוב) ואביו של בוריס לוין וילדיהם הנוספים.", src:"מידע משפחתי חדש" },
+          ru:{ name:"Митя (Дмитрий) Левин", years:"XX век ✨", flag:"🇮🇱 Ашдод", role:"Супруг Брони Левиной (Шуб)", bio:"Муж Брони Левиной (Шуб), отец Бориса Левина и других детей.", src:"Новые семейные сведения" },
+          en:{ name:"Mitya (Dmitry) Levin", years:"20th Century ✨", flag:"🇮🇱 Ashdod", role:"Husband of Bronya Levina (née Shub)", bio:"Husband of Bronya Levina (née Shub) and father of Boris Levin and siblings.", src:"New family information" }
+        }
+      },
+      { id:"mikhail_shub", gen:4, col:17.3, branch:"shub", isNew:true, photo:IMG.graveMikhail, initials:"МШ", orig:"Шуб Михаил (Марк / Дмитрий)",
+        link:"https://gravez.me/en/deceased/8B74659E-E040-40B3-9CF2-91C7A6D07175",
+        t:{
+          he:{ name:"מיכאל / מארק / דמיטרי שוב", years:"5.1.1939 – 11.10.2025 ✨", flag:"🇮🇱 ירקון פ\"ת", role:"בנם הצעיר של ישראל ושרה שוב", bio:"מצבתו המצולמת נמצאה בבית העלמין ירקון פתח תקווה (חלקה ד1, שורה ג, קבר 1 – רשום 'בן ישראל ושרה'): 05.01.1939–11.10.2025, 'לבעל, לאב ולסב האהוב' – ענף חי במרכז הארץ!", src:"צילום מצבה ב-Gravez פ\"ת ירקון + יד ושם 7050335" },
+          ru:{ name:"Михаил (Марк / Дмитрий) Шуб", years:"05.01.1939 – 11.10.2025 ✨", flag:"🇮🇱 Яркон (Петах-Тиква)", role:"Младший сын Израиля и Сары Шуб", bio:"Найдено фото памятника на кладбище Яркон (Петах-Тиква, уч. ד1, ряд ג, место 1, запись: «сын Исраэля и Сары»): ШУБ МИХАИЛ, 05.01.1939 – 11.10.2025, «Любимому мужу, отцу, дедушке».", src:"Фото памятника Gravez (Яркон) + Яд Вашем 7050335" },
+          en:{ name:"Mikhail (Mark / Dmitry) Shub", years:"5 Jan 1939 – 11 Oct 2025 ✨", flag:"🇮🇱 Petah Tikva Yarkon", role:"Youngest Son of Israel & Sara Shub", bio:"Gravestone photographed at Petah Tikva Yarkon Cemetery ('son of Israel and Sara', Plot ד1, Row ג, Spot 1): 05.01.1939 – 11.10.2025, inscribed 'To our beloved husband, father, grandfather'.", src:"Gravez Yarkon Gravestone Photo & YV 7050335" }
+        }
+      },
+
+      // GEN 5
+      { id:"vyacheslav_kobzar", gen:5, col:2.4, branch:"kobzar", isNew:false, photo:"", initials:"ВК", orig:"Кобзарь Вячеслав",
+        t:{
+          he:{ name:"ויאצ'סלב קובזר", years:"המאה ה-20", flag:"🌊 סימפרופול", role:"בנם של אלכסנדר ולנה קובזר", bio:"בנם של אלכסנדר קובזר ולנה (אלנה) מליטא. רשום כאוקראיני בסימפרופול. אביהם של יוליה ומקסים מנישואיו הקודמים לאינה.", src:"מסמכי משפחה" },
+          ru:{ name:"Вячеслав Кобзарь", years:"XX век", flag:"🌊 Симферополь", role:"Сын Александра и Елены Кобзарь", bio:"Сын Александра Кобзаря и Елены (Лены) из Литвы, Симферополь. Отец Юлии и Максима (в разводе с Инной).", src:"Семейные документы" },
+          en:{ name:"Vyacheslav Kobzar", years:"20th Century", flag:"🌊 Simferopol", role:"Son of Alexander & Lena Kobzar", bio:"Son of Alexander Kobzar and Lena (Elena) from Lithuania; father of Yulia and Maxim in Simferopol (divorced from Ina).", src:"Family documents" }
+        }
+      },
+      { id:"inna_malamud", gen:5, col:3.6, branch:"malamud", isNew:false, photo:"", initials:"ИХ", orig:"Хазанова (Маламуд) Инна",
+        t:{
+          he:{ name:"אינה חזנוב (מלמוד)", years:"נולדה ב-18.6.1970", flag:"🇮🇱 גר\"ס ← ישראל", role:"בתם של ולנטין ואולגה · נשואה לאלכסנדר חזנוב", bio:"נולדה ב-18.6.1970 ביישוב גר\"ס בסימפרופול לוולנטין ואולגה מלמוד. אמא של יוליה ומקסים מנישואיה הקודמים לויאצ'סלב קובזר (התגרשו באוקראינה). עלתה לישראל בקיץ 1999 ונשואה לאלכסנדר חזנוב (ללא ילדים משותפים).", src:"מסמכי משפחה + עדכון משפחתי" },
+          ru:{ name:"Инна (Ина) Хазанова (Маламуд)", years:"род. 18.06.1970", flag:"🇮🇱 ГРЭС → Израиль", role:"Дочь Валентина и Ольги · супруга Александра Хазанова", bio:"Родилась 18.06.1970 в пос. ГРЭС (Симферополь) в семье Валентина и Ольги Маламуд. Репатриировалась в Израиль летом 1999 г. с детьми Юлией и Максимом. В разводе с Вячеславом Кобзарём; замужем за Александром Хазановым (общих детей нет).", src:"Семейные документы" },
+          en:{ name:"Ina Khazanova (née Malamud)", years:"b. 18 Jun 1970", flag:"🇮🇱 GRES → Israel", role:"Daughter of Valentin & Olga · Married to Alexander Khazanov", bio:"Born 18 Jun 1970 in Gresovskiy (Simferopol GRES) to Valentin & Olga Malamud; made Aliyah to Israel in Summer 1999 with Yulia and Maxim. Divorced from Vyacheslav Kobzar; currently married to Alexander Khazanov (no shared children).", src:"Family documents" }
+        }
+      },
+      { id:"alexander_khazanov", gen:5, col:4.8, branch:"malamud", isNew:true, photo:"", initials:"АХ", orig:"Александр Хазанов",
+        t:{
+          he:{ name:"אלכסנדר חזנוב", years:"בעלה של אינה ✨", flag:"🇮🇱 ישראל", role:"בעלה של אינה חזנוב (ללא ילדים משותפים)", bio:"בעלה של אינה חזנוב (מלמוד). ללא ילדים משותפים עם אינה.", src:"מידע משפחתי חדש" },
+          ru:{ name:"Александр Хазанов", years:"Супруг Инны ✨", flag:"🇮🇱 Израиль", role:"Муж Инны (общих детей нет)", bio:"Муж Инны Хазановой (Маламуд). Общих детей в этом браке нет.", src:"Новые семейные сведения" },
+          en:{ name:"Alexander Khazanov", years:"Husband of Ina ✨", flag:"🇮🇱 Israel", role:"Husband of Ina Khazanova (No Shared Children)", bio:"Current husband of Ina Khazanova (Malamud); they have no children together.", src:"New family information" }
+        }
+      },
+      { id:"dina_sheri", gen:5, col:6.2, branch:"malamud", isNew:true, photo:"", initials:"ДШ", orig:"Дина Шери",
+        t:{
+          he:{ name:"דינה שרי", years:"דור 5 ✨", flag:"🇮🇱 ישראל", role:"בתה של סוניה מלמוד ואמו של ניק שרי", bio:"בתה של סוניה מלמוד מאשדוד ואמו של ניק שרי.", src:"מידע משפחתי חדש" },
+          ru:{ name:"Дина Шери", years:"Поколение 5 ✨", flag:"🇮🇱 Израиль", role:"Дочь Сони Маламуд · мать Ника Шери", bio:"Дочь Сони Маламуд и мать Ника Шери.", src:"Новые семейные данные" },
+          en:{ name:"Dina Sheri", years:"Generation 5 ✨", flag:"🇮🇱 Israel", role:"Daughter of Sonya Malamud · Mother of Nick Sheri", bio:"Daughter of Sonya Malamud and mother of Nick Sheri.", src:"New family information" }
+        }
+      },
+      { id:"svetlana_shchukina", gen:5, col:7.9, branch:"malamud", isNew:false, photo:"", initials:"СЩ", orig:"Щукина Светлана",
+        t:{
+          he:{ name:"סבטלנה שצ'וקין (מלמוד)", years:"נולדה ב-1966", flag:"🇮🇱 גר\"ס ← ישראל", role:"בתם של ולנטין ואולגה · אשתו של אלכסנדר", bio:"נולדה ב-1966 ביישוב גר\"ס בסימפרופול. נשואה לאלכסנדר שצ'וקין, אם לניקולאי ולאיליה, עלתה לישראל עד 1998.", src:"מסמכי משפחה" },
+          ru:{ name:"Светлана Щукина (Маламуд)", years:"род. 1966", flag:"🇮🇱 ГРЭС → Израиль", role:"Дочь Валентина и Ольги · супруга Александра", bio:"Родилась в 1966 г. в пос. ГРЭС (Симферополь). Супруга Александра Щукина, мать Николая и Ильи; репатриировалась в Израиль до 1998 г.", src:"Семейные документы" },
+          en:{ name:"Svetlana Shchukina (née Malamud)", years:"b. 1966", flag:"🇮🇱 GRES → Israel", role:"Daughter of Valentin & Olga · Wife of Alexander", bio:"Born 1966 in Gresovskiy (Simferopol); married Alexander Shchukin, mother of Nikolai and Ilya; immigrated to Israel by 1998.", src:"Family documents" }
+        }
+      },
+      { id:"alexander_shchukin", gen:5, col:9.1, branch:"malamud", isNew:false, photo:"", initials:"АЩ", orig:"Александр Щукин",
+        t:{
+          he:{ name:"אלכסנדר שצ'וקין", years:"המאה ה-20", flag:"🇮🇱 קרים ← ישראל", role:"בעלה של סבטלנה ואביהם של ניקולאי ואיליה", bio:"בעלה של סבטלנה ואביהם של ניקולאי ואיליה.", src:"מסמכי משפחה" },
+          ru:{ name:"Александр Щукин", years:"XX век", flag:"🇮🇱 Крым → Израиль", role:"Супруг Светланы, отец Николая и Ильи", bio:"Супруг Светланы Щукиной, отец Николая и Ильи.", src:"Семейные документы" },
+          en:{ name:"Alexander Shchukin", years:"20th Century", flag:"🇮🇱 Crimea → Israel", role:"Husband of Svetlana & Father of Nikolai & Ilya", bio:"Husband of Svetlana Shchukina and father of Nikolai and Ilya Shchukin.", src:"Family documents" }
+        }
+      },
+      { id:"galina_volkov", gen:5, col:12.3, branch:"shub", isNew:true, photo:IMG.pot1996, initials:"ГВ", orig:"Волкова (Шуб) Галина",
+        t:{
+          he:{ name:"גלינה וולקובה (לבית שוב)", years:"דף עד: 24.3.1996 ✨", flag:"🇮🇱 קריית חיים", role:"בתם של בוריס וציליה שוב · נכדתו של ישראל", bio:"חתמה ב-24.3.1996 בקריית חיים (רח' אלונים 45) על דף העד ביד ושם לזכר סבה ישראל שוב – משתייכת לענף חיפה של בוריס וציליה שוב!", src:"סריקת דף עד יד ושם 1182270" },
+          ru:{ name:"Галина Волкова (урожд. Шуб)", years:"лист показаний: 1996 ✨", flag:"🇮🇱 Кирьят-Хаим", role:"Дочь Бориса и Цили Шуб · внучка Израиля", bio:"24.03.1996 в Кирьят-Хаиме (Хайфа, ул. Алоним 45) заполнила Лист свидетельских показаний в Яд Вашем о дедушке Израиле Шубе (ветвь Бориса и Цили Шуб).", src:"Скан листа показаний Яд Вашем 1182270" },
+          en:{ name:"Galina Volkova (née Shub)", years:"1996 Testimony ✨", flag:"🇮🇱 Kiryat Haim", role:"Daughter of Boris & Tsilya Shub", bio:"Signed the handwritten Yad Vashem Page of Testimony on 24 Mar 1996 in Kiryat Haim (Haifa, 45 Alonim St.) for her grandfather Israel Shub.", src:"Yad Vashem Scanned Testimony 1182270" }
+        }
+      },
+      { id:"boris_levin", gen:5, col:14.5, branch:"levin", isNew:true, photo:"", initials:"БЛ", orig:"Борис Левин",
+        t:{
+          he:{ name:"בוריס לוין", years:"המאה ה-20 ✨", flag:"🇮🇱 ישראל", role:"בנם של ברוניה ומיטיה · בעלה של ליליה", bio:"אחד מילדיהם של ברוניה (שוב) ומיטיה לוין. נשוי לליליה ואביהן של טניה ואנה.", src:"מידע משפחתי חדש" },
+          ru:{ name:"Борис Левин", years:"XX век ✨", flag:"🇮🇱 Израиль", role:"Сын Брони и Мити Левиных · супруг Лилии", bio:"Сын Брони (Шуб) и Мити Левиных (у них было несколько детей). Женат на Лилии, отец Тани и Анны.", src:"Новые семейные данные" },
+          en:{ name:"Boris Levin", years:"20th Century ✨", flag:"🇮🇱 Israel", role:"Son of Bronya & Mitya · Husband of Liliya", bio:"Son of Bronya (née Shub) and Mitya Levin; married to Liliya and father of Tanya and Anna.", src:"New family information" }
+        }
+      },
+      { id:"liliya_levin", gen:5, col:15.7, branch:"levin", isNew:true, photo:"", initials:"ЛЛ", orig:"Лилия Левина",
+        t:{
+          he:{ name:"ליליה לוין", years:"המאה ה-20 ✨", flag:"🇮🇱 ישראל", role:"אשתו של בוריס לוין", bio:"נשואה לבוריס לוין ואמן של טניה ואנה.", src:"מידע משפחתי חדש" },
+          ru:{ name:"Лилия Левина", years:"XX век ✨", flag:"🇮🇱 Израиль", role:"Супруга Бориса Левина", bio:"Жена Бориса Левина, мать Тани и Анны.", src:"Новые семейные данные" },
+          en:{ name:"Liliya Levin", years:"20th Century ✨", flag:"🇮🇱 Israel", role:"Wife of Boris Levin", bio:"Married to Boris Levin; mother of Tanya and Anna.", src:"New family information" }
+        }
+      },
+
+      // GEN 6
+      { id:"vadim_andreyev", gen:6, col:1.2, branch:"kobzar", isNew:true, photo:"", initials:"ВА", orig:"Вадим Андреев",
+        t:{
+          he:{ name:"ואדים אנדרייב", years:"בעלה של יוליה ✨", flag:"🇮🇱 ישראל", role:"בעלה של יוליה ואביהם של עידן וליאן", bio:"נשוי ליוליה אנדרייב (לבית קובזר), ואביהם של עידן (2022) וליאן (ינואר 2026).", src:"מידע משפחתי חדש" },
+          ru:{ name:"Вадим Андреев", years:"Супруг Юлии ✨", flag:"🇮🇱 Израиль", role:"Муж Юлии, отец Идана и Лиан", bio:"Супруг Юлии Андреевой (Кобзарь), отец Идана (2022) и Лиан (январь 2026).", src:"Новые семейные данные" },
+          en:{ name:"Vadim Andreyev", years:"Husband of Yulia ✨", flag:"🇮🇱 Israel", role:"Husband of Yulia · Father of Idan & Lian", bio:"Married to Yulia Andreyeva (née Kobzar); father of Idan (2022) and Lian (Jan 2026).", src:"New family information" }
+        }
+      },
+      { id:"yulia_kobzar", gen:6, col:2.4, branch:"kobzar", isNew:false, photo:"", initials:"ЮА", orig:"Андреева (Кобзарь) Юлия",
+        t:{
+          he:{ name:"יוליה אנדרייב (קובזר)", years:"נולדה ב-1992", flag:"🇮🇱 סימפרופול ← ישראל", role:"בתם של ויאצ'סלב ואינה · נשואה לוואדים אנדרייב", bio:"נולדה ב-1992 בסימפרופול, עלתה לישראל בקיץ 1999. נשואה לוואדים אנדרייב ואמם של עידן (2022) וליאן (ינואר 2026).", src:"מסמכי משפחה + עדכון משפחתי" },
+          ru:{ name:"Юлия Андреева (Кобзарь)", years:"род. 1992", flag:"🇮🇱 Симферополь → Израиль", role:"Дочь Вячеслава и Инны · супруга Вадима Андреева", bio:"Родилась в 1992 г. в Симферополе, репатриировалась в Израиль летом 1999 г. Замужем за Вадимом Андреевым, мама Идана (2022) и Лиан (январь 2026).", src:"Семейные данные" },
+          en:{ name:"Yulia Andreyeva (née Kobzar)", years:"b. 1992", flag:"🇮🇱 Simferopol → Israel", role:"Daughter of Vyacheslav & Ina · Married to Vadim Andreyev", bio:"Born 1992 in Simferopol, Crimea; immigrated to Israel in Summer 1999. Married to Vadim Andreyev; mother of Idan (2022) and Lian (Jan 2026).", src:"Family records" }
+        }
+      },
+      { id:"maxim_kobzar", gen:6, col:3.8, branch:"kobzar", isNew:false, photo:"", initials:"МК", orig:"Максим Кобзарь",
+        t:{
+          he:{ name:"מקסים קובזר", years:"נולד ב-1997", flag:"🇮🇱 סימפרופול ← ישראל", role:"בנם של ויאצ'סלב ואינה · נשוי ליעל ברגר", bio:"נולד ב-1997 בסימפרופול שבקרים ועלה לישראל בקיץ 1999 בגיל שנתיים. נשוי ליעל ברגר. מאחד את שושלות קובזר (אוקראינה), ליטא (לנה), מלמוד ושוב!", src:"מסמכי משפחה + עדכון משפחתי" },
+          ru:{ name:"Максим Кобзарь", years:"род. 1997", flag:"🇮🇱 Симферополь → Израиль", role:"Сын Вячеслава и Инны · женат на Яэль Бергер", bio:"Родился в 1997 г. в Симферополе (Крым), репатриировался в Израиль летом 1999 г. Женат на Яэль Бергер. Объединяет украинский род Кобзарей, литовские корни Лены и еврейские роды Маламуд и Шуб!", src:"Семейные документы" },
+          en:{ name:"Maxim Kobzar", years:"b. 1997", flag:"🇮🇱 Simferopol → Israel", role:"Son of Vyacheslav & Ina · Married to Yael Berger", bio:"Born 1997 in Simferopol, Crimea; made Aliyah to Israel in Summer 1999 at age 2. Married to Yael Berger. Unites the Ukrainian Kobzar lineage, Lena's Lithuanian roots, and the Malamud & Shub dynasties.", src:"Family documents" }
+        }
+      },
+      { id:"yael_berger", gen:6, col:5.0, branch:"kobzar", isNew:true, photo:"", initials:"ЯБ", orig:"Яэль Бергер",
+        t:{
+          he:{ name:"יעל ברגר", years:"אשתו של מקסים ✨", flag:"🇮🇱 ישראל", role:"אשתו של מקסים קובזר", bio:"נשואה למקסים קובזר.", src:"מידע משפחתי חדש" },
+          ru:{ name:"Яэль Бергер", years:"Супруга Максима ✨", flag:"🇮🇱 Израиль", role:"Жена Максима Кобзаря", bio:"Замужем за Максимом Кобзарём.", src:"Новые семейные данные" },
+          en:{ name:"Yael Berger", years:"Wife of Maxim ✨", flag:"🇮🇱 Israel", role:"Wife of Maxim Kobzar", bio:"Married to Maxim Kobzar.", src:"New family information" }
+        }
+      },
+      { id:"nick_sheri", gen:6, col:6.2, branch:"malamud", isNew:true, photo:"", initials:"НШ", orig:"Ник Шери",
+        t:{
+          he:{ name:"ניק שרי", years:"דור 6 ✨", flag:"🇮🇱 ישראל", role:"בנה של דינה שרי (נכדה של סוניה מלמוד)", bio:"בנה של דינה שרי ונכדה של סוניה מלמוד.", src:"מידע משפחתי חדש" },
+          ru:{ name:"Ник Шери", years:"Поколение 6 ✨", flag:"🇮🇱 Израиль", role:"Сын Дины Шери (внук Сони Маламуд)", bio:"Сын Дины Шери, внук Сони Маламуд.", src:"Новые семейные данные" },
+          en:{ name:"Nick Sheri", years:"Generation 6 ✨", flag:"🇮🇱 Israel", role:"Son of Dina Sheri (Grandson of Sonya Malamud)", bio:"Son of Dina Sheri and grandson of Sonya Malamud.", src:"New family information" }
+        }
+      },
+      { id:"nikolai_shchukin", gen:6, col:7.9, branch:"malamud", isNew:false, photo:"", initials:"НЩ", orig:"Николай Щукин",
+        t:{
+          he:{ name:"ניקולאי שצ'וקין", years:"נולד ב-1987", flag:"🇮🇱 קרים ← ישראל", role:"בנם של סבטלנה ואלכסנדר · אחיו של איליה", bio:"נולד ב-1987, בנם של סבטלנה ואלכסנדר ואחיו של איליה שצ'וקין. עלה לישראל עם הוריו עד 1998.", src:"מסמכי משפחה" },
+          ru:{ name:"Николай Щукин", years:"род. 1987", flag:"🇮🇱 Крым → Израиль", role:"Сын Светланы и Александра · брат Ильи", bio:"Родился в 1987 г., сын Светланы и Александра и брат Ильи Щукина; репатриировался в Израиль с родителями до 1998 г.", src:"Семейные документы" },
+          en:{ name:"Nikolai Shchukin", years:"b. 1987", flag:"🇮🇱 Crimea → Israel", role:"Son of Svetlana & Alexander · Brother of Ilya", bio:"Born 1987, son of Svetlana & Alexander and brother of Ilya Shchukin; immigrated to Israel with his parents by 1998.", src:"Family documents" }
+        }
+      },
+      { id:"ilya_shchukin", gen:6, col:9.1, branch:"malamud", isNew:true, photo:"", initials:"ИЩ", orig:"Илья Щукин",
+        t:{
+          he:{ name:"איליה שצ'וקין", years:"דור 6 ✨", flag:"🇮🇱 ישראל", role:"בנם של סבטלנה ואלכסנדר · אחיו של ניקולאי", bio:"בנם של סבטלנה ואלכסנדר שצ'וקין ואחיו של ניקולאי שצ'וקין.", src:"מידע משפחתי חדש" },
+          ru:{ name:"Илья Щукин", years:"Поколение 6 ✨", flag:"🇮🇱 Израиль", role:"Сын Светланы и Александра · брат Николая", bio:"Сын Светланы и Александра Щукиных и брат Николая Щукина.", src:"Новые семейные данные" },
+          en:{ name:"Ilya Shchukin", years:"Generation 6 ✨", flag:"🇮🇱 Israel", role:"Son of Svetlana & Alexander · Brother of Nikolai", bio:"Son of Svetlana & Alexander Shchukin and brother of Nikolai Shchukin.", src:"New family information" }
+        }
+      },
+      { id:"tanya_levin", gen:6, col:14.1, branch:"levin", isNew:true, photo:"", initials:"ТЛ", orig:"Таня (дочь Бориса и Лилии)",
+        t:{
+          he:{ name:"טניה (נשואה)", years:"דור 6 ✨", flag:"🇮🇱 ישראל", role:"בת-דודה שנייה (בתם של בוריס וליליה לוין)", bio:"בתם של בוריס וליליה לוין ונכדתם של ברוניה ומיטיה. נשואה ואמא לריטה ויניב.", src:"מידע משפחתי חדש" },
+          ru:{ name:"Таня (замужем)", years:"Поколение 6 ✨", flag:"🇮🇱 Израиль", role:"Троюродная сестра (дочь Бориса и Лилии)", bio:"Дочь Бориса и Лилии Левиных, внучка Брони и Мити. Замужем, мама двоих детей: Риты и Янива.", src:"Новые семейные данные" },
+          en:{ name:"Tanya (Married)", years:"Generation 6 ✨", flag:"🇮🇱 Israel", role:"Second Cousin (Daughter of Boris & Liliya Levin)", bio:"Daughter of Boris & Liliya Levin and granddaughter of Bronya & Mitya; married, mother of Rita and Yaniv.", src:"New family information" }
+        }
+      },
+      { id:"anna_levin", gen:6, col:16.1, branch:"levin", isNew:true, photo:"", initials:"АЛ", orig:"Анна (дочь Бориса и Лилии)",
+        t:{
+          he:{ name:"אנה (נשואה)", years:"דור 6 ✨", flag:"🇮🇱 ישראל", role:"בת-דודה שנייה (בתם של בוריס וליליה לוין)", bio:"בתם של בוריס וליליה לוין ונכדתם של ברוניה ומיטיה. נשואה ואמא ליוסי.", src:"מידע משפחתי חדש" },
+          ru:{ name:"Анна (замужем)", years:"Поколение 6 ✨", flag:"🇮🇱 Израиль", role:"Троюродная сестра (дочь Бориса и Лилии)", bio:"Дочь Бориса и Лилии Левиных, внучка Брони и Мити. Замужем, мама сына Йоси.", src:"Новые семейные данные" },
+          en:{ name:"Anna (Married)", years:"Generation 6 ✨", flag:"🇮🇱 Israel", role:"Second Cousin (Daughter of Boris & Liliya Levin)", bio:"Daughter of Boris & Liliya Levin and granddaughter of Bronya & Mitya; married, mother of Yossi.", src:"New family information" }
+        }
+      },
+
+      // GEN 7
+      { id:"idan", gen:7, col:1.2, branch:"kobzar", isNew:true, photo:"", initials:"ИД", orig:"Idan · עידן",
+        t:{
+          he:{ name:"עידן", years:"נולד ב-2022 ✨", flag:"🇮🇱 ישראל", role:"בנם של יוליה וואדים אנדרייב", bio:"בנם של יוליה אנדרייב (קובזר) וואדים אנדרייב, נולד ב-2022 בישראל.", src:"מידע משפחתי חדש" },
+          ru:{ name:"Идан", years:"род. 2022 ✨", flag:"🇮🇱 Израиль", role:"Сын Юлии и Вадима Андреевых", bio:"Сын Юлии и Вадима Андреевых, родился в 2022 году в Израиле.", src:"Новые семейные данные" },
+          en:{ name:"Idan", years:"b. 2022 ✨", flag:"🇮🇱 Israel", role:"Son of Yulia & Vadim Andreyev", bio:"Son of Yulia and Vadim Andreyev, born in 2022 in Israel.", src:"New family information" }
+        }
+      },
+      { id:"lian", gen:7, col:2.4, branch:"kobzar", isNew:true, photo:"", initials:"ЛИ", orig:"Lian · ליאן",
+        t:{
+          he:{ name:"ליאן", years:"נולדה בינואר 2026 ✨", flag:"🇮🇱 ישראל", role:"בתם של יוליה וואדים אנדרייב", bio:"בתם של יוליה אנדרייב (קובזר) וואדים אנדרייב, נולדה בינואר 2026 – הנצר הצעיר ביותר בעץ!", src:"מידע משפחתי חדש" },
+          ru:{ name:"Лиан", years:"род. январь 2026 ✨", flag:"🇮🇱 Израиль", role:"Дочь Юлии и Вадима Андреевых", bio:"Дочь Юлии и Вадима Андреевых, родилась в январе 2026 года — самый младший член семьи на древе!", src:"Новые семейные данные" },
+          en:{ name:"Lian", years:"b. Jan 2026 ✨", flag:"🇮🇱 Israel", role:"Daughter of Yulia & Vadim Andreyev", bio:"Daughter of Yulia and Vadim Andreyev, born in January 2026—the youngest member of the family tree!", src:"New family information" }
+        }
+      },
+      { id:"rita", gen:7, col:13.5, branch:"levin", isNew:true, photo:"", initials:"РТ", orig:"Рита (дочь Тани)",
+        t:{
+          he:{ name:"ריטה (נשואה)", years:"דור 7 ✨", flag:"🇮🇱 ישראל", role:"בתה של טניה (נינתם של ברוניה ומיטיה)", bio:"בתה של טניה ונכדתם של בוריס וליליה לוין – כבר נשואה!", src:"מידע משפחתי חדש" },
+          ru:{ name:"Рита (замужем)", years:"Поколение 7 ✨", flag:"🇮🇱 Израиль", role:"Дочь Тани (правнучка Брони и Мити)", bio:"Дочь Тани, внучка Бориса и Лилии Левиных, замужем.", src:"Новые семейные данные" },
+          en:{ name:"Rita (Married)", years:"Generation 7 ✨", flag:"🇮🇱 Israel", role:"Daughter of Tanya (Great-Granddaughter of Bronya & Mitya)", bio:"Daughter of Tanya and granddaughter of Boris & Liliya Levin; married.", src:"New family information" }
+        }
+      },
+      { id:"yaniv", gen:7, col:14.7, branch:"levin", isNew:true, photo:"", initials:"ЯН", orig:"Янив (сын Тани)",
+        t:{
+          he:{ name:"יניב", years:"דור 7 ✨", flag:"🇮🇱 ישראל", role:"בנה של טניה (נינם של ברוניה ומיטיה)", bio:"בנה של טניה ונכדם של בוריס וליליה לוין.", src:"מידע משפחתי חדש" },
+          ru:{ name:"Янив", years:"Поколение 7 ✨", flag:"🇮🇱 Израиль", role:"Сын Тани (правнук Брони и Мити)", bio:"Сын Тани, внук Бориса и Лилии Левиных.", src:"Новые семейные данные" },
+          en:{ name:"Yaniv", years:"Generation 7 ✨", flag:"🇮🇱 Israel", role:"Son of Tanya (Great-Grandson of Bronya & Mitya)", bio:"Son of Tanya and grandson of Boris & Liliya Levin.", src:"New family information" }
+        }
+      },
+      { id:"yossi", gen:7, col:16.1, branch:"levin", isNew:true, photo:"", initials:"ЙС", orig:"Йоси (сын Анны)",
+        t:{
+          he:{ name:"יוסי", years:"דור 7 ✨", flag:"🇮🇱 ישראל", role:"בנה של אנה (נינם של ברוניה ומיטיה)", bio:"בנה של אנה ונכדם של בוריס וליליה לוין.", src:"מידע משפחתי חדש" },
+          ru:{ name:"Йоси", years:"Поколение 7 ✨", flag:"🇮🇱 Израиль", role:"Сын Анны (правнук Брони и Мити)", bio:"Сын Анны, внук Бориса и Лилии Левиных.", src:"Новые семейные данные" },
+          en:{ name:"Yossi", years:"Generation 7 ✨", flag:"🇮🇱 Israel", role:"Son of Anna (Great-Grandson of Bronya & Mitya)", bio:"Son of Anna and grandson of Boris & Liliya Levin.", src:"New family information" }
+        }
+      }
+    ];
+
+    const unions = [
+      { id:"u_moisey_khaya", p1:"moisey_shub", p2:"khaya_shub", children:["israel_shub"] },
+      { id:"u_israel_sara", p1:"israel_shub", p2:"sara_shub", children:["olga_shub","aleksandr_shub_1926","boris_shub","bronya_shub","mikhail_shub"] },
+      { id:"u_alex_lena", p1:"alexander_kobzar", p2:"lena_kobzar", children:["vyacheslav_kobzar"] },
+      { id:"u_valentin_olga", p1:"valentin_malamud", p2:"olga_shub", children:["inna_malamud","svetlana_shchukina"] },
+      { id:"u_boris_tsilya", p1:"boris_shub", p2:"tsilya_shub", children:["galina_volkov"] },
+      { id:"u_bronya_mitya", p1:"bronya_shub", p2:"mitya_levin", children:["boris_levin"] },
+      { id:"u_slava_inna", p1:"vyacheslav_kobzar", p2:"inna_malamud", divorced:true, children:["yulia_kobzar","maxim_kobzar"] },
+      { id:"u_inna_khazanov", p1:"inna_malamud", p2:"alexander_khazanov", divorced:false, children:[] },
+      { id:"u_vadim_yulia", p1:"vadim_andreyev", p2:"yulia_kobzar", divorced:false, children:["idan","lian"] },
+      { id:"u_maxim_yael", p1:"maxim_kobzar", p2:"yael_berger", divorced:false, children:[] },
+      { id:"u_sveta_alex", p1:"svetlana_shchukina", p2:"alexander_shchukin", children:["nikolai_shchukin","ilya_shchukin"] },
+      { id:"u_boris_liliya", p1:"boris_levin", p2:"liliya_levin", children:["tanya_levin","anna_levin"] }
+    ];
+
+    const singleLinks = [
+      { parent:"kobzar_roots", children:["kobzar_parents"] },
+      { parent:"kobzar_parents", children:["alexander_kobzar"] },
+      { parent:"lithuania_roots", children:["lena_parents"] },
+      { parent:"lena_parents", children:["lena_kobzar"] },
+      { parent:"malamud_roots", children:["grigory_parents"] },
+      { parent:"grigory_parents", children:["grigory_malamud"] },
+      { parent:"grigory_malamud", children:["sonya_malamud","valentin_malamud"] },
+      { parent:"sonya_malamud", children:["dina_sheri"] },
+      { parent:"dina_sheri", children:["nick_sheri"] },
+      { parent:"bykhov_shchedrin_roots", children:["bykhov_cousins"] },
+      { parent:"betzalel", children:["khaya_shub"] },
+      { parent:"shaya", children:["sara_shub"] },
+      { parent:"tanya_levin", children:["rita","yaniv"] },
+      { parent:"anna_levin", children:["yossi"] }
+    ];
+
+    const galleryData = [
+      { img:IMG.graveBoris,
+        he:["מצבת בוריס שוב (1930–2000) וציליה שוב (1929–1991, סימפרופול)", "בית העלמין שדה יהושע בחיפה (חלקה סט, שורה 73, קבר 66) – רשום 'בוריס שוב בן ישראל' עם הקדשה לאשתו ציליה מסימפרופול."],
+        ru:["Памятник Бориса Шуба (1930–2000) и Цили Шуб (1929–1991, г. Симферополь)", "Кладбище Сде-Йеошуа в Хайфе (уч. סט, ряд 73, место 66): Борис Шуб, сын Исраэля и Сары, и память о супруге Циле Шуб."],
+        en:["Gravestone of Boris Shub (1930–2000) & Tsilya Shub (1929–1991, Simferopol)", "Haifa Sde Yehoshua Cemetery (Plot סט, Row 73, Spot 66): Boris Shub son of Israel & Sara, memorializing wife Tsilya Shub of Simferopol."]
+      },
+      { img:IMG.graveMikhail,
+        he:["מצבת האח הצעיר מיכאל (מארק / דמיטרי) שוב (1939–2025)", "בית העלמין ירקון פתח תקווה (חלקה ד1, שורה ג, קבר 1) – 'בן ישראל ושרה', נפטר ב-11.10.2025 ('לבעל, לאב ולסב האהוב')."],
+        ru:["Памятник младшего брата Михаила (Марка / Дмитрия) Шуба (1939–2025)", "Кладбище Яркон (Петах-Тиква): ШУБ МИХАИЛ, 05.01.1939 – 11.10.2025, сын Исраэля и Сары — «Любимому мужу, отцу, дедушке»."],
+        en:["Gravestone of Youngest Brother Mikhail (Mark / Dmitry) Shub (1939–2025)", "Petah Tikva Yarkon Cemetery: Mikhail Shub (05.01.1939 – 11.10.2025), son of Israel & Sara—'To our beloved husband, father, grandfather'."]
+      },
+      { img:IMG.doc1942,
+        he:["מיקרופילם הפינוי המקורי מ-1942 (GARF / יד ושם)", "דף 8, משפחה 53 (שורות 135–141): סרפימה (שרה) שוב (1903), אלכסנדר (1926), טוניה/ברוניה (1928), בוריס (1930), אולגה (1935), מארק (1939) והסבתא חיה בת בצלאל שוב (1865)."],
+        ru:["Оригинальный микрофильм списка эвакуации 1942 г. (ГАРФ / Яд Вашем)", "Лист 8, семья №53 (строки 135–141): Серафима (Сара) Шуб (1903), Александр (1926), Тоня/Броня (1928), Борис (1930), Ольга (1935), Марк (1939) и бабушка Хая Цалеровна Шуб (1865)."],
+        en:["Original 1942 Evacuation Ledger Microfilm (GARF / Yad Vashem)", "Sheet 8, Family #53 (Rows 135–141): Serafima (Sara) Shub (1903), Aleksandr (1926), Tonya/Bronya (1928), Boris (1930), Olga (1935), Mark (1939) & grandmother Khaya Tsalerovna Shub (1865)."]
+      },
+      { img:IMG.pot1996,
+        he:["דף העד בכתב יד של גלינה וולקובה (לבית שוב) – 1996", "דף העד ביד ושם (תיק 1182270) לזכר סבה ישראל שוב שנפל בחזית ב-1941, חתום בקריית חיים."],
+        ru:["Рукописный Лист свидетельских показаний Галины Волковой (Шуб), 1996 г.", "Документ Яд Вашем (№1182270) в память о дедушке Израиле Шубе, погибшем на фронте в 1941 г. (Кирьят-Хаим, Хайфа)."],
+        en:["1996 Handwritten Testimony by Galina Volkova (née Shub)", "Yad Vashem Page of Testimony (#1182270) honoring her grandfather Israel Shub, killed at the front in 1941."]
+      },
+      { img:IMG.kobzar1880,
+        he:["פייטן קובזר אוקראיני היסטורי (אוסטפ ורסאי, 1880)", "צילום היסטורי של נגן קובזה אוקראיני – המקור לשם המשפחה הקוזאקי 'קובזר' המתועד מ-1649."],
+        ru:["Украинский кобзарь Остап Вересай (фото 1880 г.)", "Исторический снимок народного певца-кобзаря — исток казацкой фамилии Кобзарь (известной с реестра 1649 г.)."],
+        en:["Ukrainian Kobzar Bard Ostap Veresai (1880 Photograph)", "19th-century photograph of a traditional Ukrainian kobza bard—origin of the Kobzar surname recorded since 1649."]
+      },
+      { img:IMG.vilnius,
+        he:["ליטא ההיסטורית (פריבלטיקה) – מולדת סבתא לנה קובזר", "נוף וילנה וליטא שממנה הגיעה סבתא לנה (אלנה) קובזר מצד אבא לחצי האי קרים."],
+        ru:["Историческая Литва (Прибалтика) — родина бабушки Лены Кобзарь", "Панорама Вильнюса (Литва), откуда родом бабушка по отцу Елена (Лена) Кобзарь."],
+        en:["Historic Lithuania (The Baltics) — Homeland of Grandma Lena Kobzar", "View of Vilnius, Lithuania, ancestral homeland of Paternal Grandmother Elena (Lena) Kobzar."]
+      },
+      { img:IMG.bykhovSyn,
+        he:["בית הכנסת המבוצר של סטארי ביחוב (המאה ה-17)", "מרכז הקהילה היהודית בסטארי ביחוב שבה חיו מויסיי שוב, חיה בת בצלאל וישראל שוב (1899)."],
+        ru:["Старобыховская синагога-крепость (XVII век)", "Исторический центр еврейской общины Старого Быхова, где жили Моисей Шуб, Хая Цалеровна и родился Израиль Шуб (1899)."],
+        en:["17th-Century Fortress Synagogue of Stary Bykhov, Belarus", "Historic center of the Stary Bykhov Jewish community where Moisey Shub, Khaya Tsalerovna & Israel Shub (b. 1899) lived."]
+      },
+      { img:IMG.tzemach,
+        he:["האדמו\"ר ה'צמח צדק' – מייסד מושבת חב\"ד שצ'דרין (1842)", "רבי מנחם מנדל שניאורסון שרכש את אדמות שצ'דרין בבלארוס – כפר הולדתה של סבתא אולגה שוב."],
+        ru:["Ребе Цемах Цедек — основатель колонии Хабада Щедрин (1842 г.)", "Третий Любавичский ребе Менахем Мендл Шнеерсон, основавший местечко Щедрин — родину бабушки Ольги Шуб."],
+        en:["The Tzemach Tzedek — Founder of Chabad Colony Shchedrin (1842)", "3rd Lubavitcher Rebbe Menachem Mendel Schneersohn, who founded Shchedrin, Belarus—birthplace of Grandma Olga Shub."]
+      },
+      { img:IMG.simferopol,
+        he:["סימפרופול ההיסטורית, חצי האי קרים", "העיר שבה נפגשו ענפי קובזר, ליטא, מלמוד ושוב – ושבה נולדו אינה, סבטלנה, יוליה ומקסים."],
+        ru:["Исторический Симферополь (Крым)", "Город, где соединились ветви Кобзарь, Литвы, Маламуд и Шуб и родились Инна, Светлана, Юлия и Максим."],
+        en:["Historic Simferopol, Crimea", "The city uniting the Kobzar, Lithuanian, Malamud, and Shub branches—birthplace of Ina, Svetlana, Yulia, and Maxim."]
+      },
+      { img:IMG.shchedrin1914,
+        he:["חיי משפחה יהודיים בשצ'דרין (סתיו 1914, ארכיון KehilaLinks)", "תצלום היסטורי של משפחות יהודיות במושבת שצ'דרין בבלארוס ערב מלחמת העולם הראשונה."],
+        ru:["Еврейские семьи в Щедрине (осень 1914 г., KehilaLinks)", "Исторический снимок жителей колонии Щедрин (Беларусь) накануне Первой мировой войны."],
+        en:["Jewish Families in Shchedrin (Autumn 1914, KehilaLinks)", "Historic family photograph from the Shchedrin colony in Belarus on the eve of WWI."]
+      },
+      { img:IMG.shchedrinStreet,
+        he:["הרחוב הראשי במושבה שצ'דרין, בלארוס", "מראה אותנטי של בתי העץ ברחוב המרכזי של שצ'דרין – כפר הולדתה של סבתא אולגה שוב (1935)."],
+        ru:["Главная улица местечка Щедрин, Беларусь", "Исторический вид деревянных домов на главной улице Щедрина — родины бабушки Ольги Шуб (1935)."],
+        en:["Main Street in Shchedrin, Belarus", "Authentic view along the main road of Shchedrin—birthplace of Grandma Olga Shub (1935)."]
+      },
+      { img:IMG.shchedrinMon,
+        he:["אנדרטת הזיכרון לנספי גטו שצ'דרין (מרץ 1942)", "אנדרטה בשצ'דרין לזכר כ-2,000 יהודי המושבה שנרצחו במרץ 1942, ובהם סמואיל, חנה, ליה ובסיה שוב."],
+        ru:["Мемориал жертвам гетто в Щедрине (март 1942 г.)", "Памятник в Щедрине в честь около 2000 евреев колонии, погибших в марте 1942 г., включая Самуила, Хану, Лию и Басю Шуб."],
+        en:["Holocaust Memorial in Shchedrin (March 1942)", "Memorial to the ~2,000 Jews of Shchedrin murdered in March 1942, including Samuil, Khana, Liya, and Basya Shub."]
+      }
+    ];
+
+    // Layout & State
+    let lang = "he";
+    const COL_STEP = 234, ROW_STEP = 198, CARD_W = 206, CARD_H = 120, PAD_X = 60, PAD_Y = 55;
+    const nodeMap = {}, parentsOf = {}, childrenOf = {}, spouseOf = {}, formerSpouseOf = {};
+
+    nodes.forEach(n => {
+      n.x = PAD_X + (n.col - 1) * COL_STEP;
+      n.y = PAD_Y + (n.gen - 1) * ROW_STEP;
+      if (!n.photo) n.photo = makeAvatar(n.initials || "FM", n.branch);
+      nodeMap[n.id] = n;
+      parentsOf[n.id] = []; childrenOf[n.id] = []; spouseOf[n.id] = []; formerSpouseOf[n.id] = [];
+    });
+    unions.forEach(u => {
+      if (u.divorced) {
+        formerSpouseOf[u.p1].push(u.p2); formerSpouseOf[u.p2].push(u.p1);
+      } else {
+        spouseOf[u.p1].push(u.p2); spouseOf[u.p2].push(u.p1);
+      }
+      u.children.forEach(cid => {
+        if (!nodeMap[cid]) return;
+        parentsOf[cid].push(u.p1, u.p2);
+        childrenOf[u.p1].push(cid); childrenOf[u.p2].push(cid);
+      });
+    });
+    singleLinks.forEach(sl => {
+      sl.children.forEach(cid => {
+        if (!nodeMap[cid] || !nodeMap[sl.parent]) return;
+        parentsOf[cid].push(sl.parent); childrenOf[sl.parent].push(cid);
+      });
+    });
+
+    let selectedId = null;
+    const collapsedNodes = new Set();
+    const hiddenBranches = new Set();
+
+    function getDescendantCount(id, seen = new Set()) {
+      (childrenOf[id] || []).forEach(c => {
+        if (!seen.has(c)) { seen.add(c); getDescendantCount(c, seen); }
+      });
+      return seen.size;
+    }
+
+    function computeHiddenSet() {
+      const hidden = new Set();
+      nodes.forEach(n => { if (hiddenBranches.has(n.branch)) hidden.add(n.id); });
+      const desc = new Set();
+      const walk = (id) => {
+        (childrenOf[id] || []).forEach(c => {
+          if (!desc.has(c)) { desc.add(c); hidden.add(c); walk(c); }
+        });
+      };
+      collapsedNodes.forEach(cid => walk(cid));
+      // Hide spouses attached strictly to hidden descendants
+      desc.forEach(d => {
+        (spouseOf[d] || []).concat(formerSpouseOf[d] || []).forEach(s => {
+          if ((parentsOf[s] || []).length === 0) {
+            const allSpHidden = (spouseOf[s] || []).concat(formerSpouseOf[s] || []).every(x => hidden.has(x));
+            if (allSpHidden) hidden.add(s);
+          }
+        });
+      });
+      return hidden;
+    }
+
+    function toggleCollapse(id) {
+      if (collapsedNodes.has(id)) collapsedNodes.delete(id);
+      else collapsedNodes.add(id);
+      buildVisualTree();
+      if (selectedId && computeHiddenSet().has(selectedId)) clearHighlight();
+    }
+
+    function toggleBranchLayer(branch) {
+      if (hiddenBranches.has(branch)) hiddenBranches.delete(branch);
+      else hiddenBranches.add(branch);
+      renderLayersPanel();
+      buildVisualTree();
+      if (selectedId && computeHiddenSet().has(selectedId)) clearHighlight();
+    }
+
+    function showAllBranches() {
+      collapsedNodes.clear();
+      hiddenBranches.clear();
+      renderLayersPanel();
+      buildVisualTree();
+    }
+
+    function toggleLayersPanel() {
+      const p = document.getElementById("layers-panel");
+      p.classList.toggle("open");
+      if (p.classList.contains("open")) renderLayersPanel();
+    }
+
+    function renderLayersPanel() {
+      const u = UI[lang];
+      const colors = { kobzar:"var(--c-kobzar)", lithuania:"var(--c-lithuania)", malamud:"var(--c-malamud)", shub:"var(--c-shub)", levin:"var(--c-levin)" };
+      document.getElementById("layers-panel").innerHTML = `
+        <div style="font-size:12px;font-weight:700;margin-bottom:8px;color:var(--muted);">${u.layersTitle}</div>
+        ${u.legend.map(([b, lbl]) => `
+          <label class="layer-row">
+            <input type="checkbox" ${!hiddenBranches.has(b) ? "checked" : ""} onchange="toggleBranchLayer('${b}')" />
+            <i class="dot" style="background:${colors[b]}"></i>
+            <span>${lbl}</span>
+          </label>`).join("")}
+        <button class="btn" style="width:100%;justify-content:center;margin-top:8px;" onclick="showAllBranches()">${u.showAllBtn}</button>
+      `;
+    }
+
+    function setLang(l) {
+      if (!UI[l]) return;
+      lang = l;
+      try { localStorage.setItem("tree_lang", l); } catch(e){}
+      const u = UI[l];
+      document.documentElement.lang = l;
+      document.documentElement.dir = u.dir;
+
+      document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === l));
+      document.getElementById("ui-title").textContent = u.title;
+      document.getElementById("ui-subtitle").textContent = u.subtitle.replace("{N}", nodes.length);
+      document.getElementById("search-box").placeholder = u.searchPh;
+      document.getElementById("ui-share").textContent = u.share;
+      document.getElementById("tab-visual").textContent = u.tabs.visual;
+      document.getElementById("tab-list").textContent = u.tabs.list.replace("{N}", nodes.length);
+      document.getElementById("tab-gallery").textContent = u.tabs.gallery;
+      document.getElementById("tab-doc1942").textContent = u.tabs.doc1942;
+      document.getElementById("tab-history").textContent = u.tabs.history;
+      document.getElementById("m-visual").textContent = u.mtabs.visual;
+      document.getElementById("m-list").textContent = u.mtabs.list;
+      document.getElementById("m-gallery").textContent = u.mtabs.gallery;
+      document.getElementById("m-doc1942").textContent = u.mtabs.doc1942;
+      document.getElementById("m-history").textContent = u.mtabs.history;
+      document.getElementById("ui-center-me").textContent = u.centerMe;
+      document.getElementById("ui-layers-btn").textContent = u.layersBtn;
+      document.getElementById("btn-show-all").textContent = u.showAllBtn;
+      document.getElementById("btn-clear-hi").textContent = u.clearHi;
+      document.getElementById("ui-gal-title").textContent = u.galTitle;
+      document.getElementById("ui-gal-desc").textContent = u.galDesc;
+
+      const colors = { kobzar:"var(--c-kobzar)", lithuania:"var(--c-lithuania)", malamud:"var(--c-malamud)", shub:"var(--c-shub)", levin:"var(--c-levin)" };
+      document.getElementById("ui-legend").innerHTML = u.legend.map(([b, lbl]) =>
+        `<span class="leg-item" onclick="focusBranch('${b}')"><i class="dot" style="background:${colors[b]}"></i>${lbl}</span>`
+      ).join("");
+
+      if (document.getElementById("layers-panel").classList.contains("open")) renderLayersPanel();
+      buildVisualTree();
+      populateViews();
+      if (selectedId) selectPerson(selectedId, false);
+    }
+
+    function buildVisualTree() {
+      const nodesLayer = document.getElementById("tree-nodes");
+      const svg = document.getElementById("tree-svg");
+      nodesLayer.innerHTML = ""; svg.innerHTML = "";
+      const u = UI[lang];
+      const hidden = computeHiddenSet();
+      const anyHidden = collapsedNodes.size > 0 || hiddenBranches.size > 0;
+      document.getElementById("btn-show-all").style.display = anyHidden ? "inline-flex" : "none";
+
+      const maxX = Math.max(...nodes.map(n => n.x)) + CARD_W + 140;
+      const maxY = Math.max(...nodes.map(n => n.y)) + CARD_H + 140;
+      const stage = document.getElementById("tree-stage");
+      stage.style.width = maxX + "px"; stage.style.height = maxY + "px";
+      svg.setAttribute("width", maxX); svg.setAttribute("height", maxY);
+
+      for (let g = 1; g <= 7; g++) {
+        const band = document.createElement("div");
+        band.className = "gen-band-bg" + (g % 2 === 0 ? " alt" : "");
+        band.style.top = (PAD_Y + (g - 1) * ROW_STEP - 38) + "px";
+        nodesLayer.appendChild(band);
+        [20, 1260, 2500].forEach(lx => {
+          const lbl = document.createElement("div");
+          lbl.className = "gen-band-label";
+          lbl.style.top = (PAD_Y + (g - 1) * ROW_STEP - 30) + "px";
+          lbl.style.left = lx + "px";
+          lbl.style.direction = u.dir;
+          lbl.textContent = u.gens[g];
+          nodesLayer.appendChild(lbl);
+        });
+      }
+
+      unions.forEach(un => {
+        const a = nodeMap[un.p1], b = nodeMap[un.p2];
+        if (!a || !b || hidden.has(un.p1) || hidden.has(un.p2)) return;
+        const left = a.x < b.x ? a : b, right = a.x < b.x ? b : a;
+        const yMid = left.y + CARD_H / 2, x1 = left.x + CARD_W, x2 = right.x, uMidX = (x1 + x2) / 2;
+        addSvgPath(svg, `M ${x1} ${yMid} L ${x2} ${yMid}`, [un.p1, un.p2], true, !!un.divorced);
+
+        const ring = document.createElement("div");
+        ring.className = "union-ring" + (un.divorced ? " divorced" : "");
+        ring.style.left = uMidX + "px"; ring.style.top = yMid + "px";
+        ring.textContent = un.divorced ? "💔" : "💍";
+        nodesLayer.appendChild(ring);
+
+        const visKids = un.children.filter(cid => !hidden.has(cid));
+        if (visKids.length) {
+          const busY = left.y + CARD_H + 38;
+          addSvgPath(svg, `M ${uMidX} ${yMid + 13} L ${uMidX} ${busY}`, [un.p1, un.p2, ...visKids]);
+          visKids.forEach(cid => {
+            const c = nodeMap[cid];
+            if (!c) return;
+            const cx = c.x + CARD_W / 2, cy = c.y;
+            addSvgPath(svg, `M ${uMidX} ${busY} L ${cx} ${busY} L ${cx} ${cy}`, [un.p1, un.p2, cid]);
+          });
+        }
+      });
+
+      singleLinks.forEach(sl => {
+        const p = nodeMap[sl.parent];
+        if (!p || hidden.has(sl.parent)) return;
+        const px = p.x + CARD_W / 2, py = p.y + CARD_H, busY = py + 34;
+        sl.children.forEach(cid => {
+          const c = nodeMap[cid];
+          if (!c || hidden.has(cid)) return;
+          const cx = c.x + CARD_W / 2, cy = c.y;
+          addSvgPath(svg, `M ${px} ${py} L ${px} ${busY} L ${cx} ${busY} L ${cx} ${cy}`, [sl.parent, cid]);
+        });
+      });
+
+      nodes.forEach(n => {
+        if (hidden.has(n.id)) return;
+        const tr = n.t[lang];
+        const card = document.createElement("div");
+        card.id = "card-" + n.id;
+        card.className = `node-card b-${n.branch}`;
+        card.style.left = n.x + "px"; card.style.top = n.y + "px";
+        card.style.direction = u.dir;
+        const fb = makeAvatar(n.initials || "FM", n.branch);
+        card.innerHTML = `
+          <div class="nc-top">
+            <img class="nc-avatar" src="${n.photo}" alt="" onerror="this.onerror=null;this.src='${fb}'" />
+            <div class="nc-titles">
+              <div class="nc-name">${tr.name}</div>
+              <div class="nc-orig">${n.orig}</div>
+            </div>
+          </div>
+          <div class="nc-bottom">
+            <span class="nc-years">${tr.years}</span>
+            ${n.isNew ? `<span class="nc-badge">${u.newBadge}</span>` : `<span>${tr.flag}</span>`}
+          </div>`;
+        card.addEventListener("click", e => { e.stopPropagation(); selectPerson(n.id, false); });
+        nodesLayer.appendChild(card);
+
+        const descCount = getDescendantCount(n.id);
+        if (descCount > 0) {
+          const isCol = collapsedNodes.has(n.id);
+          const colBtn = document.createElement("button");
+          colBtn.type = "button";
+          colBtn.className = "collapse-pill" + (isCol ? " is-collapsed" : "");
+          colBtn.style.left = (n.x + CARD_W / 2) + "px";
+          colBtn.style.top = (n.y + CARD_H - 10) + "px";
+          colBtn.textContent = isCol ? `▸ +${descCount}` : "▾";
+          colBtn.title = isCol ? `+${descCount}` : "▾";
+          colBtn.addEventListener("click", e => { e.stopPropagation(); toggleCollapse(n.id); });
+          nodesLayer.appendChild(colBtn);
+        }
+      });
+    }
+
+    function addSvgPath(svg, d, ids, isSpouse, isDivorced) {
+      const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      path.setAttribute("d", d); path.setAttribute("fill", "none");
+      path.setAttribute("stroke", isDivorced ? "var(--muted)" : (isSpouse ? "var(--gold)" : "var(--line)"));
+      path.setAttribute("stroke-width", isSpouse ? "2.6" : "2.1");
+      if (isSpouse) path.setAttribute("stroke-dasharray", isDivorced ? "4,4" : "5,3");
+      if (isDivorced) path.dataset.divorced = "1";
+      path.setAttribute("stroke-linejoin", "round");
+      path.dataset.ids = ids.join(",");
+      svg.appendChild(path);
+    }
+
+    // Pan & Touch Pinch-Zoom
+    let panX = 0, panY = 0, scale = 0.78, isDragging = false, startX = 0, startY = 0, movedDist = 0;
+    let pinchStartDist = 0, pinchStartScale = 1, pinchMidX = 0, pinchMidY = 0;
+    const viewport = document.getElementById("view-visual"), stageEl = document.getElementById("tree-stage");
+
+    function applyTransform(smooth) {
+      stageEl.style.transition = smooth ? "transform 0.36s cubic-bezier(0.22,1,0.36,1)" : "none";
+      stageEl.style.transform = `translate(${panX}px, ${panY}px) scale(${scale})`;
+    }
+    viewport.addEventListener("mousedown", e => {
+      if (e.button !== 0) return;
+      isDragging = true; movedDist = 0; startX = e.clientX - panX; startY = e.clientY - panY;
+      viewport.classList.add("dragging");
+    });
+    window.addEventListener("mousemove", e => {
+      if (!isDragging) return;
+      const nx = e.clientX - startX, ny = e.clientY - startY;
+      movedDist += Math.hypot(nx - panX, ny - panY);
+      panX = nx; panY = ny; applyTransform(false);
+    });
+    window.addEventListener("mouseup", () => { isDragging = false; viewport.classList.remove("dragging"); });
+    viewport.addEventListener("click", () => {
+      document.getElementById("layers-panel").classList.remove("open");
+      if (movedDist < 6 && selectedId) clearHighlight();
+    });
+    viewport.addEventListener("wheel", e => {
+      e.preventDefault();
+      const rect = viewport.getBoundingClientRect();
+      zoomAtPoint(e.deltaY < 0 ? 1.13 : 0.88, e.clientX - rect.left, e.clientY - rect.top, false);
+    }, { passive: false });
+
+    viewport.addEventListener("touchstart", e => {
+      if (e.touches.length === 1) {
+        isDragging = true; movedDist = 0;
+        startX = e.touches[0].clientX - panX; startY = e.touches[0].clientY - panY;
+      } else if (e.touches.length === 2) {
+        isDragging = false;
+        pinchStartDist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+        pinchStartScale = scale;
+        const rect = viewport.getBoundingClientRect();
+        pinchMidX = (e.touches[0].clientX + e.touches[1].clientX) / 2 - rect.left;
+        pinchMidY = (e.touches[0].clientY + e.touches[1].clientY) / 2 - rect.top;
+      }
+    }, { passive: true });
+    viewport.addEventListener("touchmove", e => {
+      if (e.touches.length === 1 && isDragging) {
+        e.preventDefault();
+        const nx = e.touches[0].clientX - startX, ny = e.touches[0].clientY - startY;
+        movedDist += Math.hypot(nx - panX, ny - panY);
+        panX = nx; panY = ny; applyTransform(false);
+      } else if (e.touches.length === 2 && pinchStartDist > 0) {
+        e.preventDefault();
+        const dist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+        const newScale = Math.min(2.2, Math.max(0.22, pinchStartScale * (dist / pinchStartDist)));
+        zoomAtPoint(newScale / scale, pinchMidX, pinchMidY, false);
+      }
+    }, { passive: false });
+    viewport.addEventListener("touchend", () => { isDragging = false; pinchStartDist = 0; });
+
+    function zoomAtPoint(factor, mx, my, smooth) {
+      const next = Math.min(2.2, Math.max(0.22, scale * factor));
+      const ratio = next / scale;
+      panX = mx - (mx - panX) * ratio; panY = my - (my - panY) * ratio;
+      scale = next; applyTransform(smooth);
+    }
+    function zoomBy(factor) {
+      const rect = viewport.getBoundingClientRect();
+      zoomAtPoint(factor, rect.width / 2, rect.height / 2, true);
+    }
+    function centerOnPerson(id, targetScale) {
+      const n = nodeMap[id]; if (!n) return;
+      switchView("visual");
+      const rect = viewport.getBoundingClientRect();
+      scale = targetScale || (window.innerWidth < 820 ? 0.76 : 0.92);
+      const cx = n.x + CARD_W / 2, cy = n.y + CARD_H / 2;
+      const viewH = window.innerWidth < 820 && document.getElementById("inspector").classList.contains("open") ? rect.height * 0.28 : rect.height * 0.5;
+      panX = rect.width / 2 - cx * scale; panY = viewH - cy * scale;
+      applyTransform(true);
+    }
+    function fitFullTree() {
+      const rect = viewport.getBoundingClientRect();
+      const hidden = computeHiddenSet();
+      const vis = nodes.filter(n => !hidden.has(n.id));
+      if (!vis.length) return;
+      const minX = hidden.size ? Math.min(...vis.map(n => n.x)) - 40 : 0;
+      const maxX = Math.max(...vis.map(n => n.x)) + CARD_W + 60;
+      const minY = hidden.size ? Math.min(...vis.map(n => n.y)) - 45 : 0;
+      const maxY = Math.max(...vis.map(n => n.y)) + CARD_H + 60;
+      const boxW = maxX - minX, boxH = maxY - minY;
+      scale = Math.min(0.95, Math.max(0.20, Math.min((rect.width - 24) / boxW, (rect.height - 24) / boxH)));
+      panX = (rect.width - boxW * scale) / 2 - minX * scale;
+      panY = Math.max(12, (rect.height - boxH * scale) / 2) - minY * scale;
+      applyTransform(true);
+    }
+    function focusBranch(b) {
+      if (hiddenBranches.has(b)) { hiddenBranches.delete(b); buildVisualTree(); }
+      const map = { kobzar:"alexander_kobzar", lithuania:"lena_kobzar", malamud:"valentin_malamud", shub:"israel_shub", levin:"bronya_shub" };
+      selectPerson(map[b] || "alexander_kobzar", true);
+    }
+
+    function getBloodlineSet(id) {
+      const set = new Set([id]), up = [id], down = [id];
+      while (up.length) { const c = up.pop(); (parentsOf[c]||[]).forEach(p => { if (!set.has(p)) { set.add(p); up.push(p); } }); }
+      while (down.length) { const c = down.pop(); (childrenOf[c]||[]).forEach(k => { if (!set.has(k)) { set.add(k); down.push(k); } }); }
+      (spouseOf[id]||[]).forEach(s => set.add(s));
+      (formerSpouseOf[id]||[]).forEach(s => set.add(s));
+      return set;
+    }
+
+    function selectPerson(id, recenter) {
+      const n = nodeMap[id]; if (!n) return;
+      if (computeHiddenSet().has(id)) showAllBranches();
+      selectedId = id;
+      const hi = getBloodlineSet(id);
+      nodes.forEach(p => {
+        const el = document.getElementById("card-" + p.id); if (!el) return;
+        el.classList.toggle("selected", p.id === id);
+        el.classList.toggle("highlighted", p.id !== id && hi.has(p.id));
+        el.classList.toggle("dimmed", !hi.has(p.id));
+      });
+      document.querySelectorAll("#tree-svg path").forEach(path => {
+        const ids = (path.dataset.ids || "").split(",");
+        const active = ids.every(x => hi.has(x));
+        path.style.opacity = active ? "1" : "0.18";
+        path.setAttribute("stroke-width", active ? "3.2" : "1.8");
+        if (active) path.setAttribute("stroke", "var(--line-hi)");
+      });
+      document.getElementById("btn-clear-hi").style.display = "inline-flex";
+      openInspector(n);
+      if (recenter) centerOnPerson(id);
+    }
+
+    function clearHighlight() {
+      selectedId = null;
+      nodes.forEach(p => { const el = document.getElementById("card-" + p.id); if (el) el.classList.remove("selected","highlighted","dimmed"); });
+      document.querySelectorAll("#tree-svg path").forEach(path => {
+        path.style.opacity = "1";
+        const isSp = path.getAttribute("stroke-dasharray");
+        const isDiv = path.dataset.divorced === "1";
+        path.setAttribute("stroke", isDiv ? "var(--muted)" : (isSp ? "var(--gold)" : "var(--line)"));
+        path.setAttribute("stroke-width", isSp ? "2.6" : "2.1");
+      });
+      document.getElementById("btn-clear-hi").style.display = "none";
+      closeInspector();
+    }
+
+    function openInspector(n) {
+      const u = UI[lang].insp, tr = n.t[lang];
+      const fb = makeAvatar(n.initials || "FM", n.branch);
+      const imgEl = document.getElementById("insp-img");
+      imgEl.src = n.photo; imgEl.onerror = () => { imgEl.src = fb; };
+      document.getElementById("insp-name").textContent = tr.name;
+      document.getElementById("insp-orig").textContent = n.orig;
+      document.getElementById("insp-role").textContent = tr.role;
+
+      const parents = (parentsOf[n.id]||[]).map(id => nodeMap[id]).filter(Boolean);
+      const spouses = (spouseOf[n.id]||[]).map(id => nodeMap[id]).filter(Boolean);
+      const former = (formerSpouseOf[n.id]||[]).map(id => nodeMap[id]).filter(Boolean);
+      const kids = (childrenOf[n.id]||[]).map(id => nodeMap[id]).filter(Boolean);
+      const sibs = [];
+      parents.forEach(pr => (childrenOf[pr.id]||[]).forEach(cid => {
+        if (cid !== n.id && nodeMap[cid] && !sibs.some(s => s.id === cid)) sibs.push(nodeMap[cid]);
+      }));
+      const chips = arr => arr.map(x => `<span class="rel-chip" onclick="selectPerson('${x.id}', true)">👤 ${x.t[lang].name}</span>`).join("");
+
+      let relHtml = "";
+      if (spouses.length) relHtml += `<div class="insp-sec"><h4>${u.spouse}</h4><div class="rel-chips">${chips(spouses)}</div></div>`;
+      if (former.length) relHtml += `<div class="insp-sec"><h4>${u.formerSpouse}</h4><div class="rel-chips">${chips(former)}</div></div>`;
+      if (parents.length) relHtml += `<div class="insp-sec"><h4>${u.parents}</h4><div class="rel-chips">${chips(parents)}</div></div>`;
+      if (kids.length) relHtml += `<div class="insp-sec"><h4>${u.kids} (${kids.length})</h4><div class="rel-chips">${chips(kids)}</div></div>`;
+      if (sibs.length) relHtml += `<div class="insp-sec"><h4>${u.sibs} (${sibs.length})</h4><div class="rel-chips">${chips(sibs)}</div></div>`;
+
+      const hasWebPhoto = n.photo && !n.photo.startsWith("data:image/svg");
+      document.getElementById("insp-content").innerHTML = `
+        <div class="insp-sec">
+          <div><strong>${u.years}</strong> ${tr.years}</div>
+          <div><strong>${u.place}</strong> ${tr.flag}</div>
+        </div>
+        <div class="insp-sec"><h4>${u.bio}</h4><p style="margin:0;">${tr.bio}</p></div>
+        ${hasWebPhoto ? `<div class="insp-sec"><h4>${u.photo}</h4><img class="doc-thumb" src="${n.photo}" alt="" onclick="openLightbox('${n.photo}', '${tr.name.replace(/'/g,"")}')" /></div>` : ""}
+        ${relHtml}
+        <div class="insp-sec" style="background:var(--surface-2);padding:10px;border-radius:10px;border:1px solid var(--border);font-size:12px;">
+          <strong>${u.source}</strong> ${tr.src}
+          ${n.link ? `<div style="margin-top:5px;"><a href="${n.link}" target="_blank">${u.viewRec}</a></div>` : ""}
+        </div>`;
+      document.getElementById("inspector").classList.add("open");
+    }
+    function closeInspector() { document.getElementById("inspector").classList.remove("open"); }
+
+    function openLightbox(src, cap) {
+      if (!src) return;
+      document.getElementById("lb-img").src = src;
+      document.getElementById("lb-cap").textContent = cap || "";
+      document.getElementById("lightbox").classList.add("open");
+    }
+    function openLightboxFromInspector() {
+      const n = nodeMap[selectedId];
+      if (n) openLightbox(n.photo, n.t[lang].name + " — " + n.t[lang].src);
+    }
+    function closeLightbox() { document.getElementById("lightbox").classList.remove("open"); }
+
+    function onSearchInput() {
+      const q = (document.getElementById("search-box").value || "").trim().toLowerCase();
+      const dd = document.getElementById("search-dd");
+      if (!q) { dd.classList.remove("open"); return; }
+      const matches = nodes.filter(n => [n.orig, n.t.he.name, n.t.ru.name, n.t.en.name, n.t[lang].years, n.t[lang].flag].join(" ").toLowerCase().includes(q));
+      dd.innerHTML = matches.length ? matches.map(m =>
+        `<div class="sr-item" onclick="jumpSearch('${m.id}')"><strong>${m.t[lang].name}</strong><span style="color:var(--muted);font-size:11px;">${m.t[lang].years}</span></div>`
+      ).join("") : `<div class="sr-item">${UI[lang].noResults}</div>`;
+      dd.classList.add("open");
+    }
+    function jumpSearch(id) {
+      document.getElementById("search-dd").classList.remove("open");
+      document.getElementById("search-box").value = "";
+      if (computeHiddenSet().has(id)) showAllBranches();
+      switchView("visual"); selectPerson(id, true);
+    }
+
+    function populateViews() {
+      const u = UI[lang];
+      // Directory
+      let dirHtml = "";
+      for (let g = 1; g <= 7; g++) {
+        const arr = nodes.filter(n => n.gen === g);
+        dirHtml += `<div class="card-box"><h3 style="margin-top:0;">${u.gens[g]} (${arr.length})</h3><div class="list-grid">`;
+        arr.forEach(n => {
+          const tr = n.t[lang], fb = makeAvatar(n.initials||"FM", n.branch);
+          dirHtml += `
+            <div class="list-item" onclick="switchView('visual');selectPerson('${n.id}', true)">
+              <img class="nc-avatar" src="${n.photo}" alt="" onerror="this.onerror=null;this.src='${fb}'" />
+              <div style="min-width:0;">
+                <div style="font-weight:800;font-size:13.5px;">${tr.name} ${n.isNew ? "✨" : ""}</div>
+                <div style="font-size:11.5px;color:var(--muted);">${tr.role}</div>
+                <div style="font-size:11.5px;color:var(--accent);">${tr.years} · ${tr.flag}</div>
+              </div>
+            </div>`;
+        });
+        dirHtml += `</div></div>`;
+      }
+      document.getElementById("directory-container").innerHTML = dirHtml;
+
+      // Gallery
+      document.getElementById("gallery-container").innerHTML = galleryData.map(g => {
+        const [title, desc] = g[lang];
+        return `<div class="gal-card">
+          <img src="${g.img}" alt="" onclick="openLightbox('${g.img}', '${title.replace(/'/g,"")}')" />
+          <div class="gal-body"><div class="gal-title">${title}</div><div style="color:var(--muted);">${desc}</div></div>
+        </div>`;
+      }).join("");
+
+      // 1942 Document Table (Trilingual headers)
+      const docTitles = {
+        he: ["📜 תעתיק מיקרופילם הפינוי מ-1942 (GARF A-327-2-159 · יד ושם תיק JM/21952 · דף 8, משפחה 53)", ["שורה","שם במקור הרוסי","זיהוי בעץ","קרבה","לידה","בקרים לפני המלחמה","בפינוי (קרסנודאר 1942)","תיק"]],
+        ru: ["📜 Архивный список эвакуации 1942 г. (ГАРФ A-327-2-159 · Яд Вашем JM/21952 · лист 8, семья №53)", ["Строка","ФИО в оригинале","Кто на древе","Родство","Год","До эвакуации (Крым)","В эвакуации (Краснодар, 1942)","Яд Вашем"]],
+        en: ["📜 1942 WWII Evacuation Ledger Scan (GARF A-327-2-159 · Yad Vashem JM/21952 · Sheet 8, Family #53)", ["Row","Original Russian Name","Tree Identity","Relation","Birth","Pre-War (Crimea)","In Evacuation (Krasnodar 1942)","Record"]]
+      };
+      const [dtTitle, cols] = docTitles[lang];
+      const rows1942 = [
+        ["135","Шуб Серафима Шаевна", nodeMap.sara_shub.t[lang].name, "глава / Head","1903 ✨","к-з Молотова (Найлебен)","к-з II пятилетки","7050276",false],
+        ["136","Шуб Александр Изральев", nodeMap.aleksandr_shub_1926.t[lang].name, "сын / Son","1926 ✨","Феодосия, Шк. 5 кл.","к-з II пятилетки","7050291",true],
+        ["137","Шуб Тоня Изральевна", nodeMap.bronya_shub.t[lang].name, "дочь / Daughter","1928","Школа 3 кл.","учащаяся","7050304",false],
+        ["138","Шуб Борис Изральевич", nodeMap.boris_shub.t[lang].name, "сын / Son","1930","Школа 3 кл.","учащийся","7050322",false],
+        ["139","Шуб Ольга Изральевна", nodeMap.olga_shub.t[lang].name, "дочь / Daughter","1935","иждивенка","иждивенка","7050330",false],
+        ["140","Шуб Марк Изральевич", nodeMap.mikhail_shub.t[lang].name, "сын / Son","1939","иждивенец","иждивенец","7050335",false],
+        ["141","Шуб Хая Цалеровна", nodeMap.khaya_shub.t[lang].name, "бабушка / Grandma","1865 ✨","к-з Молотова (77 лет)","иждивенка","7050340",true]
+      ];
+      document.getElementById("doc1942-container").innerHTML = `
+        <div class="card-box">
+          <h2 style="margin-top:0;">${dtTitle}</h2>
+          <div style="overflow-x:auto;">
+            <table>
+              <thead><tr>${cols.map(c => `<th>${c}</th>`).join("")}</tr></thead>
+              <tbody>${rows1942.map(r => `
+                <tr class="${r[8] ? 'hi-row' : ''}">
+                  <td>${r[0]}</td><td>${r[1]}</td><td><strong>${r[2]}</strong></td><td>${r[3]}</td><td><strong>${r[4]}</strong></td><td>${r[5]}</td><td>${r[6]}</td>
+                  <td><a href="https://collections.yadvashem.org/en/names/${r[7]}" target="_blank">${r[7]}</a></td>
+                </tr>`).join("")}
+              </tbody>
+            </table>
+          </div>
+        </div>`;
+
+      // History, Timeline & Archival Roadmap
+      const dynIds = ["kobzar_roots","lithuania_roots","bykhov_shchedrin_roots","malamud_roots"];
+      const dynColors = ["var(--c-kobzar)","var(--c-lithuania)","var(--c-shub)","var(--c-malamud)"];
+      const tlItems = {
+        he: [
+          ["1649–1756","פנקסי הקוזאקים הזפורוז'ים","נושאי השם קובזר (ואסיל, פיודור, יאצקו, איסקו ולסקו קובזר) מתועדים במרשמים הצבאיים ובגילדות הפייטנים."],
+          ["~1835–1842","בצלאל (צאלל) וייסוד מושבת חב\"ד שצ'דרין","לידת אבי סבתא-רבתא בצלאל; ב-1842 מייסד האדמו\"ר ה'צמח צדק' את שצ'דרין בבלארוס."],
+          ["1861–1865","פנקס יהודי סטארי ביחוב ולידת חיה שוב","משפחת שוב מתועדת בפנקס 1861 בביחוב (НИАБ 2151-1-82); ב-1865 נולדת חיה בת בצלאל."],
+          ["1897–1903","מפקד שנדרובקה (1897), ישראל שוב (1899) ושרה (1903)","משפחות מלמוד בשנדרובקה (ДАКО Ф. 384); ישראל נולד בסטארי ביחוב ונישא לשרה שייבנה."],
+          ["1926–1939","ילדי שוב ולידת סבא ולנטין מלמוד (1937)","אלכסנדר (1926), ברוניה (1928), בוריס (1930), אולגה בשצ'דרין (12.9.1935), ולנטין מלמוד (1937) ומיכאל/דמיטרי (1939)."],
+          ["1941–1942","מלחמת העולם השנייה והפינוי מקרים","ישראל שוב נעדר בחזית בנובמבר 1941; שרה, חמותה חיה בת ה-77 ו-5 הילדים מתפנים מניילבן לקרסנודאר."],
+          ["1956–1984","היישוב גר\"ס בסימפרופול","סבתא לנה (מליטא) וסבא אלכסנדר קובזר, וסבא ולנטין וסבתא אולגה בגר\"ס (אינה 1970, ותיק העבודה 1984)."],
+          ["1992–2026","העלייה לישראל (1999) והדור הצעיר","יוליה (1992) ומקסים (1997) עולים לישראל בקיץ 1999; דור 7 נולד בישראל – עידן (2022) וליאן (ינואר 2026)."]
+        ],
+        ru: [
+          ["1649–1756","Реестры Войска Запорожского","Казаки с фамилией Кобзарь зафиксированы в полках 1649 г. и куренях Сечи 1756 г."],
+          ["~1835–1842","Бецалель и основание колонии Щедрин","Рождение предка Бецалеля (Цалера); в 1842 г. Цемах Цедек основывает колонию Щедрин в Беларуси."],
+          ["1861–1865","Податная тетрадь Быхова и рождение Хаи Шуб","Семья Шуб в списке Старого Быхова 1861 г. (НИАБ 2151-1-82); в 1865 г. рождается Хая Цалеровна."],
+          ["1897–1903","Перепись Шендеровки (1897), Израиль Шуб (1899) и Сара (1903)","Семьи Маламуд в Шендеровке (ДАКО Ф. 384); Израиль рождается в Старом Быхове и женится на Саре Шаевне."],
+          ["1926–1939","Дети Шуб и Валентин Маламуд (1937)","Александр (1926), Броня (1928), Борис (1930), Ольга в Щедрине (12.09.1935), Валентин Маламуд (1937), Михаил/Дмитрий (1939)."],
+          ["1941–1942","Великая Отечественная война и эвакуация из Крыма","Израиль Шуб пропал на фронте в ноябре 1941 г.; Сара, свекровь Хая (77 лет) и 5 детей эвакуируются из Найлебена в Краснодарский край."],
+          ["1956–1984","Симферополь и посёлок ГРЭС","Бабушка Лена (из Литвы) и дедушка Александр Кобзарь, а также Валентин и Ольга Маламуд в ГРЭСе (Инна 1970, «Ветеран труда» 1984)."],
+          ["1992–2026","Репатриация в Израиль (1999) и 7-е поколение","Юлия (1992) и Максим (1997) репатриируются летом 1999 г.; в Израиле рождаются Идан (2022) и Лиан (январь 2026)."]
+        ],
+        en: [
+          ["1649–1756","Zaporozhian Cossack Registers","Kobzar ancestors documented in the 1649 Host Register and 1756 Sich Register."],
+          ["~1835–1842","Betzalel & Founding of Chabad Shchedrin","Birth of 3rd-great-grandfather Betzalel; Tzemach Tzedek establishes Shchedrin colony in Belarus (1842)."],
+          ["1861–1865","Stary Bykhov Tax Roll & Khaya Shub","Shub recorded in 1861 Bykhov tax roll (NIAB 2151-1-82); Khaya Tsalerovna born in 1865."],
+          ["1897–1903","Shenderovka Census (1897), Israel (1899) & Sara (1903)","Malamud families in Shenderovka (DAKO 384); Israel born in Stary Bykhov and marries Sara Shaevna."],
+          ["1926–1939","Shub Children & Valentin Malamud (1937)","Aleksandr (1926), Bronya (1928), Boris (1930), Olga in Shchedrin (1935), Valentin Malamud (1937), Mikhail/Dmitry (1939)."],
+          ["1941–1942","WWII Front & Crimean Evacuation","Israel Shub MIA Nov 1941; Sara, 77-year-old mother-in-law Khaya & 5 children evacuate Nayleben for Krasnodar Kray."],
+          ["1956–1984","Simferopol & Gresovskiy (GRES)","Grandma Lena (from Lithuania) & Grandpa Alexander Kobzar; Valentin & Olga in GRES (Inna 1970, Labor Medal 1984)."],
+          ["1992–2026","Aliyah to Israel (1999) & 7th Generation","Yulia (1992) & Maxim (1997) arrive in Israel in Summer 1999; Idan (2022) & Lian (Jan 2026) born in Israel."]
+        ]
+      };
+      const archHeads = {
+        he: ["🧭 ציר הזמן ההיסטורי (1649 – 2026)", "🔎 ארכיונים פתוחים להמשך צלילה", "מינסק (НИАБ Ф. 2151 / 333) – מפקדי ביחוב ושצ'דרין (1842–1861) · קייב (ДАКО Ф. 384) – מפקד שנדרובקה 1897 · קהילות ליטא (Lietuvos valstybės istorijos archyvas) – שורשי סבתא לנה · חברה קדישא אשדוד (08-8630639) – קבר סוניה מלמוד."],
+        ru: ["🧭 Хронология рода (1649 – 2026)", "🔎 Архивы для дальнейшего поиска вглубь веков", "НИАБ Минск (Ф. 2151 / 333) — ревизии Быхова и Щедрина (1842–1861) · ДАКО Киев (Ф. 384) — перепись Шендеровки 1897 г. · Литовский исторический архив (LVIA) — корни бабушки Лены · Хевра Кадиша Ашдод (08-8630639) — запись о Соне Маламуд."],
+        en: ["🧭 Historical Timeline (1649 – 2026)", "🔎 Next Archival Targets (18th–20th Centuries)", "NIAB Minsk (Fonds 2151 & 333) for 1842–1861 Bykhov & Shchedrin revision lists · DAKO Kyiv (Fond 384) for 1897 Shenderovka census · Lithuanian State Historical Archives (LVIA) for Grandma Lena · Ashdod Cemetery Office (08-8630639) for Sonya Malamud."]
+      };
+      const [tlH, arH, arB] = archHeads[lang];
+      document.getElementById("history-container").innerHTML = `
+        <div class="gallery-grid" style="margin-bottom:16px;">
+          ${dynIds.map((id, i) => {
+            const d = nodeMap[id].t[lang];
+            return `<div class="card-box" style="margin:0;border-top:4px solid ${dynColors[i]}">
+              <h3 style="margin-top:0;">${d.name} (${d.years})</h3>
+              <p style="font-size:13px;color:var(--muted);">${d.bio}</p>
+              <div style="font-size:11.5px;color:var(--accent);">${d.src}</div>
+            </div>`;
+          }).join("")}
+        </div>
+        <div class="card-box">
+          <h3 style="margin-top:0;">${tlH}</h3>
+          <div>${tlItems[lang].map(t => `
+            <div style="border-inline-start:3px solid var(--accent);padding:4px 14px 13px;margin-inline-start:6px;">
+              <span style="font-family:monospace;font-weight:800;color:var(--accent);background:var(--surface-2);padding:2px 8px;border-radius:6px;">${t[0]}</span>
+              <div style="font-weight:800;margin:4px 0;">${t[1]}</div>
+              <div style="font-size:13px;color:var(--muted);">${t[2]}</div>
+            </div>`).join("")}
+          </div>
+        </div>
+        <div class="card-box">
+          <h3 style="margin-top:0;">${arH}</h3>
+          <p style="margin:0;font-size:13px;color:var(--muted);line-height:1.6;">${arB}</p>
+        </div>`;
+    }
+
+    function switchView(view) {
+      document.querySelectorAll(".view-panel").forEach(p => p.classList.toggle("active", p.id === "view-" + view));
+      document.querySelectorAll(".tab-btn, .m-nav-btn").forEach(b => b.classList.toggle("active", b.dataset.view === view));
+      if (view !== "visual") closeInspector();
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("open");
+      setTimeout(() => el.classList.remove("open"), 2800);
+    }
+
+    async function shareTree() {
+      const url = new URL(window.location.href);
+      url.searchParams.set("lang", lang);
+      const shareData = { title: UI[lang].title, text: UI[lang].subtitle, url: url.toString() };
+      if (navigator.share && window.location.protocol.startsWith("http")) {
+        try { await navigator.share(shareData); return; } catch(e){}
+      }
+      try {
+        await navigator.clipboard.writeText(url.toString());
+        showToast(UI[lang].copied);
+      } catch(e){}
+      window.open("https://wa.me/?text=" + encodeURIComponent(shareData.title + " — " + url.toString()), "_blank");
+    }
+
+    window.addEventListener("keydown", e => {
+      if (e.key === "Escape") { closeLightbox(); closeInspector(); }
+    });
+
+    // Init Language from ?lang= or localStorage
+    const urlLang = new URLSearchParams(window.location.search).get("lang");
+    let initLang = "he";
+    try { initLang = urlLang || localStorage.getItem("tree_lang") || "he"; } catch(e){}
+    if (!UI[initLang]) initLang = "he";
+    setLang(initLang);
+
+    window.addEventListener("load", () => {
+      setTimeout(() => fitFullTree(), 70);
+    });
+  </script>
+</body>
+</html>
