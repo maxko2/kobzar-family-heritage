@@ -764,34 +764,34 @@
       return "data:image/svg+xml;utf8," + encodeURIComponent(svg);
     }
 
-    // 36 Trilingual Nodes
+    // 49 Trilingual Nodes
     const nodes = [
       { id:"kobzar_roots", gen:1, col:1.5, branch:"kobzar", isNew:true, photo:IMG.kobzar1880, initials:"KB", orig:"Рід Кобзарів (1649, 1756)",
         t:{
-          he:{ name:"שושלת קובזר הקוזאקית", years:"1649 – המאה ה-19", flag:"🇺🇦 אוקראינה", role:"שורשי ענף אבא בפנקסי הקוזאקים", bio:"לוחמים בשם קובזר מתועדים במרשם הצבא הקוזאקי הזפורוז'י מ-1649 (ואסיל, פיודור ויאצקו קובזר) ובסיץ' הזפורוז'י מ-1756. הפייטנים הקובזרים היו מאוגדים בגילדות חשאיות ודיברו בשפת הסתרים 'לבייסקיה מובה'.", src:"פנקסי הצבא הזפורוז'י 1649 ו-1756" },
-          ru:{ name:"Казацкий род Кобзарей", years:"1649 – XIX век", flag:"🇺🇦 Украина", role:"Истоки отцовской линии в казацких реестрах", bio:"Казаки с фамилией Кобзарь зафиксированы в Реестре Войска Запорожского 1649 г. (Василь, Фёдор и Яцко Кобзари) и в реестре Сечи 1756 г. Странствующие кобзари объединялись в закрытые цехи и владели тайным «лебийским языком».", src:"Реестры Войска Запорожского 1649 и 1756 гг." },
-          en:{ name:"Zaporozhian Cossack Kobzar Lineage", years:"1649 – 19th C.", flag:"🇺🇦 Ukraine", role:"Paternal Cossack & Bardic Roots", bio:"Cossacks surnamed Kobzar appear in the 1649 Register of the Zaporozhian Host (Vasyl, Fedor & Yatsko Kobzar) and the 1756 Sich Register. Kobzar bards belonged to secretive guilds speaking the coded language 'Lebiiska mova'.", src:"Zaporozhian Cossack Registers (1649, 1756)" }
+          he:{ name:"שושלת קובזר הקוזאקית", years:"1649 – המאה ה-19", flag:"🇺🇦 אוקראינה ← טבריה", role:"שורשי ענף קובזר בפנקסי הקוזאקים", bio:"לוחמים בשם קובזר מתועדים במרשם הצבא הזפורוז'י מ-1649 (ואסיל, פיודור ויאצקו קובזר) ובסיץ' הזפורוז'י מ-1756 (איסקו בקורן פלסטונובסקי, קונדראטי בשקורינסקי ולסקו באירקלייבסקי). לאחר 1775 התפשטו משפחות קובזר לפלכי פודוליה, חרסון וטבריה (קרים). אימות DNA (28.7% מזרח-אירופאי + 5.4% בלקני בדור 6) תואם שורשים בדרום/מערב אוקראינה ובקרים.", src:"פנקסי הקוזאקים 1649 ו-1756 · ridni.org · Familio · DNA v2.5" },
+          ru:{ name:"Казацкий род Кобзарей", years:"1649 – XIX век", flag:"🇺🇦 Украина → Таврия", role:"Истоки ветви Кобзарь в казацких реестрах", bio:"Казаки с фамилией Кобзарь зафиксированы в Реестре 1649 г. (Василь, Фёдор, Яцко) и в реестре Сечи 1756 г. (Исько — Пластуновский курень, Кондратий — Шкуринский, Лесько — Ирклиевский). После 1775 г. ветви расселились по Подольской, Херсонской и Таврической губерниям (Крым). ДНК-анализ (28,7% Восточная Европа + 5,4% Балканы в 6-м поколении) типичен для юга/запада Украины и Крыма.", src:"Реестры 1649 и 1756 гг. · ridni.org · Familio · DNA v2.5" },
+          en:{ name:"Zaporozhian Cossack Kobzar Lineage", years:"1649 – 19th C.", flag:"🇺🇦 Ukraine → Taurida", role:"Cossack & Bardic Roots of the Kobzar Line", bio:"Cossacks surnamed Kobzar appear in the 1649 Host Register (Vasyl, Fedor, Yatsko) and the 1756 Sich Register (Isko, Kondraty & Lesko across Plastunovsky, Shkurinsky & Irklievsky kurins). Post-1775, Kobzar families spread across Podolia, Kherson & Taurida (Crimea). Autosomal DNA (28.7% Eastern European + 5.4% Balkan in Gen 6) matches Southern/Western Ukrainian & Crimean ancestry.", src:"Cossack Registers (1649, 1756) · ridni.org · Familio · DNA v2.5" }
         }
       },
       { id:"lithuania_roots", gen:1, col:3.6, branch:"lithuania", isNew:true, photo:IMG.vilnius, initials:"LT", orig:"Lietuva / Литва (Прибалтика)",
         t:{
-          he:{ name:"שורשי משפחת קובזר בליטא (לנה)", years:"המאה ה-19 – ה-20", flag:"🇱🇹 ליטא", role:"שורשי לנה קובזר בפריבלטיקה", bio:"שורשיה של לנה (אלנה) קובזר בליטא (פריבלטיקה). בתקופה הסובייטית הגיעו יוצאי ליטא לחצי האי קרים בשיבוצי מקצוע או לאחר גלי ההגליה לסיביר (1941–1951) שמהם עברו משפחות לקרים.", src:"ממצא משפחתי חדש + היסטוריית קהילת ליטא בסימפרופול" },
-          ru:{ name:"Литовские корни Елены Кобзарь", years:"XIX – XX вв.", flag:"🇱🇹 Литва", role:"Литовская линия (Прибалтика)", bio:"Прибалтийские корни Елены (Лены) Кобзарь из Литвы. В советский период выходцы из Литвы попадали в Симферополь по распределению специалистов либо после сибирских депортаций 1940–50-х гг.", src:"Семейные сведения + история литовской общины Крыма" },
-          en:{ name:"Lena Kobzar's Lithuanian Roots", years:"19th – 20th C.", flag:"🇱🇹 Lithuania", role:"Lithuanian / Baltic Lineage", bio:"Ancestral roots of Elena (Lena) Kobzar in Lithuania (the Baltics), prior to settling in Simferopol, Crimea.", src:"Family testimony & Crimean Lithuanian community history" }
+          he:{ name:"שורשי לנה קובזר בליטא (בלטים)", years:"המאה ה-19 – ה-20", flag:"🇱🇹 ליטא", role:"שורשים בלטיים-ליטאיים אתניים (מאומת DNA)", bio:"בדיקת DNA (14.0% בלטית בדור 6, ללא מרכיב יהודי מהענף האבהי) מאמתת כי לנה (אלנה) קובזר היא ממוצא בלטי/ליטאי אתני! לאחר 1944 וגירושי ליטא (1941–1951) הגיעו ליטאים לסימפרופול בשיבוצי עבודה ('אורגנבור') או לאחר שחרור מגלות, ושם פעלה האגודה לתרבות ליטא ע\"ש צ'ורליוניס. יעדי המחקר: הארכיונים האזרחיים והכנסייתיים ePaveldas.lt, EAIS ו-LVIA.", src:"אימות DNA v2.5 (14.0% בלטית) + היסטוריית ליטאים בקרים · ePaveldas/LVIA" },
+          ru:{ name:"Литовские (балтийские) корни Елены Кобзарь", years:"XIX – XX вв.", flag:"🇱🇹 Литва", role:"Этническая балтийская/литовская линия (подтверждено ДНК)", bio:"ДНК-тест (14,0% Балтия в 6-м поколении при отсутствии еврейского компонента по отцовской линии) подтвердил этническое балтийское/литовское происхождение Елены (Лены) Кобзарь! После 1944 г. и депортаций из Литвы (1941–1951) литовцы попадали в Симферополь по оргнабору или после ссылки (в городе действовало общество им. М.К. Чюрлёниса). Архивные цели: ePaveldas.lt, EAIS и LVIA.", src:"ДНК v2.5 (14,0% Балтия) + история литовцев Крыма · ePaveldas/LVIA" },
+          en:{ name:"Lena Kobzar's Baltic-Lithuanian Roots", years:"19th – 20th C.", flag:"🇱🇹 Lithuania", role:"Ethnic Baltic / Lithuanian Lineage (DNA-Verified)", bio:"Autosomal DNA (14.0% Baltic in Gen 6, with all Jewish ancestry coming solely from the maternal line) confirms Lena (Elena) Kobzar's ethnic Baltic/Lithuanian heritage! Following WWII and 1941–1951 deportations, Lithuanians settled in Simferopol via Soviet labor placement or post-exile residency (home to the M.K. Čiurlionis Society). Primary archives: ePaveldas.lt, EAIS & LVIA.", src:"DNA v2.5 (14.0% Baltic) · Crimean Lithuanian History · ePaveldas/LVIA" }
         }
       },
-      { id:"malamud_roots", gen:1, col:6.7, branch:"malamud", isNew:true, photo:"", initials:"MM", orig:"Маламуд (Шендеровка, 1897)",
+      { id:"malamud_roots", gen:1, col:6.7, branch:"malamud", isNew:true, photo:"", initials:"MM", orig:"Маламуд (Шендеровка и Стеблев)",
         t:{
-          he:{ name:"שושלת מלמוד בשנדרובקה", years:"המאה ה-19", flag:"🇺🇦 אוקראינה", role:"שורשי משפחת מלמוד", bio:"הכתיב 'מלמוד' (Маламуд) משקף הגיית יידיש אוקראינית ומתאים לזיכרונה של אינה על 'מחוז שנדרין באוקראינה' – העיירה שנדרובקה (Шендеровка) בפלך קייב, שבה מתועדות משפחות Маламуд במפקד 1897.", src:"מפקד 1897 (ארכיון קייב ДАКО Ф. 384)" },
-          ru:{ name:"Род Маламуд в Шендеровке", years:"XIX век", flag:"🇺🇦 Украина", role:"Истоки семьи Маламуд", bio:"Написание «Маламуд» характерно для украинского диалекта идиша и совпадает с семейной памятью Инны о «Шендрине на Украине» — местечке Шендеровка Киевской губернии (перепись 1897 г., ДАКО Ф. 384).", src:"Перепись 1897 г. (ДАКО Ф. 384)" },
-          en:{ name:"Malamud Lineage of Shenderovka", years:"19th Century", flag:"🇺🇦 Ukraine", role:"Origins of the Malamud Family", bio:"The 'Malamud' spelling reflects Ukrainian Yiddish phonetics (Beider) and matches Ina's memory of 'Shandrin in Ukraine'—the shtetl Shenderovka (Kaniv district, Kyiv gubernia), where Malamud families appear in the 1897 Census.", src:"1897 Russian Empire Census (DAKO Fond 384)" }
+          he:{ name:"שושלת מלמוד בשנדרובקה וסטבלב", years:"1818 – 1913 ✨", flag:"🇺🇦 מחוז קאניב, קייב", role:"שורשי משפחת מלמוד בוולוסט שנדרובקה", bio:"שנדרובקה וסטבלב הצמודה היו חלק מאותה 'וולוסט שנדרובקה' במחוז קאניב בפלך קייב (761 יהודים ב-1897). בארכיון קייב (ДАКО) אותרו 4 תיקים מדויקים: רוויזיית 1818 (Ф. 280-2-375, עמ' 626–633), מפקד יהודי סטבלב ושנדרובקה 1875 (Ф. 12-3-650), רשימת קהילת סטבלב 1893 (Ф. 1-129-625 — משפחות מלמוד #8, 15, 21, 22), ומפקד 1897 (Ф. 384-7). ב-1913 מתועדת בסטבלב זלטה מלמוד, וביד ושם תיק M.37 (1946).", src:"ДАКО Ф. 280, 12, 1, 384 · j-roots · myshtetl · יד ושם M.37" },
+          ru:{ name:"Род Маламуд в Шендеровке и Стеблеве", years:"1818 – 1913 ✨", flag:"🇺🇦 Каневский уезд", role:"Истоки семьи Маламуд в Шендеровской волости", bio:"Соседние местечки Шендеровка (761 еврей в 1897 г.) и Стеблев входили в одну Шендеровскую волость Каневского уезда. В ДАКО выявлены 4 точных дела: ревизия 1818 г. (Ф. 280-2-375, лл. 626–633), перепись евреев Стеблева и Шендеровки 1875 г. (Ф. 12-3-650), список Стеблевского общества 1893 г. (Ф. 1-129-625 — семьи Маламуд № 8, 15, 21, 22) и перепись 1897 г. (Ф. 384-7). В 1913 г. в Стеблеве записана Злата Маламуд; в Яд Вашем — фонд M.37 (1946).", src:"ДАКО Ф. 280, 12, 1, 384 · j-roots · myshtetl · Яд Вашем M.37" },
+          en:{ name:"Malamud Lineage of Shenderovka & Stebliv", years:"1818 – 1913 ✨", flag:"🇺🇦 Kaniv Uyezd, Kyiv", role:"Malamud Roots in Shenderovka Volost", bio:"Neighboring shtetls Shenderovka (761 Jews in 1897) and Stebliv belonged to the same Shenderovka volost, Kaniv uyezd. Four exact Kyiv Archive (DAKO) files were located: 1818 revision (280-2-375, pp. 626–633), 1875 Stebliv & Shenderovka Jewish census (12-3-650), 1893 Stebliv community list (1-129-625 — Malamud entries #8, 15, 21, 22), and 1897 Census (384-7). Zlata Malamud is recorded in Stebliv (1913); Yad Vashem holds Fond M.37 (1946).", src:"DAKO Fonds 280, 12, 1, 384 · j-roots · myshtetl · YV M.37" }
         }
       },
       { id:"bykhov_shchedrin_roots", gen:1, col:11.1, branch:"shub", isNew:true, photo:IMG.tzemach, initials:"SH", orig:"Шуб (Щедрин 1842 · Быхов 1861)",
         t:{
-          he:{ name:"מייסדי שושלת שוב (שצ'דרין וביחוב)", years:"1842 – 1861", flag:"🇧🇾 בלארוס", role:"דור המייסדים בחב\"ד שצ'דרין ובסטארי ביחוב", bio:"השם שוב (שו\"ב = שוחט ובודק) מתועד במושבת חב\"ד שצ'דרין שייסד האדמו\"ר ה'צמח צדק' ב-1842 (כולל עץ חיים יעקב שוב יליד ~1850) ובפנקס יהודי סטארי ביחוב משנת 1861 (ארכיון מינסק НИАБ 2151-1-82).", src:"ארכיון מינסק НИАБ Ф. 2151 ו-333" },
-          ru:{ name:"Основатели рода Шуб (Щедрин и Быхов)", years:"1842 – 1861", flag:"🇧🇾 Беларусь", role:"Первые поколения в колонии Хабада Щедрин и Быхове", bio:"Фамилия Шуб (шохет у-бодек) зафиксирована в хабадской колонии Щедрин, основанной ребе Цемах Цедеком в 1842 г., и в податной тетради евреев г. Старый Быхов за 1861 г. (НИАБ 2151-1-82).", src:"НИАБ (Минск) Ф. 2151 и Ф. 333" },
-          en:{ name:"Founders of the Shub Clan (Shchedrin & Bykhov)", years:"1842 – 1861", flag:"🇧🇾 Belarus", role:"Early Chabad Settlers & Ritual Slaughterers", bio:"Shub (acronym for Shochet u-Bodek) is documented in the Chabad colony of Shchedrin founded by the Tzemach Tzedek in 1842 and in the 1861 Jewish tax roll of Stary Bykhov (NIAB Minsk 2151-1-82).", src:"NIAB Minsk Fonds 2151 & 333" }
+          he:{ name:"מייסדי שושלת שוב (שצ'דרין וביחוב)", years:"1842 – 1925", flag:"🇧🇾 בלארוס ← קרים", role:"חב\"ד שצ'דרין, סטארי ביחוב והתיישבות ניילבן (1925)", bio:"השם שוב (שו\"ב = שוחט ובודק) מתועד במושבת חב\"ד שצ'דרין שייסד ה'צמח צדק' (1842–1846) ובפנקס יהודי סטארי ביחוב 1861 (НИАБ 2151-1-82). ב-1925 ייסדו מתיישבים יהודים מביחוב, בוברויסק, מוהילב ושצ'דרין את מושבת ניילבן בקרים במסגרת KOMZET ואגרו-ג'וינט (Agro-Joint) — הגשר ההיסטורי הישיר למשפחת ישראל ושרה שוב!", src:"НИАБ Ф. 2151, 333 · JDC Agro-Joint Archives · ГАРФ Р-7541" },
+          ru:{ name:"Основатели рода Шуб (Щедрин и Быхов)", years:"1842 – 1925", flag:"🇧🇾 Беларусь → Крым", role:"Колония Щедрин, Старый Быхов и переселение в Найлебен (1925)", bio:"Фамилия Шуб (шохет у-бодек) зафиксирована в хабадской колонии Щедрин (основана Цемах Цедеком в 1842–1846 гг.) и в податной тетради Старого Быхова 1861 г. (НИАБ 2151-1-82). В 1925 г. переселенцы из Быхова, Бобруйска, Могилёва и Щедрина основали при поддержке КОМЗЕТ и «Агро-Джойнт» колонию Найлебен в Крыму — прямой маршрут семьи Израиля и Сары Шуб!", src:"НИАБ Ф. 2151, 333 · Архив JDC Agro-Joint · ГАРФ Р-7541" },
+          en:{ name:"Founders of the Shub Clan (Shchedrin & Bykhov)", years:"1842 – 1925", flag:"🇧🇾 Belarus → Crimea", role:"Chabad Shchedrin, Stary Bykhov & 1925 Nayleben Migration", bio:"Shub (Shochet u-Bodek) is documented in the Chabad colony of Shchedrin founded by the Tzemach Tzedek (1842–1846) and in the 1861 Stary Bykhov tax roll (NIAB 2151-1-82). In 1925, Jewish colonists from Bykhov, Bobruisk, Mogilev & Shchedrin founded Nayleben in Crimea via KOMZET and Agro-Joint—the exact migration route taken by Israel & Sara Shub.", src:"NIAB Fonds 2151, 333 · JDC Agro-Joint Archives · GARF R-7541" }
         }
       },
       { id:"betzalel", gen:1, col:14.5, branch:"shub", isNew:true, photo:IMG.bykhovSyn, initials:"BZ", orig:"Цалер / Цалель (Бецалель)",
@@ -1880,12 +1880,48 @@
           ["1992–2026","Aliyah to Israel (1999) & 7th Generation","Yulia (1992) & Maxim (1997) arrive in Israel in Summer 1999; Idan (2022) & Lian (Jan 2026) born in Israel."]
         ]
       };
+      const dnaInfo = {
+        he: {
+          title: "🧬 אימות DNA אוטוזומלי של 4 השושלות (MyHeritage DNA v2.5 · דור 6)",
+          desc: "בדיקת ה-DNA מאשרת במדויק את 4 ענפי הסבים והסבתות: 51.9% יהודי אשכנזי (100% מענפי מלמוד ושוב) ו-48.1% מזרח-אירופאי, בלטי ובלקני (מענפי קובזר ולנה מליטא — מוכיח שמוצאה של לנה הוא ליטאי-בלטי אתני ולא יהודי-ליטאי, ומרמז על שורשי קובזר בדרום/מערב אוקראינה או קרים).",
+          bars: [
+            ["יהודי אשכנזי — מזרח אירופה (מלמוד + שוב)", 45.4, "#38bdf8"],
+            ["מזרח אירופאי (קובזר + לנה)", 28.7, "#f59e0b"],
+            ["בלטי (לנה קובזר — ליטא האתנית)", 14.0, "#10b981"],
+            ["יהודי אשכנזי — מרכז אירופה (מלמוד + שוב)", 6.5, "#a78bfa"],
+            ["בלקני (דרום/מערב אוקראינה או קרים — קובזר)", 5.4, "#fb7185"]
+          ]
+        },
+        ru: {
+          title: "🧬 ДНК-подтверждение 4 ветвей рода (MyHeritage DNA v2.5 · 6-е поколение)",
+          desc: "Анализ ДНК точно подтверждает происхождение 4 дедушек и бабушек: 51,9% евреи-ашкеназы (линии Маламуд и Шуб) и 48,1% Восточная Европа, Балтия и Балканы (ветви Кобзарь и Елены из Литвы — доказывает этническое балтийское/литовское происхождение Лены и указывает на юг/запад Украины или Крым по линии Кобзарь).",
+          bars: [
+            ["Евреи-ашкеназы — Восточная Европа (Маламуд + Шуб)", 45.4, "#38bdf8"],
+            ["Восточная Европа (Кобзарь + Лена)", 28.7, "#f59e0b"],
+            ["Балтия (Елена Кобзарь — этническая Литва)", 14.0, "#10b981"],
+            ["Евреи-ашкеназы — Центральная Европа (Маламуд + Шуб)", 6.5, "#a78bfa"],
+            ["Балканы (юг/запад Украины или Крым — Кобзарь)", 5.4, "#fb7185"]
+          ]
+        },
+        en: {
+          title: "🧬 Autosomal DNA Verification of All 4 Grandparent Lines (MyHeritage v2.5 · Gen 6)",
+          desc: "DNA results precisely confirm all four grandparental branches: 51.9% Ashkenazi Jewish (100% from Malamud & Shub) and 48.1% Eastern European, Baltic & Balkan (Kobzar & Lena from Lithuania — proving Lena's ethnic Baltic/Lithuanian heritage and pointing to Southern/Western Ukraine or Crimea for Kobzar).",
+          bars: [
+            ["Ashkenazi Jewish — Eastern Europe (Malamud + Shub)", 45.4, "#38bdf8"],
+            ["Eastern European (Kobzar + Lena)", 28.7, "#f59e0b"],
+            ["Baltic (Lena Kobzar — Ethnic Lithuania)", 14.0, "#10b981"],
+            ["Ashkenazi Jewish — Central Europe (Malamud + Shub)", 6.5, "#a78bfa"],
+            ["Balkan (Southern/Western Ukraine or Crimea — Kobzar)", 5.4, "#fb7185"]
+          ]
+        }
+      };
       const archHeads = {
-        he: ["🧭 ציר הזמן ההיסטורי (1649 – 2026)", "🔎 ארכיונים פתוחים להמשך צלילה", "מינסק (НИАБ Ф. 2151 / 333) – מפקדי ביחוב ושצ'דרין (1842–1861) · קייב (ДАКО Ф. 384) – מפקד שנדרובקה 1897 · קהילות ליטא (Lietuvos valstybės istorijos archyvas) – שורשי סבתא לנה · חברה קדישא אשדוד (08-8630639) – קבר סוניה מלמוד."],
-        ru: ["🧭 Хронология рода (1649 – 2026)", "🔎 Архивы для дальнейшего поиска вглубь веков", "НИАБ Минск (Ф. 2151 / 333) — ревизии Быхова и Щедрина (1842–1861) · ДАКО Киев (Ф. 384) — перепись Шендеровки 1897 г. · Литовский исторический архив (LVIA) — корни бабушки Лены · Хевра Кадиша Ашдод (08-8630639) — запись о Соне Маламуд."],
-        en: ["🧭 Historical Timeline (1649 – 2026)", "🔎 Next Archival Targets (18th–20th Centuries)", "NIAB Minsk (Fonds 2151 & 333) for 1842–1861 Bykhov & Shchedrin revision lists · DAKO Kyiv (Fond 384) for 1897 Shenderovka census · Lithuanian State Historical Archives (LVIA) for Grandma Lena · Ashdod Cemetery Office (08-8630639) for Sonya Malamud."]
+        he: ["🧭 ציר הזמן ההיסטורי (1649 – 2026)", "🔎 מפת הארכיונים הפתוחים להמשך צלילה (מעודכן)", "מלמוד (קייב ДАКО): Ф. 280-2-375 (רוויזיית שנדרובקה 1818, עמ' 626–633) · Ф. 12-3-650 (מפקד יהודי סטבלב ושנדרובקה 1875) · Ф. 1-129-625 (סטבלב 1893, מלמוד #8, 15, 21, 22) · Ф. 384-7 (מפקד 1897) · יד ושם M.37 (1946) · שוב (מינסק וקרים): НИАБ Ф. 2151 / 333 (ביחוב ושצ'דרין 1842–1861) · JDC Agro-Joint Archives (archives.jdc.org) ו-ГАРФ Р-7541 (מתיישבי ניילבן 1925) · לנה מליטא (אתנית): ePaveldas.lt, EAIS ו-LVIA (ספרי קתולים/אורתודוקסים) · קובזר: ridni.org/k/кобзар ו-Familio (פלך טבריה/חרסון/פודוליה) · אשדוד: bezikaron.co.il, ashdodcemetery.co.il וחברה קדישא אשדוד (08-8630639)."],
+        ru: ["🧭 Хронология рода (1649 – 2026)", "🔎 Актуальная карта открытых архивов для продолжения поиска", "Маламуд (ДАКО Киев): Ф. 280-2-375 (ревизия Шендеровки 1818, лл. 626–633) · Ф. 12-3-650 (перепись евреев Стеблева и Шендеровки 1875) · Ф. 1-129-625 (Стеблев 1893, Маламуд № 8, 15, 21, 22) · Ф. 384-7 (перепись 1897) · Яд Вашем M.37 (1946) · Шуб (Минск и Крым): НИАБ Ф. 2151 / 333 (Быхов и Щедрин 1842–1861) · Архив JDC Agro-Joint (archives.jdc.org) и ГАРФ Р-7541 (переселенцы Найлебена 1925) · Лена из Литвы (балтийская линия): ePaveldas.lt, EAIS и LVIA (католические и православные метрики) · Кобзарь: ridni.org/k/кобзар и Familio (Таврическая/Херсонская/Подольская губ.) · Ашдод: bezikaron.co.il, ashdodcemetery.co.il и Хевра Кадиша (08-8630639)."],
+        en: ["🧭 Historical Timeline (1649 – 2026)", "🔎 Updated Open Archival Targets Roadmap", "Malamud (DAKO Kyiv): 280-2-375 (1818 Shenderovka revision, pp. 626–633) · 12-3-650 (1875 Stebliv & Shenderovka Jewish census) · 1-129-625 (1893 Stebliv roll, Malamud #8, 15, 21, 22) · 384-7 (1897 census) · Yad Vashem M.37 (1946) · Shub (Minsk & Crimea): NIAB 2151 / 333 (1842–1861 Bykhov & Shchedrin) · JDC Agro-Joint Archives (archives.jdc.org) & GARF R-7541 (1925 Nayleben colonists) · Lena from Lithuania (Ethnic Baltic): ePaveldas.lt, EAIS & LVIA parish registers · Kobzar: ridni.org & Familio (Taurida/Kherson/Podolia) · Ashdod graves: bezikaron.co.il, ashdodcemetery.co.il & Ashdod Chevra Kadisha (08-8630639)."]
       };
       const [tlH, arH, arB] = archHeads[lang];
+      const dna = dnaInfo[lang];
       document.getElementById("history-container").innerHTML = `
         <div class="gallery-grid" style="margin-bottom:16px;">
           ${dynIds.map((id, i) => {
@@ -1896,6 +1932,21 @@
               <div style="font-size:11.5px;color:var(--accent);">${d.src}</div>
             </div>`;
           }).join("")}
+        </div>
+        <div class="card-box" style="border-top:4px solid var(--accent);">
+          <h3 style="margin-top:0;">${dna.title}</h3>
+          <p style="font-size:13px;color:var(--muted);line-height:1.55;margin-top:0;">${dna.desc}</p>
+          <div style="display:flex;flex-direction:column;gap:9px;margin-top:12px;">
+            ${dna.bars.map(([lbl, pct, col]) => `
+              <div>
+                <div style="display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;margin-bottom:4px;">
+                  <span>${lbl}</span><span style="color:${col};">${pct.toFixed(1)}%</span>
+                </div>
+                <div style="height:8px;background:var(--surface-2);border-radius:99px;overflow:hidden;border:1px solid var(--border);">
+                  <div style="height:100%;width:${pct}%;background:${col};border-radius:99px;"></div>
+                </div>
+              </div>`).join("")}
+          </div>
         </div>
         <div class="card-box">
           <h3 style="margin-top:0;">${tlH}</h3>
