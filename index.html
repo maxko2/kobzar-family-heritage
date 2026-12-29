@@ -128,69 +128,70 @@
       touch-action: none; cursor: grab; user-select: none;
     }
     #view-visual.dragging { cursor: grabbing; }
-    #tree-stage { position: absolute; top: 0; left: 0; transform-origin: 0 0; direction: ltr; will-change: transform; }
-    #tree-svg { position: absolute; top: 0; left: 0; pointer-events: none; overflow: visible; }
+    #tree-stage { position: absolute; top: 0; left: 0; transform-origin: 0 0; direction: ltr; --s: 1; }
+    #tree-svg { position: absolute; top: 0; left: 0; pointer-events: none; overflow: visible; shape-rendering: geometricPrecision; }
     .gen-band-bg {
-      position: absolute; left: 0; right: 0; height: 176px;
-      border-top: 1px dashed var(--border); pointer-events: none;
+      position: absolute; left: 0; right: 0; height: calc(176px * var(--s, 1));
+      border-top: calc(1px * var(--s, 1)) dashed var(--border); pointer-events: none;
     }
     .gen-band-bg.alt { background: rgba(148, 163, 184, 0.035); }
     .gen-band-label {
-      position: absolute; padding: 4px 10px; border-radius: 8px;
-      background: var(--surface-glass); border: 1px solid var(--border);
-      color: var(--muted); font-size: 11.5px; font-weight: 700; pointer-events: none; z-index: 2;
+      position: absolute; padding: calc(4px * var(--s, 1)) calc(10px * var(--s, 1)); border-radius: calc(8px * var(--s, 1));
+      background: var(--surface-glass); border: calc(1px * var(--s, 1)) solid var(--border);
+      color: var(--muted); font-size: calc(11.5px * var(--s, 1)); font-weight: 700; white-space: nowrap; pointer-events: none; z-index: 2;
     }
     .union-ring {
-      position: absolute; width: 26px; height: 26px; margin-left: -13px; margin-top: -13px;
-      border-radius: 50%; background: var(--surface); border: 2px solid var(--gold);
-      display: flex; align-items: center; justify-content: center; font-size: 12px;
-      z-index: 4; box-shadow: 0 2px 8px rgba(0,0,0,0.35); pointer-events: none;
+      position: absolute; width: calc(26px * var(--s, 1)); height: calc(26px * var(--s, 1));
+      margin-left: calc(-13px * var(--s, 1)); margin-top: calc(-13px * var(--s, 1));
+      border-radius: 50%; background: var(--surface); border: calc(2px * var(--s, 1)) solid var(--gold);
+      display: flex; align-items: center; justify-content: center; font-size: calc(12px * var(--s, 1));
+      z-index: 4; box-shadow: 0 calc(2px * var(--s, 1)) calc(8px * var(--s, 1)) rgba(0,0,0,0.35); pointer-events: none;
     }
-    .union-ring.divorced { border-color: var(--muted); font-size: 11px; }
+    .union-ring.divorced { border-color: var(--muted); font-size: calc(11px * var(--s, 1)); }
     .node-card {
-      position: absolute; width: 206px; height: 120px; background: var(--surface);
-      border: 1.5px solid var(--border); border-radius: 14px; box-shadow: var(--shadow);
-      padding: 10px 11px 8px; display: flex; flex-direction: column; justify-content: space-between;
+      position: absolute; width: calc(206px * var(--s, 1)); height: calc(120px * var(--s, 1)); background: var(--surface);
+      border: calc(1.5px * var(--s, 1)) solid var(--border); border-radius: calc(14px * var(--s, 1)); box-shadow: var(--shadow);
+      padding: calc(10px * var(--s, 1)) calc(11px * var(--s, 1)) calc(8px * var(--s, 1)); display: flex; flex-direction: column; justify-content: space-between;
       cursor: pointer; transition: box-shadow 0.18s, border-color 0.18s, opacity 0.2s; z-index: 5; overflow: hidden;
     }
-    .node-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; }
+    .node-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: calc(5px * var(--s, 1)); }
     .node-card.b-kobzar::before { background: var(--c-kobzar); }
     .node-card.b-lithuania::before { background: var(--c-lithuania); }
     .node-card.b-malamud::before { background: var(--c-malamud); }
     .node-card.b-shub::before { background: var(--c-shub); }
     .node-card.b-levin::before { background: var(--c-levin); }
     .node-card:hover { border-color: var(--accent); z-index: 8; }
-    .node-card.is-me { border: 2px solid var(--gold); box-shadow: 0 0 0 4px rgba(245,158,11,0.22), var(--shadow); }
-    .node-card.selected { border: 2px solid var(--accent); box-shadow: 0 0 0 4px rgba(56,189,248,0.28), var(--shadow); z-index: 10; }
+    .node-card.is-me { border: calc(2px * var(--s, 1)) solid var(--gold); box-shadow: 0 0 0 calc(4px * var(--s, 1)) rgba(245,158,11,0.22), var(--shadow); }
+    .node-card.selected { border: calc(2px * var(--s, 1)) solid var(--accent); box-shadow: 0 0 0 calc(4px * var(--s, 1)) rgba(56,189,248,0.28), var(--shadow); z-index: 10; }
     .node-card.dimmed { opacity: 0.26; }
-    .node-card.highlighted { border-color: var(--gold); box-shadow: 0 0 18px rgba(245,158,11,0.34); }
+    .node-card.highlighted { border-color: var(--gold); box-shadow: 0 0 calc(18px * var(--s, 1)) rgba(245,158,11,0.34); }
 
-    .nc-top { display: flex; align-items: center; gap: 9px; margin-top: 2px; }
+    .nc-top { display: flex; align-items: center; gap: calc(9px * var(--s, 1)); margin-top: calc(2px * var(--s, 1)); }
     .nc-avatar {
-      width: 45px; height: 45px; border-radius: 50%; object-fit: cover;
-      border: 2px solid var(--border); background: var(--surface-2); flex-shrink: 0;
+      width: calc(45px * var(--s, 1)); height: calc(45px * var(--s, 1)); border-radius: 50%; object-fit: cover;
+      border: calc(2px * var(--s, 1)) solid var(--border); background: var(--surface-2); flex-shrink: 0;
     }
     .nc-titles { min-width: 0; flex: 1; }
     .nc-name {
-      font-size: 12.6px; font-weight: 800; line-height: 1.22;
+      font-size: calc(12.6px * var(--s, 1)); font-weight: 800; line-height: 1.22;
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
     }
-    .nc-orig { font-size: 10.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 2px; }
+    .nc-orig { font-size: calc(10.5px * var(--s, 1)); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: calc(2px * var(--s, 1)); }
     .nc-bottom {
-      display: flex; align-items: center; justify-content: space-between; gap: 4px;
-      border-top: 1px solid var(--border); padding-top: 5px; font-size: 10.8px; color: var(--muted);
+      display: flex; align-items: center; justify-content: space-between; gap: calc(4px * var(--s, 1));
+      border-top: calc(1px * var(--s, 1)) solid var(--border); padding-top: calc(5px * var(--s, 1)); font-size: calc(10.8px * var(--s, 1)); color: var(--muted);
     }
     .nc-years { font-weight: 700; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .nc-badge {
-      font-size: 10px; padding: 1px 6px; border-radius: 99px;
-      background: var(--surface-2); border: 1px solid var(--border); color: var(--gold); font-weight: 700; white-space: nowrap;
+      font-size: calc(10px * var(--s, 1)); padding: calc(1px * var(--s, 1)) calc(6px * var(--s, 1)); border-radius: 99px;
+      background: var(--surface-2); border: calc(1px * var(--s, 1)) solid var(--border); color: var(--gold); font-weight: 700; white-space: nowrap;
     }
     .collapse-pill {
-      position: absolute; bottom: -11px; left: 50%; transform: translateX(-50%);
-      height: 21px; padding: 0 9px; border-radius: 99px;
-      background: var(--surface-2); border: 1.5px solid var(--border); color: var(--text);
-      font-size: 10.5px; font-weight: 800; cursor: pointer; z-index: 9;
-      display: inline-flex; align-items: center; gap: 3px; box-shadow: 0 2px 6px rgba(0,0,0,0.35);
+      position: absolute; bottom: auto; left: 50%; transform: translateX(-50%);
+      height: calc(21px * var(--s, 1)); padding: 0 calc(9px * var(--s, 1)); border-radius: 99px;
+      background: var(--surface-2); border: calc(1.5px * var(--s, 1)) solid var(--border); color: var(--text);
+      font-size: calc(10.5px * var(--s, 1)); font-weight: 800; cursor: pointer; z-index: 9;
+      display: inline-flex; align-items: center; gap: calc(3px * var(--s, 1)); box-shadow: 0 calc(2px * var(--s, 1)) calc(6px * var(--s, 1)) rgba(0,0,0,0.35);
     }
     .collapse-pill:hover { border-color: var(--accent); color: var(--accent); }
     .collapse-pill.is-collapsed { background: var(--gold); color: #000; border-color: var(--gold); }
@@ -394,11 +395,11 @@
       pot1996: "https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/23031226_334_5453/69.jpg?_a=DAKMO2FAZAA0",
       graveBoris: "https://s3-eu-west-1.amazonaws.com/coridotombimages/Medium/2B/2BDC9630-E2F6-4B1E-B00D-CE6BFEDA99F4_hzF25L4JNp.jpeg",
       graveMikhail: "https://s3-eu-west-1.amazonaws.com/coridotombimages/Medium/8B/8B74659E-E040-40B3-9CF2-91C7A6D07175_gJTqHiH5v9.jpg",
-      kobzar1880: "https://commons.wikimedia.org/wiki/Special:FilePath/Ostap_Veresai_Pandora_um_1880_pho04952.jpg?width=420",
-      bykhovSyn: "https://commons.wikimedia.org/wiki/Special:FilePath/Bykhov_Synagogue_(aerial_view)_01.jpg?width=420",
-      tzemach: "https://commons.wikimedia.org/wiki/Special:FilePath/Tzemachtzedek2.jpg?width=420",
-      vilnius: "https://commons.wikimedia.org/wiki/Special:FilePath/Vilnius_city.jpg?width=420",
-      simferopol: "https://commons.wikimedia.org/wiki/Special:FilePath/Simferopol.jpg?width=420",
+      kobzar1880: "https://commons.wikimedia.org/wiki/Special:FilePath/Ostap_Veresai_Pandora_um_1880_pho04952.jpg?width=800",
+      bykhovSyn: "https://commons.wikimedia.org/wiki/Special:FilePath/Bykhov_Synagogue_(aerial_view)_01.jpg?width=800",
+      tzemach: "https://commons.wikimedia.org/wiki/Special:FilePath/Tzemachtzedek2.jpg?width=800",
+      vilnius: "https://commons.wikimedia.org/wiki/Special:FilePath/Vilnius_city.jpg?width=800",
+      simferopol: "https://commons.wikimedia.org/wiki/Special:FilePath/Simferopol.jpg?width=800",
       shchedrin1914: "https://kehilalinks.jewishgen.org/Scadryn/FamilyPics/dobrushin.jpg",
       shchedrinMon: "https://kehilalinks.jewishgen.org/Scadryn/rabkin-photos/slide1.jpg",
       shchedrinStreet: "https://kehilalinks.jewishgen.org/Scadryn/rabkin-photos/slide8.jpg"
@@ -533,7 +534,7 @@
         malamud: ["#38bdf8", "#0c4a6e"], shub: ["#a78bfa", "#4c1d95"], levin: ["#fb7185", "#881337"]
       };
       const [c1, c2] = palettes[branch] || ["#38bdf8", "#1e3a8a"];
-      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 120 120">
         <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/></linearGradient></defs>
         <rect width="120" height="120" rx="60" fill="url(#g)"/>
         <circle cx="60" cy="43" r="19" fill="rgba(255,255,255,0.22)"/>
@@ -1031,6 +1032,7 @@
     });
 
     let selectedId = null;
+    let committedScale = 1, stageMaxX = 0, stageMaxY = 0;
     const collapsedNodes = new Set();
     const hiddenBranches = new Set();
 
@@ -1158,20 +1160,27 @@
 
       const maxX = Math.max(...nodes.map(n => n.x)) + CARD_W + 140;
       const maxY = Math.max(...nodes.map(n => n.y)) + CARD_H + 140;
+      stageMaxX = maxX; stageMaxY = maxY;
       const stage = document.getElementById("tree-stage");
-      stage.style.width = maxX + "px"; stage.style.height = maxY + "px";
-      svg.setAttribute("width", maxX); svg.setAttribute("height", maxY);
+      stage.style.width = (maxX * committedScale) + "px"; stage.style.height = (maxY * committedScale) + "px";
+      svg.setAttribute("viewBox", `0 0 ${maxX} ${maxY}`);
+      svg.setAttribute("width", maxX * committedScale); svg.setAttribute("height", maxY * committedScale);
 
       for (let g = 1; g <= 7; g++) {
         const band = document.createElement("div");
+        const bandY = PAD_Y + (g - 1) * ROW_STEP - 38;
         band.className = "gen-band-bg" + (g % 2 === 0 ? " alt" : "");
-        band.style.top = (PAD_Y + (g - 1) * ROW_STEP - 38) + "px";
+        band.dataset.sy = bandY;
+        band.style.top = (bandY * committedScale) + "px";
         nodesLayer.appendChild(band);
         [20, 1260, 2500].forEach(lx => {
           const lbl = document.createElement("div");
+          const lblY = PAD_Y + (g - 1) * ROW_STEP - 30;
           lbl.className = "gen-band-label";
-          lbl.style.top = (PAD_Y + (g - 1) * ROW_STEP - 30) + "px";
-          lbl.style.left = lx + "px";
+          lbl.dataset.sy = lblY;
+          lbl.dataset.sx = lx;
+          lbl.style.top = (lblY * committedScale) + "px";
+          lbl.style.left = (lx * committedScale) + "px";
           lbl.style.direction = u.dir;
           lbl.textContent = u.gens[g];
           nodesLayer.appendChild(lbl);
@@ -1187,7 +1196,8 @@
 
         const ring = document.createElement("div");
         ring.className = "union-ring" + (un.divorced ? " divorced" : "");
-        ring.style.left = uMidX + "px"; ring.style.top = yMid + "px";
+        ring.dataset.sx = uMidX; ring.dataset.sy = yMid;
+        ring.style.left = (uMidX * committedScale) + "px"; ring.style.top = (yMid * committedScale) + "px";
         ring.textContent = un.divorced ? "💔" : "💍";
         nodesLayer.appendChild(ring);
 
@@ -1222,7 +1232,8 @@
         const card = document.createElement("div");
         card.id = "card-" + n.id;
         card.className = `node-card b-${n.branch}`;
-        card.style.left = n.x + "px"; card.style.top = n.y + "px";
+        card.dataset.sx = n.x; card.dataset.sy = n.y;
+        card.style.left = (n.x * committedScale) + "px"; card.style.top = (n.y * committedScale) + "px";
         card.style.direction = u.dir;
         const fb = makeAvatar(n.initials || "FM", n.branch);
         card.innerHTML = `
@@ -1244,10 +1255,12 @@
         if (descCount > 0) {
           const isCol = collapsedNodes.has(n.id);
           const colBtn = document.createElement("button");
+          const px = n.x + CARD_W / 2, py = n.y + CARD_H - 10;
           colBtn.type = "button";
           colBtn.className = "collapse-pill" + (isCol ? " is-collapsed" : "");
-          colBtn.style.left = (n.x + CARD_W / 2) + "px";
-          colBtn.style.top = (n.y + CARD_H - 10) + "px";
+          colBtn.dataset.sx = px; colBtn.dataset.sy = py;
+          colBtn.style.left = (px * committedScale) + "px";
+          colBtn.style.top = (py * committedScale) + "px";
           colBtn.textContent = isCol ? `▸ +${descCount}` : "▾";
           colBtn.title = isCol ? `+${descCount}` : "▾";
           colBtn.addEventListener("click", e => { e.stopPropagation(); toggleCollapse(n.id); });
@@ -1268,14 +1281,65 @@
       svg.appendChild(path);
     }
 
-    // Pan & Touch Pinch-Zoom
+    // Pan & Touch Pinch-Zoom (Crisp Native-Resolution Vector Zoom)
     let panX = 0, panY = 0, scale = 0.78, isDragging = false, startX = 0, startY = 0, movedDist = 0;
     let pinchStartDist = 0, pinchStartScale = 1, pinchMidX = 0, pinchMidY = 0;
+    let transTimer = null, crispTimer = null;
+    const MIN_SCALE = 0.20, MAX_SCALE = 3.0;
     const viewport = document.getElementById("view-visual"), stageEl = document.getElementById("tree-stage");
 
-    function applyTransform(smooth) {
+    function syncStageGeometry(s) {
+      committedScale = s;
+      stageEl.style.setProperty("--s", String(s));
+      if (stageMaxX && stageMaxY) {
+        stageEl.style.width = (stageMaxX * s) + "px";
+        stageEl.style.height = (stageMaxY * s) + "px";
+        const svg = document.getElementById("tree-svg");
+        svg.setAttribute("width", stageMaxX * s);
+        svg.setAttribute("height", stageMaxY * s);
+      }
+      stageEl.querySelectorAll("[data-sx]").forEach(el => {
+        el.style.left = (parseFloat(el.dataset.sx) * s) + "px";
+      });
+      stageEl.querySelectorAll("[data-sy]").forEach(el => {
+        el.style.top = (parseFloat(el.dataset.sy) * s) + "px";
+      });
+    }
+
+    function renderStageTransform(smooth) {
+      const dpr = window.devicePixelRatio || 1;
+      const tx = smooth ? panX : Math.round(panX * dpr) / dpr;
+      const ty = smooth ? panY : Math.round(panY * dpr) / dpr;
+      const rel = scale / committedScale;
       stageEl.style.transition = smooth ? "transform 0.36s cubic-bezier(0.22,1,0.36,1)" : "none";
-      stageEl.style.transform = `translate(${panX}px, ${panY}px) scale(${scale})`;
+      stageEl.style.transform = Math.abs(rel - 1) < 0.0005
+        ? `translate(${tx}px, ${ty}px)`
+        : `translate(${tx}px, ${ty}px) scale(${rel})`;
+    }
+
+    function commitCrispScale() {
+      clearTimeout(crispTimer);
+      if (isDragging || pinchStartDist > 0) return;
+      const target = Math.max(1, Math.min(MAX_SCALE, scale));
+      stageEl.style.transition = "none";
+      if (Math.abs(target - committedScale) > 0.001) {
+        syncStageGeometry(target);
+      }
+      renderStageTransform(false);
+    }
+
+    function applyTransform(smooth) {
+      clearTimeout(transTimer);
+      clearTimeout(crispTimer);
+      renderStageTransform(smooth);
+      if (smooth) {
+        transTimer = setTimeout(() => {
+          stageEl.style.transition = "none";
+          commitCrispScale();
+        }, 380);
+      } else if (!isDragging && pinchStartDist === 0) {
+        crispTimer = setTimeout(commitCrispScale, 110);
+      }
     }
     viewport.addEventListener("mousedown", e => {
       if (e.button !== 0) return;
@@ -1288,7 +1352,11 @@
       movedDist += Math.hypot(nx - panX, ny - panY);
       panX = nx; panY = ny; applyTransform(false);
     });
-    window.addEventListener("mouseup", () => { isDragging = false; viewport.classList.remove("dragging"); });
+    window.addEventListener("mouseup", () => {
+      if (!isDragging) return;
+      isDragging = false; viewport.classList.remove("dragging");
+      commitCrispScale();
+    });
     viewport.addEventListener("click", () => {
       document.getElementById("layers-panel").classList.remove("open");
       if (movedDist < 6 && selectedId) clearHighlight();
@@ -1321,14 +1389,17 @@
       } else if (e.touches.length === 2 && pinchStartDist > 0) {
         e.preventDefault();
         const dist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
-        const newScale = Math.min(2.2, Math.max(0.22, pinchStartScale * (dist / pinchStartDist)));
+        const newScale = Math.min(MAX_SCALE, Math.max(MIN_SCALE, pinchStartScale * (dist / pinchStartDist)));
         zoomAtPoint(newScale / scale, pinchMidX, pinchMidY, false);
       }
     }, { passive: false });
-    viewport.addEventListener("touchend", () => { isDragging = false; pinchStartDist = 0; });
+    viewport.addEventListener("touchend", () => {
+      isDragging = false; pinchStartDist = 0;
+      commitCrispScale();
+    });
 
     function zoomAtPoint(factor, mx, my, smooth) {
-      const next = Math.min(2.2, Math.max(0.22, scale * factor));
+      const next = Math.min(MAX_SCALE, Math.max(MIN_SCALE, scale * factor));
       const ratio = next / scale;
       panX = mx - (mx - panX) * ratio; panY = my - (my - panY) * ratio;
       scale = next; applyTransform(smooth);
@@ -1347,7 +1418,7 @@
       panX = rect.width / 2 - cx * scale; panY = viewH - cy * scale;
       applyTransform(true);
     }
-    function fitFullTree() {
+    function fitFullTree(smooth = true) {
       const rect = viewport.getBoundingClientRect();
       const hidden = computeHiddenSet();
       const vis = nodes.filter(n => !hidden.has(n.id));
@@ -1357,10 +1428,10 @@
       const minY = hidden.size ? Math.min(...vis.map(n => n.y)) - 45 : 0;
       const maxY = Math.max(...vis.map(n => n.y)) + CARD_H + 60;
       const boxW = maxX - minX, boxH = maxY - minY;
-      scale = Math.min(0.95, Math.max(0.20, Math.min((rect.width - 24) / boxW, (rect.height - 24) / boxH)));
+      scale = Math.min(0.95, Math.max(MIN_SCALE, Math.min((rect.width - 24) / boxW, (rect.height - 24) / boxH)));
       panX = (rect.width - boxW * scale) / 2 - minX * scale;
       panY = Math.max(12, (rect.height - boxH * scale) / 2) - minY * scale;
-      applyTransform(true);
+      applyTransform(smooth);
     }
     function focusBranch(b) {
       if (hiddenBranches.has(b)) { hiddenBranches.delete(b); buildVisualTree(); }
@@ -1657,7 +1728,7 @@
     setLang(initLang);
 
     window.addEventListener("load", () => {
-      setTimeout(() => fitFullTree(), 70);
+      setTimeout(() => fitFullTree(false), 70);
     });
   </script>
 </body>
