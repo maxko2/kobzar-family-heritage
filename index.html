@@ -234,6 +234,60 @@
     .rel-chip { cursor: pointer; padding: 5px 10px; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--border); font-size: 12px; font-weight: 600; display: inline-flex; align-items: center; gap: 5px; }
     .rel-chip:hover { border-color: var(--accent); color: var(--accent); }
     .doc-thumb { width: 100%; max-height: 200px; object-fit: cover; border-radius: 10px; border: 1px solid var(--border); cursor: zoom-in; margin-top: 6px; }
+    .insp-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 5px; }
+    .insp-sec-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 7px; }
+    .insp-sec-head h4 { margin: 0; }
+    .field-edit-btn {
+      cursor: pointer; border: 1px solid transparent; background: transparent; color: var(--muted);
+      padding: 2px 6px; border-radius: 7px; font-size: 11px; font-weight: 700; flex-shrink: 0;
+      display: inline-flex; align-items: center; gap: 3px; transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+    .field-edit-btn:hover { background: var(--surface-2); border-color: var(--accent); color: var(--accent); }
+    .btn-suggest-card {
+      width: 100%; justify-content: center; margin-top: 12px; padding: 9px 12px;
+      background: var(--surface-2); border: 1.5px dashed var(--accent); color: var(--accent);
+    }
+    .btn-suggest-card:hover { background: rgba(56,189,248,0.12); }
+
+    .modal-backdrop {
+      display: none; position: fixed; inset: 0; background: rgba(2, 6, 23, 0.76);
+      z-index: 110; align-items: center; justify-content: center; padding: 14px;
+      backdrop-filter: blur(3px);
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      width: 520px; max-width: 100%; max-height: 90dvh; overflow-y: auto;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      box-shadow: 0 22px 60px rgba(0,0,0,0.55); padding: 18px;
+    }
+    .modal-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding-bottom: 12px; border-bottom: 1px solid var(--border); margin-bottom: 14px;
+    }
+    .modal-head h3 { margin: 0; font-size: 16px; font-weight: 800; }
+    .fb-field { margin-bottom: 12px; }
+    .fb-label { display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 5px; }
+    .fb-input, .fb-select, .fb-textarea {
+      width: 100%; padding: 9px 11px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text); font-family: inherit; font-size: 13px; outline: none;
+    }
+    .fb-input:focus, .fb-select:focus, .fb-textarea:focus { border-color: var(--accent); }
+    .fb-textarea { min-height: 92px; resize: vertical; line-height: 1.48; }
+    .fb-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 540px) { .fb-grid-2 { grid-template-columns: 1fr; } }
+    .fb-current-box {
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px;
+      padding: 8px 11px; font-size: 12.5px; color: var(--muted); line-height: 1.45;
+      max-height: 95px; overflow-y: auto; white-space: pre-wrap;
+    }
+    .fb-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; align-items: center; }
+    .fb-status {
+      margin-top: 10px; padding: 9px 12px; border-radius: 10px; font-size: 12.5px;
+      font-weight: 700; display: none; line-height: 1.45;
+    }
+    .fb-status.ok { display: block; background: rgba(16,185,129,0.14); border: 1px solid #10b981; color: #10b981; }
+    .fb-status.info { display: block; background: rgba(56,189,248,0.12); border: 1px solid var(--accent); color: var(--accent); }
+    .fb-status.err { display: block; background: rgba(251,113,133,0.14); border: 1px solid #fb7185; color: #fb7185; }
 
     .page-wrap { max-width: 1140px; margin: 0 auto; padding: 18px 14px 90px; }
     .card-box { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; margin-bottom: 16px; }
@@ -302,6 +356,7 @@
           <input id="search-box" class="search-input" type="text" oninput="onSearchInput()" />
           <div id="search-dd" class="search-results"></div>
         </div>
+        <button class="btn" onclick="openFeedbackModal(null, 'general')" title="Suggest edit">✏️ <span class="hide-sm" id="ui-suggest-btn"></span></button>
         <button class="btn btn-primary" onclick="shareTree()">📲 <span class="hide-sm" id="ui-share"></span></button>
         <button class="btn" onclick="document.body.classList.toggle('light')" title="Theme">🌓</button>
       </div>
@@ -386,9 +441,60 @@
     <div id="lb-cap" class="lightbox-cap"></div>
     <button class="btn" style="margin-top:12px;" onclick="closeLightbox()">✕</button>
   </div>
+
+  <div id="feedback-modal" class="modal-backdrop" onclick="closeFeedbackModal()">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <div class="modal-head">
+        <h3 id="fb-title"></h3>
+        <button class="btn" type="button" onclick="closeFeedbackModal()">✕</button>
+      </div>
+      <form id="fb-form" onsubmit="submitFeedback(event)">
+        <input id="fb-hp" type="text" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true" />
+        <div class="fb-field">
+          <label class="fb-label" for="fb-target" id="fb-lbl-target"></label>
+          <select id="fb-target" class="fb-select" onchange="onFeedbackTargetChange()"></select>
+        </div>
+        <div class="fb-field" id="fb-field-wrap">
+          <label class="fb-label" for="fb-field-sel" id="fb-lbl-field"></label>
+          <select id="fb-field-sel" class="fb-select" onchange="updateFeedbackCurrentBox()"></select>
+        </div>
+        <div class="fb-field" id="fb-current-wrap">
+          <label class="fb-label" id="fb-lbl-current"></label>
+          <div id="fb-current-box" class="fb-current-box"></div>
+        </div>
+        <div class="fb-field">
+          <label class="fb-label" for="fb-suggestion" id="fb-lbl-suggestion"></label>
+          <textarea id="fb-suggestion" class="fb-textarea" required></textarea>
+        </div>
+        <div class="fb-grid-2">
+          <div class="fb-field">
+            <label class="fb-label" for="fb-sender" id="fb-lbl-sender"></label>
+            <input id="fb-sender" class="fb-input" type="text" />
+          </div>
+          <div class="fb-field">
+            <label class="fb-label" for="fb-contact" id="fb-lbl-contact"></label>
+            <input id="fb-contact" class="fb-input" type="text" />
+          </div>
+        </div>
+        <div class="fb-actions">
+          <button id="fb-submit-btn" class="btn btn-primary" type="submit" style="flex:1;justify-content:center;"></button>
+          <button id="fb-wa-btn" class="btn" type="button" onclick="sendFeedbackViaWhatsApp()"></button>
+          <button id="fb-copy-btn" class="btn" type="button" onclick="copyFeedbackText()"></button>
+        </div>
+        <div id="fb-status" class="fb-status"></div>
+      </form>
+    </div>
+  </div>
   <div id="toast" class="toast"></div>
 
   <script>
+    // Feedback / Edit Suggestion Endpoint (Google Apps Script Web App -> Google Sheet + Email)
+    const FEEDBACK_CONFIG = {
+      webhookUrl: "", // Paste deployed Google Apps Script Web App URL (https://script.google.com/macros/s/.../exec)
+      emailTo: "maxkobzer@gmail.com",
+      subjectTag: "[Kobzar-Tree-Fix]"
+    };
+
     // Verified Real Archival, Gravestone & Historical Images
     const IMG = {
       doc1942: "https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/documentation4/2/microfilm2/production/pdf/jm/m33/5267268_08041991/00261.jpg?_a=DAKMO2FAZAA0",
@@ -413,6 +519,7 @@
         searchPh: "🔍 חפש בן משפחה...",
         noResults: "לא נמצאו תוצאות",
         share: "שתף למשפחה",
+        suggestBtn: "הצע תיקון / ייעול",
         copied: "הקישור הועתק! ניתן להדביק ולשלוח בווטסאפ",
         tabs: { visual:"🌳 עץ ויזואלי", list:"👨‍👩‍👧‍👦 כל הדורות ({N})", gallery:"🖼️ תמונות ומצבות", doc1942:"📜 מסמך 1942", history:"🏛️ שושלות וציר זמן" },
         mtabs: { visual:"עץ", list:"דורות", gallery:"תמונות", doc1942:"1942", history:"שושלות" },
@@ -444,7 +551,44 @@
           7:"דור 7 · דור ההמשך (2022–2026)"
         },
         galTitle: "🖼️ גלריית מצבות המשפחה, מסמכי ארכיון מקוריים ותמונות היסטוריות",
-        galDesc: "לחץ על כל תמונה להגדלה במסך מלא. כולל צילומי המצבות של בוריס וציליה שוב (חיפה) ומיכאל שוב (פתח תקווה), סריקת המיקרופילם מ-1942, דף העד מ-1996 ותמונות היסטוריות של הקובזרים, ליטא, ביחוב, שצ'דרין וסימפרופול."
+        galDesc: "לחץ על כל תמונה להגדלה במסך מלא. כולל צילומי המצבות של בוריס וציליה שוב (חיפה) ומיכאל שוב (פתח תקווה), סריקת המיקרופילם מ-1942, דף העד מ-1996 ותמונות היסטוריות של הקובזרים, ליטא, ביחוב, שצ'דרין וסימפרופול.",
+        fb: {
+          title: "✏️ הצעת תיקון, הוספה או ייעול",
+          cardBtn: "✏️ הצע תיקון / הוסף פרטים לכרטיסייה זו",
+          editShort: "✏️ תקן",
+          targetLbl: "על מה הפנייה?",
+          optGeneral: "💡 הצעת ייעול כללית לאתר",
+          optNewPerson: "➕ הוספת בן / בת משפחה חדש/ה לעץ",
+          groupPeople: "👤 תיקון פרטים בכרטיסייה קיימת",
+          fieldLbl: "איזה שדה לתקן / להשלים?",
+          fields: {
+            name: "שם / איות",
+            years: "שנות לידה / פטירה",
+            flag: "מקום / עיר / מסלול",
+            role: "תפקיד / קרבה",
+            bio: "סיפור חיים וביוגרפיה",
+            relations: "קשרים משפחתיים (הורים / בן זוג / ילדים)",
+            photo: "תמונה / מצבה / מקור",
+            other: "אחר"
+          },
+          currentLbl: "מה רשום כרגע בכרטיסייה:",
+          emptyVal: "(לא צוין)",
+          suggLbl: "מה התיקון, התוספת או הצעת הייעול?",
+          suggPh: "למשל: שנת הלידה המדויקת היא..., שם הנעורים הוא..., נא להוסיף את הילדים...",
+          senderLbl: "שמך (שנדע מי שלח)",
+          senderPh: "למשל: דוד / סבטלנה",
+          contactLbl: "טלפון או מייל לחזרה (אופציונלי)",
+          contactPh: "050-... או אימייל",
+          submitDirect: "📨 שלח תיקון",
+          submitEmail: "📧 שלח באימייל",
+          sending: "שולח...",
+          waBtn: "💬 ווטסאפ",
+          copyBtn: "📋 העתק",
+          sentOk: "✅ תודה רבה! ההצעה נשלחה ונרשמה אוטומטית בגיליון התיקונים ובמייל.",
+          sentEmailFallback: "📧 נפתחה טיוטת אימייל מוכנה לשליחה (ניתן גם לשלוח בווטסאפ או להעתיק).",
+          copiedMsg: "✅ טקסט ההצעה הועתק ללוח!",
+          needText: "נא לכתוב את פרטי התיקון או ההצעה לפני השליחה."
+        }
       },
       ru: {
         dir: "ltr",
@@ -453,6 +597,7 @@
         searchPh: "🔍 Поиск родственника...",
         noResults: "Ничего не найдено",
         share: "Поделиться",
+        suggestBtn: "Предложить правку",
         copied: "Ссылка скопирована! Можно отправить в WhatsApp",
         tabs: { visual:"🌳 Визуальное древо", list:"👨‍👩‍👧‍👦 Все поколения ({N})", gallery:"🖼️ Фото и памятники", doc1942:"📜 Список 1942 г.", history:"🏛️ Династии и хронология" },
         mtabs: { visual:"Древо", list:"Люди", gallery:"Фото", doc1942:"1942", history:"История" },
@@ -484,7 +629,44 @@
           7:"Поколение 7 · Новое поколение (2022–2026)"
         },
         galTitle: "🖼️ Галерея семейных памятников, архивных сканов и исторических фото",
-        galDesc: "Нажмите на любое изображение для просмотра на весь экран: реальные фотографии памятников Бориса и Цили Шуб (Хайфа) и Михаила Шуба (Петах-Тиква), микрофильм эвакуации 1942 г., лист показаний 1996 г., фото кобзарей, Вильнюса, Быхова, Щедрина и Симферополя."
+        galDesc: "Нажмите на любое изображение для просмотра на весь экран: реальные фотографии памятников Бориса и Цили Шуб (Хайфа) и Михаила Шуба (Петах-Тиква), микрофильм эвакуации 1942 г., лист показаний 1996 г., фото кобзарей, Вильнюса, Быхова, Щедрина и Симферополя.",
+        fb: {
+          title: "✏️ Предложить правку или улучшение",
+          cardBtn: "✏️ Предложить правку для этой карточки",
+          editShort: "✏️ Править",
+          targetLbl: "К чему относится сообщение?",
+          optGeneral: "💡 Общее предложение по сайту",
+          optNewPerson: "➕ Добавить нового родственника на древо",
+          groupPeople: "👤 Исправить существующую карточку",
+          fieldLbl: "Какое поле исправить / дополнить?",
+          fields: {
+            name: "Имя / написание",
+            years: "Годы жизни / даты",
+            flag: "Места / города",
+            role: "Роль / родство",
+            bio: "Биография и подробности",
+            relations: "Родственные связи (родители / супруг / дети)",
+            photo: "Фото / памятник / источник",
+            other: "Другое"
+          },
+          currentLbl: "Текущее значение в карточке:",
+          emptyVal: "(не указано)",
+          suggLbl: "Ваше исправление или дополнение:",
+          suggPh: "Например: точная дата рождения..., девичья фамилия..., добавить детей...",
+          senderLbl: "Ваше имя",
+          senderPh: "Например: Светлана / Борис",
+          contactLbl: "Телефон или email (необязательно)",
+          contactPh: "Телефон или email",
+          submitDirect: "📨 Отправить правку",
+          submitEmail: "📧 Отправить по email",
+          sending: "Отправка...",
+          waBtn: "💬 WhatsApp",
+          copyBtn: "📋 Копировать",
+          sentOk: "✅ Спасибо! Правка отправлена и записана в журнал обновлений.",
+          sentEmailFallback: "📧 Открыто готовое письмо для отправки (также можно отправить в WhatsApp или скопировать).",
+          copiedMsg: "✅ Текст правки скопирован!",
+          needText: "Пожалуйста, напишите текст правки перед отправкой."
+        }
       },
       en: {
         dir: "ltr",
@@ -493,6 +675,7 @@
         searchPh: "🔍 Search relative...",
         noResults: "No matches found",
         share: "Share Tree",
+        suggestBtn: "Suggest Edit",
         copied: "Link copied! Paste anywhere to share",
         tabs: { visual:"🌳 Visual Tree", list:"👨‍👩‍👧‍👦 All Generations ({N})", gallery:"🖼️ Photos & Graves", doc1942:"📜 1942 Ledger", history:"🏛️ Dynasties & Timeline" },
         mtabs: { visual:"Tree", list:"People", gallery:"Photos", doc1942:"1942", history:"History" },
@@ -524,7 +707,44 @@
           7:"Generation 7 · Youngest Generation (2022–2026)"
         },
         galTitle: "🖼️ Family Gravestones, Original Archival Scans & Historical Photos",
-        galDesc: "Tap any image to view full screen: photographs of Boris & Tsilya Shub's gravestone (Haifa) and Mikhail Shub's gravestone (Petah Tikva), the 1942 Russian evacuation microfilm, 1996 Yad Vashem testimony, Ukrainian Kobzars, Lithuania, Bykhov, Shchedrin, and Simferopol."
+        galDesc: "Tap any image to view full screen: photographs of Boris & Tsilya Shub's gravestone (Haifa) and Mikhail Shub's gravestone (Petah Tikva), the 1942 Russian evacuation microfilm, 1996 Yad Vashem testimony, Ukrainian Kobzars, Lithuania, Bykhov, Shchedrin, and Simferopol.",
+        fb: {
+          title: "✏️ Suggest a Correction or Improvement",
+          cardBtn: "✏️ Suggest an Edit for This Card",
+          editShort: "✏️ Fix",
+          targetLbl: "What is this about?",
+          optGeneral: "💡 General Site Suggestion / Feedback",
+          optNewPerson: "➕ Add a New Relative to the Tree",
+          groupPeople: "👤 Edit an Existing Relative's Card",
+          fieldLbl: "Which field should be updated?",
+          fields: {
+            name: "Name / Spelling",
+            years: "Birth / Death Dates",
+            flag: "Places / Locations",
+            role: "Role / Relationship",
+            bio: "Biography & Story",
+            relations: "Family Links (Parents / Spouse / Children)",
+            photo: "Photo / Gravestone / Source",
+            other: "Other"
+          },
+          currentLbl: "Currently shown on card:",
+          emptyVal: "(not specified)",
+          suggLbl: "Suggested correction or details:",
+          suggPh: "e.g., Exact birth year is..., maiden name was..., please add children...",
+          senderLbl: "Your Name",
+          senderPh: "e.g., Dina / Boris",
+          contactLbl: "Phone or Email (optional)",
+          contactPh: "Phone or email",
+          submitDirect: "📨 Submit Suggestion",
+          submitEmail: "📧 Send via Email",
+          sending: "Sending...",
+          waBtn: "💬 WhatsApp",
+          copyBtn: "📋 Copy",
+          sentOk: "✅ Thank you! Your suggestion was sent and logged automatically.",
+          sentEmailFallback: "📧 Opened a pre-filled email draft (you can also send via WhatsApp or copy).",
+          copiedMsg: "✅ Suggestion copied to clipboard!",
+          needText: "Please describe your correction or suggestion before sending."
+        }
       }
     };
 
@@ -1121,6 +1341,7 @@
       document.getElementById("ui-subtitle").textContent = u.subtitle.replace("{N}", nodes.length);
       document.getElementById("search-box").placeholder = u.searchPh;
       document.getElementById("ui-share").textContent = u.share;
+      document.getElementById("ui-suggest-btn").textContent = u.suggestBtn;
       document.getElementById("tab-visual").textContent = u.tabs.visual;
       document.getElementById("tab-list").textContent = u.tabs.list.replace("{N}", nodes.length);
       document.getElementById("tab-gallery").textContent = u.tabs.gallery;
@@ -1144,6 +1365,7 @@
       ).join("");
 
       if (document.getElementById("layers-panel").classList.contains("open")) renderLayersPanel();
+      if (document.getElementById("feedback-modal").classList.contains("open")) renderFeedbackLabels();
       buildVisualTree();
       populateViews();
       if (selectedId) selectPerson(selectedId, false);
@@ -1486,7 +1708,7 @@
     }
 
     function openInspector(n) {
-      const u = UI[lang].insp, tr = n.t[lang];
+      const u = UI[lang].insp, fbUi = UI[lang].fb, tr = n.t[lang];
       const fb = makeAvatar(n.initials || "FM", n.branch);
       const imgEl = document.getElementById("insp-img");
       imgEl.src = n.photo; imgEl.onerror = () => { imgEl.src = fb; };
@@ -1503,27 +1725,29 @@
         if (cid !== n.id && nodeMap[cid] && !sibs.some(s => s.id === cid)) sibs.push(nodeMap[cid]);
       }));
       const chips = arr => arr.map(x => `<span class="rel-chip" onclick="selectPerson('${x.id}', true)">👤 ${x.t[lang].name}</span>`).join("");
+      const editBtn = field => `<button type="button" class="field-edit-btn" onclick="openFeedbackModal('${n.id}', '${field}')" title="${fbUi.editShort}">${fbUi.editShort}</button>`;
 
       let relHtml = "";
-      if (spouses.length) relHtml += `<div class="insp-sec"><h4>${u.spouse}</h4><div class="rel-chips">${chips(spouses)}</div></div>`;
-      if (former.length) relHtml += `<div class="insp-sec"><h4>${u.formerSpouse}</h4><div class="rel-chips">${chips(former)}</div></div>`;
-      if (parents.length) relHtml += `<div class="insp-sec"><h4>${u.parents}</h4><div class="rel-chips">${chips(parents)}</div></div>`;
-      if (kids.length) relHtml += `<div class="insp-sec"><h4>${u.kids} (${kids.length})</h4><div class="rel-chips">${chips(kids)}</div></div>`;
-      if (sibs.length) relHtml += `<div class="insp-sec"><h4>${u.sibs} (${sibs.length})</h4><div class="rel-chips">${chips(sibs)}</div></div>`;
+      if (spouses.length) relHtml += `<div class="insp-sec"><div class="insp-sec-head"><h4>${u.spouse}</h4>${editBtn("relations")}</div><div class="rel-chips">${chips(spouses)}</div></div>`;
+      if (former.length) relHtml += `<div class="insp-sec"><div class="insp-sec-head"><h4>${u.formerSpouse}</h4>${editBtn("relations")}</div><div class="rel-chips">${chips(former)}</div></div>`;
+      if (parents.length) relHtml += `<div class="insp-sec"><div class="insp-sec-head"><h4>${u.parents}</h4>${editBtn("relations")}</div><div class="rel-chips">${chips(parents)}</div></div>`;
+      if (kids.length) relHtml += `<div class="insp-sec"><div class="insp-sec-head"><h4>${u.kids} (${kids.length})</h4>${editBtn("relations")}</div><div class="rel-chips">${chips(kids)}</div></div>`;
+      if (sibs.length) relHtml += `<div class="insp-sec"><div class="insp-sec-head"><h4>${u.sibs} (${sibs.length})</h4>${editBtn("relations")}</div><div class="rel-chips">${chips(sibs)}</div></div>`;
 
       const hasWebPhoto = n.photo && !n.photo.startsWith("data:image/svg");
       document.getElementById("insp-content").innerHTML = `
         <div class="insp-sec">
-          <div><strong>${u.years}</strong> ${tr.years}</div>
-          <div><strong>${u.place}</strong> ${tr.flag}</div>
+          <div class="insp-row"><div><strong>${u.years}</strong> ${tr.years}</div>${editBtn("years")}</div>
+          <div class="insp-row"><div><strong>${u.place}</strong> ${tr.flag}</div>${editBtn("flag")}</div>
         </div>
-        <div class="insp-sec"><h4>${u.bio}</h4><p style="margin:0;">${tr.bio}</p></div>
-        ${hasWebPhoto ? `<div class="insp-sec"><h4>${u.photo}</h4><img class="doc-thumb" src="${n.photo}" alt="" onclick="openLightbox('${n.photo}', '${tr.name.replace(/'/g,"")}')" /></div>` : ""}
+        <div class="insp-sec"><div class="insp-sec-head"><h4>${u.bio}</h4>${editBtn("bio")}</div><p style="margin:0;">${tr.bio}</p></div>
+        ${hasWebPhoto ? `<div class="insp-sec"><div class="insp-sec-head"><h4>${u.photo}</h4>${editBtn("photo")}</div><img class="doc-thumb" src="${n.photo}" alt="" onclick="openLightbox('${n.photo}', '${tr.name.replace(/'/g,"")}')" /></div>` : ""}
         ${relHtml}
         <div class="insp-sec" style="background:var(--surface-2);padding:10px;border-radius:10px;border:1px solid var(--border);font-size:12px;">
-          <strong>${u.source}</strong> ${tr.src}
+          <div class="insp-row" style="margin-bottom:0;"><div><strong>${u.source}</strong> ${tr.src}</div>${editBtn("photo")}</div>
           ${n.link ? `<div style="margin-top:5px;"><a href="${n.link}" target="_blank">${u.viewRec}</a></div>` : ""}
-        </div>`;
+        </div>
+        <button type="button" class="btn btn-suggest-card" onclick="openFeedbackModal('${n.id}', 'name')">${fbUi.cardBtn}</button>`;
       document.getElementById("inspector").classList.add("open");
     }
     function closeInspector() { document.getElementById("inspector").classList.remove("open"); }
@@ -1716,8 +1940,206 @@
       window.open("https://wa.me/?text=" + encodeURIComponent(shareData.title + " — " + url.toString()), "_blank");
     }
 
+    // Feedback & Per-Card Edit Suggestion Modal
+    function escHtml(s) {
+      return String(s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+    }
+
+    function renderFeedbackLabels() {
+      const f = UI[lang].fb;
+      const prevTarget = document.getElementById("fb-target").value;
+      const prevField = document.getElementById("fb-field-sel").value;
+      document.getElementById("fb-title").textContent = f.title;
+      document.getElementById("fb-lbl-target").textContent = f.targetLbl;
+      document.getElementById("fb-lbl-field").textContent = f.fieldLbl;
+      document.getElementById("fb-lbl-current").textContent = f.currentLbl;
+      document.getElementById("fb-lbl-suggestion").textContent = f.suggLbl;
+      document.getElementById("fb-suggestion").placeholder = f.suggPh;
+      document.getElementById("fb-lbl-sender").textContent = f.senderLbl;
+      document.getElementById("fb-sender").placeholder = f.senderPh;
+      document.getElementById("fb-lbl-contact").textContent = f.contactLbl;
+      document.getElementById("fb-contact").placeholder = f.contactPh;
+      document.getElementById("fb-submit-btn").textContent = FEEDBACK_CONFIG.webhookUrl ? f.submitDirect : f.submitEmail;
+      document.getElementById("fb-wa-btn").textContent = f.waBtn;
+      document.getElementById("fb-copy-btn").textContent = f.copyBtn;
+
+      const targetSel = document.getElementById("fb-target");
+      const peopleOpts = nodes.map(n => `<option value="${n.id}">${escHtml(n.t[lang].name)} (${escHtml(n.t[lang].years)})</option>`).join("");
+      targetSel.innerHTML = `
+        <option value="__general__">${escHtml(f.optGeneral)}</option>
+        <option value="__new_person__">${escHtml(f.optNewPerson)}</option>
+        <optgroup label="${escHtml(f.groupPeople)}">${peopleOpts}</optgroup>`;
+      if (prevTarget) targetSel.value = prevTarget;
+
+      const fieldSel = document.getElementById("fb-field-sel");
+      fieldSel.innerHTML = Object.entries(f.fields).map(([k, v]) => `<option value="${k}">${escHtml(v)}</option>`).join("");
+      if (prevField) fieldSel.value = prevField;
+      onFeedbackTargetChange();
+    }
+
+    function openFeedbackModal(nodeId, fieldKey) {
+      renderFeedbackLabels();
+      const targetSel = document.getElementById("fb-target");
+      const fieldSel = document.getElementById("fb-field-sel");
+      if (nodeId && nodeMap[nodeId]) {
+        targetSel.value = nodeId;
+        fieldSel.value = fieldKey && UI[lang].fb.fields[fieldKey] ? fieldKey : "name";
+      } else {
+        targetSel.value = fieldKey === "new_person" ? "__new_person__" : "__general__";
+      }
+      document.getElementById("fb-suggestion").value = "";
+      const st = document.getElementById("fb-status");
+      st.className = "fb-status"; st.textContent = "";
+      onFeedbackTargetChange();
+      document.getElementById("feedback-modal").classList.add("open");
+      setTimeout(() => document.getElementById("fb-suggestion").focus(), 60);
+    }
+
+    function closeFeedbackModal() {
+      document.getElementById("feedback-modal").classList.remove("open");
+    }
+
+    function onFeedbackTargetChange() {
+      const val = document.getElementById("fb-target").value;
+      const isNode = !!nodeMap[val];
+      document.getElementById("fb-field-wrap").style.display = isNode ? "block" : "none";
+      document.getElementById("fb-current-wrap").style.display = isNode ? "block" : "none";
+      if (isNode) updateFeedbackCurrentBox();
+    }
+
+    function getCurrentFieldSummary(nodeId, fieldKey) {
+      const n = nodeMap[nodeId];
+      if (!n) return "";
+      const tr = n.t[lang];
+      if (fieldKey === "name") return `${tr.name} | ${n.orig}`;
+      if (fieldKey === "years") return tr.years;
+      if (fieldKey === "flag") return tr.flag;
+      if (fieldKey === "role") return tr.role;
+      if (fieldKey === "bio") return tr.bio;
+      if (fieldKey === "photo") return tr.src + (n.link ? ` (${n.link})` : "");
+      if (fieldKey === "relations") {
+        const names = ids => (ids || []).map(id => nodeMap[id] ? nodeMap[id].t[lang].name : id).join(", ");
+        const parts = [];
+        if ((parentsOf[nodeId]||[]).length) parts.push(`${UI[lang].insp.parents}: ${names(parentsOf[nodeId])}`);
+        if ((spouseOf[nodeId]||[]).length) parts.push(`${UI[lang].insp.spouse}: ${names(spouseOf[nodeId])}`);
+        if ((formerSpouseOf[nodeId]||[]).length) parts.push(`${UI[lang].insp.formerSpouse}: ${names(formerSpouseOf[nodeId])}`);
+        if ((childrenOf[nodeId]||[]).length) parts.push(`${UI[lang].insp.kids}: ${names(childrenOf[nodeId])}`);
+        return parts.join("\n") || UI[lang].fb.emptyVal;
+      }
+      return `${tr.name} (${tr.years})`;
+    }
+
+    function updateFeedbackCurrentBox() {
+      const nodeId = document.getElementById("fb-target").value;
+      const fieldKey = document.getElementById("fb-field-sel").value;
+      document.getElementById("fb-current-box").textContent = getCurrentFieldSummary(nodeId, fieldKey) || UI[lang].fb.emptyVal;
+    }
+
+    function buildFeedbackPayload() {
+      const targetVal = document.getElementById("fb-target").value;
+      const isNode = !!nodeMap[targetVal];
+      const fieldKey = isNode ? document.getElementById("fb-field-sel").value : (targetVal === "__new_person__" ? "new_person" : "general");
+      const n = isNode ? nodeMap[targetVal] : null;
+      return {
+        timestamp: new Date().toISOString(),
+        type: isNode ? "card_fix" : (targetVal === "__new_person__" ? "new_person" : "general_feedback"),
+        personId: isNode ? targetVal : "",
+        personName: isNode ? `${n.t.he.name} (${n.orig})` : (targetVal === "__new_person__" ? "New Relative" : "General Site"),
+        field: fieldKey,
+        fieldLabel: isNode ? (UI[lang].fb.fields[fieldKey] || fieldKey) : fieldKey,
+        currentValue: isNode ? getCurrentFieldSummary(targetVal, fieldKey) : "",
+        suggestion: (document.getElementById("fb-suggestion").value || "").trim(),
+        senderName: (document.getElementById("fb-sender").value || "").trim(),
+        senderContact: (document.getElementById("fb-contact").value || "").trim(),
+        language: lang,
+        pageUrl: window.location.href,
+        honeypot: (document.getElementById("fb-hp").value || "").trim()
+      };
+    }
+
+    function formatFeedbackPlainText(p) {
+      return [
+        `${FEEDBACK_CONFIG.subjectTag} ${p.personName} — ${p.fieldLabel}`,
+        `Type: ${p.type}`,
+        p.personId ? `Person ID: ${p.personId}` : "",
+        `Person: ${p.personName}`,
+        `Field: ${p.field} (${p.fieldLabel})`,
+        p.currentValue ? `Current Value: ${p.currentValue}` : "",
+        `Suggested Correction:\n${p.suggestion}`,
+        p.senderName ? `Submitted By: ${p.senderName}` : "",
+        p.senderContact ? `Contact: ${p.senderContact}` : "",
+        `Language: ${p.language}`,
+        `Time: ${p.timestamp}`
+      ].filter(Boolean).join("\n");
+    }
+
+    function setFeedbackStatus(kind, msg) {
+      const st = document.getElementById("fb-status");
+      st.className = "fb-status " + kind;
+      st.textContent = msg;
+    }
+
+    async function submitFeedback(e) {
+      e.preventDefault();
+      const f = UI[lang].fb;
+      const payload = buildFeedbackPayload();
+      if (payload.honeypot) { closeFeedbackModal(); return; }
+      if (!payload.suggestion) { setFeedbackStatus("err", f.needText); return; }
+
+      if (FEEDBACK_CONFIG.webhookUrl) {
+        const btn = document.getElementById("fb-submit-btn");
+        btn.disabled = true; btn.textContent = f.sending;
+        try {
+          await fetch(FEEDBACK_CONFIG.webhookUrl, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(payload)
+          });
+          setFeedbackStatus("ok", f.sentOk);
+          showToast(f.sentOk);
+          document.getElementById("fb-suggestion").value = "";
+        } catch (err) {
+          openFeedbackMailto(payload);
+          setFeedbackStatus("info", f.sentEmailFallback);
+        } finally {
+          btn.disabled = false;
+          btn.textContent = f.submitDirect;
+        }
+      } else {
+        openFeedbackMailto(payload);
+        setFeedbackStatus("info", f.sentEmailFallback);
+      }
+    }
+
+    function openFeedbackMailto(payload) {
+      const subj = `${FEEDBACK_CONFIG.subjectTag} ${payload.personName} — ${payload.field}`;
+      const body = formatFeedbackPlainText(payload);
+      window.location.href = `mailto:${encodeURIComponent(FEEDBACK_CONFIG.emailTo)}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
+    }
+
+    function sendFeedbackViaWhatsApp() {
+      const f = UI[lang].fb;
+      const payload = buildFeedbackPayload();
+      if (!payload.suggestion) { setFeedbackStatus("err", f.needText); return; }
+      window.open("https://wa.me/?text=" + encodeURIComponent(formatFeedbackPlainText(payload)), "_blank");
+    }
+
+    async function copyFeedbackText() {
+      const f = UI[lang].fb;
+      const payload = buildFeedbackPayload();
+      if (!payload.suggestion) { setFeedbackStatus("err", f.needText); return; }
+      try {
+        await navigator.clipboard.writeText(formatFeedbackPlainText(payload));
+        setFeedbackStatus("ok", f.copiedMsg);
+        showToast(f.copiedMsg);
+      } catch (e) {
+        setFeedbackStatus("info", formatFeedbackPlainText(payload));
+      }
+    }
+
     window.addEventListener("keydown", e => {
-      if (e.key === "Escape") { closeLightbox(); closeInspector(); }
+      if (e.key === "Escape") { closeFeedbackModal(); closeLightbox(); closeInspector(); }
     });
 
     // Init Language from ?lang= or localStorage
