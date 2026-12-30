@@ -764,7 +764,7 @@
       return "data:image/svg+xml;utf8," + encodeURIComponent(svg);
     }
 
-    // 68 Trilingual Nodes
+    // 69 Trilingual Nodes
     const nodes = [
       { id:"kobzar_roots", gen:1, col:1.5, branch:"kobzar", isNew:true, photo:IMG.kobzar1880, initials:"KB", orig:"Рід Кобзарів (1649, 1756)",
         t:{
@@ -912,11 +912,18 @@
           en:{ name:"Lena (Elena) Kobzar", years:"20th Century ✨", flag:"🇱🇹 Lithuania → Crimea", role:"Wife of Alexander Kobzar · Originally from Lithuania", bio:"Originally from Lithuania (the Baltics), married Alexander Kobzar and mother of Vyacheslav in Simferopol.", src:"New family finding" }
         }
       },
-      { id:"sonya_malamud", gen:4, col:5.0, branch:"malamud", isNew:false, photo:"", initials:"СМ", orig:"Соня (Софья) Маламуд",
+      { id:"fima_sonya", gen:4, col:4.4, branch:"malamud", isNew:true, photo:"", initials:"ФМ", orig:"Фима (Ефим)",
         t:{
-          he:{ name:"סוניה מלמוד", years:"נפטרה בישראל", flag:"🇮🇱 אשדוד", role:"בתו של גריגורי ואחותו של ולנטין · אמא של דינה שרי", bio:"בתו של גריגורי ואחותו של ולנטין מלמוד. עלתה לישראל, התגוררה באשדוד ונפטרה בארץ. אמא של דינה שרי וסבתו של ניק שרי.", src:"תיעוד משפחתי (אשדוד)" },
-          ru:{ name:"Соня (Софья) Маламуд", years:"умерла в Израиле", flag:"🇮🇱 Ашдод", role:"Дочь Григория, сестра Валентина · мать Дины Шери", bio:"Дочь Григория и сестра Валентина Маламуда. Репатриировалась в Израиль, жила в Ашдоде. Мать Дины Шери и бабушка Ника Шери.", src:"Семейные записи (Ашдод)" },
-          en:{ name:"Sonya Malamud", years:"Deceased in Israel", flag:"🇮🇱 Ashdod", role:"Daughter of Grigory · Mother of Dina Sheri", bio:"Daughter of Grigory Malamud and sister of Valentin; immigrated to Israel and lived in Ashdod. Mother of Dina Sheri and grandmother of Nick Sheri.", src:"Family records (Ashdod)" }
+          he:{ name:"פימה (יפים)", years:"בעלה של סוניה מלמוד ✨", flag:"🇮🇱 אשדוד", role:"בעלה של סוניה מלמוד · אביה של דינה שרי", bio:"בעלה של סוניה מלמוד (אחותו של ולנטין מלמוד). חיו באשדוד, אביה של דינה שרי וסבו של ניק שרי.", src:"עדכון משפחתי" },
+          ru:{ name:"Фима (Ефим)", years:"Супруг Сони Маламуд ✨", flag:"🇮🇱 Ашдод", role:"Супруг Сони Маламуд · отец Дины Шери", bio:"Супруг Сони Маламуд (сестры Валентина Маламуда), отец Дины Шери.", src:"Семейные сведения" },
+          en:{ name:"Fima (Yefim)", years:"Husband of Sonya Malamud ✨", flag:"🇮🇱 Ashdod", role:"Husband of Sonya Malamud · Father of Dina Sheri", bio:"Husband of Sonya Malamud (sister of Valentin Malamud) and father of Dina Sheri.", src:"Family update" }
+        }
+      },
+      { id:"sonya_malamud", gen:4, col:5.6, branch:"malamud", isNew:false, photo:"", initials:"СМ", orig:"Соня (Софья) Маламуд",
+        t:{
+          he:{ name:"סוניה מלמוד", years:"נפטרה בישראל", flag:"🇮🇱 אשדוד", role:"בתם של גריגורי ואתי · אשתו של פימה", bio:"בתם של גריגורי ואתי מלמוד ואחותו של ולנטין. הייתה נשואה לפימה, עלתה לישראל, התגוררה באשדוד ונפטרה בארץ. אמא של דינה שרי וסבתו של ניק שרי.", src:"תיעוד משפחתי (אשדוד) + עדכון" },
+          ru:{ name:"Соня (Софья) Маламуд", years:"умерла в Израиле", flag:"🇮🇱 Ашдод", role:"Дочь Григория и Эти · супруга Фимы", bio:"Дочь Григория и Эти Маламуд, сестра Валентина. Была замужем за Фимой, репатриировалась в Израиль (Ашдод). Мать Дины Шери и бабушка Ника Шери.", src:"Семейные записи (Ашдод)" },
+          en:{ name:"Sonya Malamud", years:"Deceased in Israel", flag:"🇮🇱 Ashdod", role:"Daughter of Grigory & Eti · Wife of Fima", bio:"Daughter of Grigory and Eti Malamud, sister of Valentin. Married to Fima; immigrated to Israel and lived in Ashdod. Mother of Dina Sheri and grandmother of Nick Sheri.", src:"Family records (Ashdod)" }
         }
       },
       { id:"valentin_malamud", gen:4, col:7.2, branch:"malamud", isNew:false, photo:IMG.simferopol, initials:"ВМ", orig:"Маламуд Валентин",
@@ -1016,9 +1023,9 @@
       },
       { id:"dina_sheri", gen:5, col:6.2, branch:"malamud", isNew:true, photo:"", initials:"ДШ", orig:"Дина Шери",
         t:{
-          he:{ name:"דינה שרי", years:"דור 5 ✨", flag:"🇮🇱 ישראל", role:"בתה של סוניה מלמוד ואמו של ניק שרי", bio:"בתה של סוניה מלמוד מאשדוד ואמו של ניק שרי.", src:"מידע משפחתי חדש" },
-          ru:{ name:"Дина Шери", years:"Поколение 5 ✨", flag:"🇮🇱 Израиль", role:"Дочь Сони Маламуд · мать Ника Шери", bio:"Дочь Сони Маламуд и мать Ника Шери.", src:"Новые семейные данные" },
-          en:{ name:"Dina Sheri", years:"Generation 5 ✨", flag:"🇮🇱 Israel", role:"Daughter of Sonya Malamud · Mother of Nick Sheri", bio:"Daughter of Sonya Malamud and mother of Nick Sheri.", src:"New family information" }
+          he:{ name:"דינה שרי", years:"דור 5 ✨", flag:"🇮🇱 ישראל", role:"בתם של סוניה ופימה · אמו של ניק שרי", bio:"בתם של סוניה מלמוד ופימה מאשדוד ואמו של ניק שרי.", src:"מידע משפחתי חדש" },
+          ru:{ name:"Дина Шери", years:"Поколение 5 ✨", flag:"🇮🇱 Израиль", role:"Дочь Сони Маламуд и Фимы · мать Ника Шери", bio:"Дочь Сони Маламуд и Фимы, мать Ника Шери.", src:"Новые семейные данные" },
+          en:{ name:"Dina Sheri", years:"Generation 5 ✨", flag:"🇮🇱 Israel", role:"Daughter of Sonya Malamud & Fima · Mother of Nick Sheri", bio:"Daughter of Sonya Malamud and Fima; mother of Nick Sheri.", src:"New family information" }
         }
       },
       { id:"svetlana_shchukina", gen:5, col:7.9, branch:"malamud", isNew:false, photo:"", initials:"СЩ", orig:"Щукина Светлана",
@@ -1261,6 +1268,7 @@
     const unions = [
       { id:"u_moisey_khaya", p1:"moisey_shub", p2:"khaya_shub", children:["israel_shub"] },
       { id:"u_grigory_etya", p1:"grigory_malamud", p2:"etya_radetskaya", children:["sonya_malamud","valentin_malamud"] },
+      { id:"u_sonya_fima", p1:"fima_sonya", p2:"sonya_malamud", children:["dina_sheri"] },
       { id:"u_israel_sara", p1:"israel_shub", p2:"sara_shub", children:["olga_shub","aleksei_shub_1926","boris_shub","bronya_shub","mikhail_shub"] },
       { id:"u_aleksei_polina", p1:"aleksei_shub_1926", p2:"polina_shub", children:["ira_maryasin","marik_shub"] },
       { id:"u_alex_lena", p1:"alexander_kobzar", p2:"lena_kobzar", children:["vyacheslav_kobzar"] },
@@ -1284,7 +1292,6 @@
       { parent:"malamud_roots", children:["moisey_malamud"] },
       { parent:"moisey_malamud", children:["grigory_malamud"] },
       { parent:"pavel_radetsky", children:["etya_radetskaya"] },
-      { parent:"sonya_malamud", children:["dina_sheri"] },
       { parent:"dina_sheri", children:["nick_sheri"] },
       { parent:"bykhov_shchedrin_roots", children:["bykhov_cousins"] },
       { parent:"betzalel", children:["khaya_shub"] },
