@@ -135,6 +135,13 @@
     "children": []
   },
   {
+    "id": "u_nikolai_raya",
+    "p1": "nikolai_shchukin",
+    "p2": "raya_shchukina",
+    "divorced": false,
+    "children": []
+  },
+  {
     "id": "u_sveta_alex",
     "p1": "svetlana_shchukina",
     "p2": "alexander_shchukin",

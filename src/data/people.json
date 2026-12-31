@@ -2585,31 +2585,67 @@
     "branch": "malamud",
     "isNew": false,
     "initials": "НЩ",
-    "orig": "Николай Щукин",
+    "orig": "Николай (Нико) Щукин",
     "t": {
       "he": {
-        "name": "ניקולאי שצ'וקין",
+        "name": "ניקולאי (ניקו) שצ'וקין",
         "years": "נולד ב-1987",
         "flag": "🇮🇱 קרים ← ישראל",
-        "role": "בנם של סבטלנה ואלכסנדר · אחיו של איליה",
-        "bio": "נולד ב-1987, בנם של סבטלנה ואלכסנדר ואחיו של איליה שצ'וקין. עלה לישראל עם הוריו עד 1998.",
-        "src": "מסמכי משפחה"
+        "role": "בנם של סבטלנה ואלכסנדר · בעלה של רעיה שצ'וקין",
+        "bio": "נולד ב-1987, בנם של סבטלנה ואלכסנדר ואחיו של איליה שצ'וקין; נשוי לרעיה שצ'וקין. עלה לישראל עם הוריו עד 1998.",
+        "src": "מסמכי משפחה + עדכון משפחתי (2026)"
       },
       "ru": {
-        "name": "Николай Щукин",
+        "name": "Николай (Нико) Щукин",
         "years": "род. 1987",
         "flag": "🇮🇱 Крым → Израиль",
-        "role": "Сын Светланы и Александра · брат Ильи",
-        "bio": "Родился в 1987 г., сын Светланы и Александра и брат Ильи Щукина; репатриировался в Израиль с родителями до 1998 г.",
-        "src": "Семейные документы"
+        "role": "Сын Светланы и Александра · супруг Раи Щукиной",
+        "bio": "Родился в 1987 г., сын Светланы и Александра и брат Ильи Щукина; женат на Рае Щукиной. Репатриировался в Израиль с родителями до 1998 г.",
+        "src": "Семейные документы + обновление (2026)"
       },
       "en": {
-        "name": "Nikolai Shchukin",
+        "name": "Nikolai (Niko) Shchukin",
         "years": "b. 1987",
         "flag": "🇮🇱 Crimea → Israel",
-        "role": "Son of Svetlana & Alexander · Brother of Ilya",
-        "bio": "Born 1987, son of Svetlana & Alexander and brother of Ilya Shchukin; immigrated to Israel with his parents by 1998.",
-        "src": "Family documents"
+        "role": "Son of Svetlana & Alexander · Husband of Raya Shchukina",
+        "bio": "Born 1987, son of Svetlana & Alexander and brother of Ilya Shchukin; married to Raya Shchukina. Immigrated to Israel with his parents by 1998.",
+        "src": "Family documents + update (2026)"
+      }
+    },
+    "mediaKey": ""
+  },
+  {
+    "id": "raya_shchukina",
+    "gen": 6,
+    "col": 9.75,
+    "branch": "malamud",
+    "isNew": true,
+    "initials": "РЩ",
+    "orig": "Рая (Раиса) Щукина",
+    "t": {
+      "he": {
+        "name": "רעיה שצ'וקין",
+        "years": "אשתו של ניקולאי (ניקו) ✨",
+        "flag": "🇮🇱 ישראל",
+        "role": "אשתו של ניקולאי (ניקו) שצ'וקין",
+        "bio": "נשואה לניקולאי (ניקו) שצ'וקין.",
+        "src": "עדכון משפחתי (2026)"
+      },
+      "ru": {
+        "name": "Рая Щукина",
+        "years": "Супруга Николая (Нико) ✨",
+        "flag": "🇮🇱 Израиль",
+        "role": "Супруга Николая (Нико) Щукина",
+        "bio": "Замужем за Николаем (Нико) Щукиным.",
+        "src": "Семейное обновление (2026)"
+      },
+      "en": {
+        "name": "Raya Shchukina",
+        "years": "Wife of Nikolai (Niko) ✨",
+        "flag": "🇮🇱 Israel",
+        "role": "Wife of Nikolai (Niko) Shchukin",
+        "bio": "Married to Nikolai (Niko) Shchukin.",
+        "src": "Family update (2026)"
       }
     },
     "mediaKey": ""
@@ -2617,7 +2653,7 @@
   {
     "id": "ilya_shchukin",
     "gen": 6,
-    "col": 9.8,
+    "col": 11,
     "branch": "malamud",
     "isNew": true,
     "initials": "ИЩ",
@@ -2653,7 +2689,7 @@
   {
     "id": "aleksei_lyosha",
     "gen": 6,
-    "col": 11,
+    "col": 12.2,
     "branch": "shub",
     "isNew": true,
     "initials": "АЛ",
@@ -2689,7 +2725,7 @@
   {
     "id": "vladik",
     "gen": 6,
-    "col": 12.2,
+    "col": 13.4,
     "branch": "shub",
     "isNew": true,
     "initials": "ВЛ",
@@ -2941,7 +2977,7 @@
   {
     "id": "lyosha_7_children",
     "gen": 7,
-    "col": 11,
+    "col": 12.2,
     "branch": "shub",
     "isNew": true,
     "initials": "7×",
@@ -2977,7 +3013,7 @@
   {
     "id": "vladik_daughter",
     "gen": 7,
-    "col": 12.2,
+    "col": 13.4,
     "branch": "shub",
     "isNew": true,
     "initials": "ДВ",
