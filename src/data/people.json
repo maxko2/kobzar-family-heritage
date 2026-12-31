@@ -602,31 +602,31 @@
     "branch": "shub",
     "isNew": true,
     "initials": "ХШ",
-    "orig": "Шуб Хая (Хая Гита) Цалеровна",
+    "orig": "Шуб Хая Цалеровна (1865)",
     "t": {
       "he": {
-        "name": "חיה (חיה גיטה) שוב",
+        "name": "חיה שוב",
         "years": "נולדה ב-1865 ✨",
         "flag": "🇧🇾 ביחוב ← קרים",
         "role": "בתו של בצלאל (צאלר) · אמו של ישראל שוב",
-        "bio": "אמו של ישראל מויסייביץ' שוב (אושר במשפחה ששמה המלא היה 'חיה גיטה'; שם נעוריה — אולי 'מכטין'? — נמצא בבדיקה משפחתית). התגלתה בשורה 141 של מסמך הפינוי מ-1942 כ'חיה צאלרובנה שוב' (ילידת 1865, 'סבתא' — בת בצלאל)! בגיל 77 התפנתה מקולחוז מולוטוב (ניילבן) בקרים לחבל קרסנודאר עם כלתה שרה ו-5 הנכדים.",
-        "src": "אימות משפחתי (חיה גיטה) + יד ושם 7050340 (GARF דף 8)"
+        "bio": "התגלתה בשורה 141 של מסמך הפינוי הסרוק מ-1942 כ'שוב חיה צאלרובנה' (ילידת 1865, 'סבתא' — בתו של בצלאל ואמו של ישראל שוב)! בגיל 77 התפנתה מקולחוז מולוטוב (ניילבן) בקרים לחבל קרסנודאר עם כלתה שרה ו-5 הנכדים.",
+        "src": "יד ושם תיק 7050340 (GARF A-327-2-159 דף 8, שורה 141)"
       },
       "ru": {
-        "name": "Хая (Хая Гита) Шуб",
+        "name": "Хая Шуб",
         "years": "род. 1865 ✨",
         "flag": "🇧🇾 Быхов → Крым",
         "role": "Дочь Бецалеля (Цалера) · мать Израиля Шуба",
-        "bio": "Мать Израиля Моисеевича Шуба (в семье подтверждено полное имя «Хая Гита»; возможная девичья фамилия «Махтин?» проверяется в семье). Обнаружена в строке 141 эвакуационного списка 1942 г. как «Шуб Хая Цалеровна» (1865 г.р., статус «бабушка» — дочь Бецалеля)! В 77 лет эвакуировалась из колхоза им. Молотова (Найлебен) в Краснодарский край с невесткой Сарой и 5 внуками.",
-        "src": "Семейное подтверждение (Хая Гита) + Яд Вашем 7050340 (ГАРФ л. 8)"
+        "bio": "Обнаружена в строке 141 эвакуационного списка 1942 г. как «Шуб Хая Цалеровна» (1865 г.р., статус «бабушка» — дочь Бецалеля и мать Израиля Шуба)! В 77 лет эвакуировалась из колхоза им. Молотова (Найлебен) в Краснодарский край с невесткой Сарой и 5 внуками.",
+        "src": "Яд Вашем 7050340 (ГАРФ A-327-2-159 л. 8, стр. 141)"
       },
       "en": {
-        "name": "Khaya (Khaya Gita) Shub",
+        "name": "Khaya Shub",
         "years": "b. 1865 ✨",
         "flag": "🇧🇾 Bykhov → Crimea",
         "role": "Daughter of Betzalel (Tsaler) · Mother of Israel Shub",
-        "bio": "Mother of Israel Moiseyevich Shub (confirmed by family as 'Khaya Gita'; possible maiden surname 'Machtin?' under family verification). Discovered on Row 141 of the 1942 evacuation microfilm as 'Khaya Tsalerovna Shub' (b. 1865, explicitly listed as 'grandmother' — daughter of Betzalel)! At age 77 she evacuated from Kolkhoz Molotova (Nayleben, Crimea) to Krasnodar Kray with daughter-in-law Sara and 5 grandchildren.",
-        "src": "Family confirmation (Khaya Gita) + Yad Vashem 7050340 (GARF Sheet 8)"
+        "bio": "Discovered on Row 141 of the 1942 evacuation microfilm as 'Khaya Tsalerovna Shub' (b. 1865, explicitly listed as 'grandmother' — daughter of Betzalel and mother of Israel Shub)! At age 77 she evacuated from Kolkhoz Molotova (Nayleben, Crimea) to Krasnodar Kray with daughter-in-law Sara and 5 grandchildren.",
+        "src": "Yad Vashem 7050340 (GARF Sheet 8, Row 141)"
       }
     },
     "mediaKey": "doc1942"
@@ -634,17 +634,17 @@
   {
     "id": "shaya",
     "gen": 2,
-    "col": 16.6,
+    "col": 16.4,
     "branch": "shub",
     "isNew": true,
     "initials": "ШЭ",
-    "orig": "Шая (Исай) Эренбург",
+    "orig": "Шая Лейб (Исай) Эренбург",
     "links": [
       {
         "url": "https://www.ldorvdor.net/schedrinnernecrology.html",
-        "he": "נקרולוג שצ'דרין — משפחת ארנבורג (L'Dor V'Dor)",
-        "ru": "Некролог Щедрина — семья Эренбург (L'Dor V'Dor)",
-        "en": "Shchedrin Necrology — Erenburg Family (L'Dor V'Dor)"
+        "he": "נקרולוג שצ'דרין — שייע לייב ארנבורג וחיה גיטה מכטין (L'Dor V'Dor)",
+        "ru": "Некролог Щедрина — Шая Лейб Эренбург и Хая Гита Махтин (L'Dor V'Dor)",
+        "en": "Shchedrin Necrology — Shaya Leyb Erenburg & Khaya Gita Machtin (L'Dor V'Dor)"
       },
       {
         "url": "https://kehilalinks.jewishgen.org/Scadryn/trees.html",
@@ -655,31 +655,81 @@
     ],
     "t": {
       "he": {
-        "name": "שייע (שייא / איסאי) ארנבורג",
+        "name": "שייע (שייע לייב) ארנבורג",
         "years": "נולד סביב 1860–1875 ✨",
         "flag": "🇧🇾 שצ'דרין, בלארוס",
-        "role": "אביהם של שרה (1903) ו-8–9 אחיה/אחיותיה (מהם היגרו לפילדלפיה ב-1912)",
-        "bio": "אבי משפחה ברוכת-ילדים בשצ'דרין (9–10 ילדים: שרה ילידת 1903 ו-8–9 אחיה ואחיותיה!). שמו מאומת מפטרונים בתו שרה ('סרפימה שייבנה שוב') ומעדות משפחתית. חלק מילדיו היגרו ב-1912 לפילדלפיה (ארה\"ב) ושלחו חבילות למשפחה בברה\"מ. שמה של אשתו (אמה של שרה) עדיין בבדיקה מול אולגה. (הערה ארכיונית: ביד ושם וב-L'Dor V'Dor מתועד מועמד קרוב בשצ'דרין בשם שייע לייב ארנבורג ואשתו חיה גיטה מכטין — אבי לייב ~1884 ונחום 1899; הפרטים נשמרים בכרטיסיית ענפי שצ'דרין עד לאימות מול אולגה.)",
-        "src": "מסמך 1942 (פטרונים 'שייבנה') · עדות משפחתית (2026) · KehilaLinks Scadryn"
+        "role": "בעלה של חיה גיטה (לבית מכטין) · אביהם של לייב, נחום, שרה ו-8–9 ילדים",
+        "bio": "אבי משפחה ברוכת-ילדים בשצ'דרין (9–10 ילדים: לייב ~1884, נחום 1899–1942, שרה/סרפימה 1903, אח/ות שהיגרו לפילדלפיה ב-1912 ועוד אחים!). בעלה של חיה גיטה ארנבורג (לבית מכטין — אושר במשפחה והוצלב 100% עם נקרולוג שצ'דרין ודפי העד של יד ושם מ-1981!). נכדו שייע ארנבורג (1925–1942, בן נחום) נקרא על שמו.",
+        "src": "אימות משפחתי (2026: חיה גיטה ארנבורג, 8–9 אחים, פילדלפיה 1912) · יד ושם · L'Dor V'Dor"
       },
       "ru": {
-        "name": "Шая (Исай) Эренбург",
+        "name": "Шая (Шая Лейб) Эренбург",
         "years": "род. ок. 1860–1875 ✨",
         "flag": "🇧🇾 Щедрин, Беларусь",
-        "role": "Отец Сары (1903) и 8–9 её братьев/сестёр (часть уехала в США в 1912 г.)",
-        "bio": "Глава многодетной семьи в Щедрине (9–10 детей: Сара 1903 г.р. и 8–9 её братьев и сестёр!). Имя подтверждено отчеством дочери («Серафима Шаевна Шуб») и семейными воспоминаниями; часть детей эмигрировала в 1912 г. в Филадельфию (США) и присылала посылки. Имя супруги Шаи (матери Сары) уточняется у Ольги. (Архивный кандидат в карточке ветвей Щедрина: Шая Лейб Эренбург и Хая Гита Махтин, родители Лейба ~1884 и Нахума 1899 — до проверки у Ольги в прямое родство не включены.)",
-        "src": "Список 1942 г. (отчество «Шаевна») · семейные сведения (2026) · KehilaLinks"
+        "role": "Супруг Хаи Гиты (Махтин) · отец Лейба, Нахума, Сары и др. (9–10 детей)",
+        "bio": "Глава многодетной семьи в Щедрине (9–10 детей: Лейба ~1884, Нахум 1899–1942, Сара/Серафима 1903, брат/сестра в Филадельфии с 1912 г. и другие!). Супруг Хаи Гиты Эренбург (урожд. Махтин — подтверждено в семье и на 100% совпало с некрологом Щедрина и листами Яд Вашем 1981 г.!). Внук Шая Эренбург (1925–1942, сын Нахума) назван в его честь.",
+        "src": "Семейное подтверждение (2026: Хая Гита, 8–9 детей, 1912) · Яд Вашем · L'Dor V'Dor"
       },
       "en": {
-        "name": "Shaya (Isai) Erenburg",
+        "name": "Shaya (Shaya Leyb) Erenburg",
         "years": "b. circa 1860–1875 ✨",
         "flag": "🇧🇾 Shchedrin, Belarus",
-        "role": "Father of Sara (1903) & Her 8–9 Siblings (incl. 1912 Philadelphia Emigrants)",
-        "bio": "Patriarch of a large Shchedrin household (9–10 children: Sara b. 1903 plus 8–9 siblings!). Confirmed via Sara's patronymic ('Serafima Shaevna Shub') and family testimony; part of the family emigrated to Philadelphia, USA in 1912 and sent care parcels back to the USSR. His wife's name (Sara's mother) is pending confirmation from Olga. (Archival candidate preserved in the Shchedrin Branches card pending verification: Shaya Leyb Erenburg & Khaya Gita Machtin, parents of Leyba ~1884 & Nakhum 1899.)",
-        "src": "1942 Ledger ('Shaevna') · Family Testimony (2026) · KehilaLinks Scadryn"
+        "role": "Husband of Khaya Gita (née Machtin) · Father of Leyb, Nakhum, Sara & 8–9 Siblings",
+        "bio": "Patriarch of a large Shchedrin household (9–10 children: Leyb ~1884, Nakhum 1899–1942, Sara/Serafima 1903, sibling(s) who emigrated to Philadelphia in 1912, and more!). Husband of Khaya Gita Erenburg (née Machtin—confirmed by family and matching 100% with the Shchedrin Necrology & 1981 Yad Vashem testimonies!). Grandson Shaya Erenburg (1925–1942, son of Nakhum) was named after him.",
+        "src": "Family confirmation (2026: Khaya Gita Erenburg, 8–9 siblings, 1912) · Yad Vashem · L'Dor V'Dor"
       }
     },
     "mediaKey": ""
+  },
+  {
+    "id": "khaya_gita_erenburg",
+    "gen": 2,
+    "col": 17.6,
+    "branch": "shub",
+    "isNew": true,
+    "initials": "ХГ",
+    "orig": "Хая Гита Эренбург (урожд. Махтин)",
+    "links": [
+      {
+        "url": "https://www.ldorvdor.net/schedrinnernecrology.html",
+        "he": "נקרולוג שצ'דרין — חיה גיטה מכטין-ארנבורג (L'Dor V'Dor / יד ושם)",
+        "ru": "Некролог Щедрина — Хая Гита Махтин-Эренбург (L'Dor V'Dor)",
+        "en": "Shchedrin Necrology — Khaya Gita Machtin-Erenburg (L'Dor V'Dor)"
+      },
+      {
+        "url": "https://collections.yadvashem.org/en/names/14332764",
+        "he": "יד ושם 14332764 — בנה נחום בן שייע וחיה גיטה ארנבורג",
+        "ru": "Яд Вашем 14332764 — сын Нахум, родители Шая и Хая Гита Эренбург",
+        "en": "Yad Vashem 14332764 — Son Nokhim, Parents Shaya & Khaya Gita Erenburg"
+      }
+    ],
+    "t": {
+      "he": {
+        "name": "חיה גיטה ארנבורג (לבית מכטין)",
+        "years": "נולדה סביב 1862–1878 ✨",
+        "flag": "🇧🇾 שצ'דרין, בלארוס",
+        "role": "אשתו של שייע ארנבורג · אמה של שרה (סבתא של אולגה)",
+        "bio": "אשתו של שייע (שייע לייב) ארנבורג משצ'דרין ואמם של שרה (1903), לייב (~1884), נחום (1899–1942), האח/ות שהיגרו לפילדלפיה ב-1912 ושאר 8–9 אחי שרה! אושרה במשפחה כאמה של שרה ארנבורג — התאמה מדויקת של 100% עם נקרולוג שצ'דרין ודפי העד של יד ושם (1981, נחום אוקונב), שבהם רשום שם נעוריה 'מכטין' (Махтин / Machtin)!",
+        "src": "אימות משפחתי (2026: חיה גיטה ארנבורג, אם שרה) + יד ושם 14332764 + L'Dor V'Dor"
+      },
+      "ru": {
+        "name": "Хая Гита Эренбург (урожд. Махтин)",
+        "years": "род. ок. 1862–1878 ✨",
+        "flag": "🇧🇾 Щедрин, Беларусь",
+        "role": "Супруга Шаи Эренбурга · мать Сары (бабушка Ольги)",
+        "bio": "Супруга Шаи (Шаи Лейба) Эренбурга из Щедрина, мать Сары (1903), Лейба (~1884), Нахума (1899–1942), брата/сестры в Филадельфии (1912) и остальных из 9–10 детей! Подтверждена в семье как мать Сары Эренбург — 100% совпадение с некрологом Щедрина и листами показаний Яд Вашем (1981, Нахум Окунев), где указана её девичья фамилия Махтин!",
+        "src": "Семейное подтверждение (2026: Хая Гита Эренбург) + Яд Вашем 14332764 + L'Dor V'Dor"
+      },
+      "en": {
+        "name": "Khaya Gita Erenburg (née Machtin)",
+        "years": "b. circa 1862–1878 ✨",
+        "flag": "🇧🇾 Shchedrin, Belarus",
+        "role": "Wife of Shaya Erenburg · Mother of Sara (Olga's Grandmother)",
+        "bio": "Wife of Shaya (Shaya Leyb) Erenburg of Shchedrin and mother of Sara (1903), Leyb (~1884), Nakhum (1899–1942), the 1912 Philadelphia sibling(s), and the rest of Sara's 8–9 siblings! Confirmed by family as Sara Erenburg's mother—matching 100% with the Shchedrin Necrology & 1981 Yad Vashem testimonies (Nakhum Okunev), which record her maiden surname as Machtin (Махтин)!",
+        "src": "Family confirmation (2026: Khaya Gita Erenburg) + Yad Vashem 14332764 + L'Dor V'Dor"
+      }
+    },
+    "mediaKey": "shchedrin1914"
   },
   {
     "id": "shika_malamud",
@@ -974,7 +1024,7 @@
         "name": "ישראל מויסייביץ' שוב",
         "years": "1899 – נוב' 1941 ✨",
         "flag": "🇧🇾 ביחוב ← 🌊 ניילבן / יבפטוריה",
-        "role": "בנם של מויסיי וחיה גיטה שוב · פלוגת ההנדסה העצמאית ה-3 (3 осапр)",
+        "role": "בנם של מויסיי וחיה שוב · פלוגת ההנדסה העצמאית ה-3 (3 осапр)",
         "bio": "נולד ב-1899 בסטארי ביחוב; חי עם שרה בשצ'דרין ועבר לניילבן (קולחוז מולוטוב, מועצת קלינובסקי) בקרים. תגלית מרגשת מפמיאט נרודה (33999937, ЦАМО 58-18004-1443 / 1196): גויס ב-18.8.1941 בלשכת הגיוס קרסנוגווארדייסק — בדיוק באותו יום ובאותה לשכת גיוס עם גריגורי מלמוד!! שירת כטוראי בפלוגת ההנדסה העצמאית ה-3 (3 отдельная саперная рота); מכתבו האחרון הביתה נשלח באוגוסט–ספטמבר 1941 מכתובת: 'יבפטוריה, רח' פרונזה, פלוגת הנדסה, יח' 3'. הוכרז נעדר בנובמבר 1941 (בעקבות שאלוני שרה ממרץ ומאי 1946). הונצח ביד ושם (1182270) ע\"י נכדתו גלינה וולקובה.",
         "src": "פמיאט נרודה 33999937 (ЦАМО 58-18004-1443, 1196) · דף עד 1182270"
       },
@@ -982,7 +1032,7 @@
         "name": "Израиль Моисеевич Шуб",
         "years": "1899 – ноябрь 1941 ✨",
         "flag": "🇧🇾 Быхов → 🌊 Найлебен / Евпатория",
-        "role": "Сын Моисея и Хаи Гиты Шуб · 3-я отдельная сапёрная рота",
+        "role": "Сын Моисея и Хаи Шуб · 3-я отдельная сапёрная рота",
         "bio": "Родился в 1899 г. в Старом Быхове; жил с Сарой в Щедрине и переехал в еврейскую колонию Найлебен (к/з им. Молотова, Клиновский с/с) в Крыму. По анкетам «Памяти народа» (№ 33999937, ЦАМО 58-18004-1443 / 1196): призван 18.08.1941 Красногвардейским РВК — в ОДИН ДЕНЬ и тем же военкоматом, что и Григорий Маламуд!! Красноармеец 3-й отдельной сапёрной роты (3 осапр); последнее письмо прислал в авг.–сент. 1941 г. из «г. Евпатория, ул. Фрунзе, Сапёрная рота, 3 ч.». Пропал без вести в ноябре 1941 г. (анкеты Сары от 29.03 и 06.05.1946). Увековечен в Яд Вашем (1182270) внучкой Галиной Волковой.",
         "src": "Память народа 33999937 (ЦАМО 58-18004-1443, 1196) · Яд Вашем 1182270"
       },
@@ -990,7 +1040,7 @@
         "name": "Israel Moiseyevich Shub",
         "years": "1899 – Nov 1941 ✨",
         "flag": "🇧🇾 Bykhov → 🌊 Nayleben / Yevpatoria",
-        "role": "Son of Moisey & Khaya Gita Shub · 3rd Separate Sapper Company",
+        "role": "Son of Moisey & Khaya Shub · 3rd Separate Sapper Company",
         "bio": "Born 1899 in Stary Bykhov, Belarus; lived with Sara in Shchedrin and settled in Nayleben (Kolkhoz Molotova, Klinovskiy s/s) in Crimea. Pamyat Naroda discovery (#33999937, TsAMO 58-18004-1443 & 1196): drafted 18 Aug 1941 at Krasnogvardeysky RVK—the EXACT same day and draft office as Grigory Malamud!! Private in the 3rd Separate Sapper Company (3 osapr); sent his last letter in Aug/Sep 1941 from 'Yevpatoria, Frunze St., Sapper Co. Unit 3'. Declared MIA Nov 1941 following Sara's March & May 1946 inquiries. Memorialized in Yad Vashem (#1182270) by granddaughter Galina Volkova.",
         "src": "Pamyat Naroda 33999937 (TsAMO 58-18004-1443, 1196) · YV 1182270"
       }
@@ -1030,24 +1080,24 @@
         "name": "שרה (סרפימה) שוב (ארנבורג)",
         "years": "נולדה ב-1903 ✨",
         "flag": "🇧🇾 שצ'דרין ← ניילבן / קלינובסקי",
-        "role": "בתו של שייע ארנבורג · אשתו של ישראל שוב",
-        "bio": "נולדה בשם שרה ארנבורג לשייע ארנבורג במשפחה גדולה של 8–9 אחים ואחיות בשצ'דרין (אח/אחות שלה היגרו ב-1912 לפילדלפיה ושלחו חבילות ומגפיים למשפחה!). נרשמה בפינוי 1942 כ'סרפימה שייבנה שוב, ילידת 1903'; הצילה בפינוי חמישה ילדים ואת חמותה חיה גיטה בת ה-77! בפמיאט נרודה (שאלונים מ-29.3 ו-6.5.1946) רשומה כ'שוב שרה שייבנה' בכתובת 'מחוז קרים, נפת קרסנוגווארדייסק, מועצת קלינובסקי, קולחוז מולוטוב, חלקה 2' — באותה מועצה כפרית שבה גרה אתי מלמוד!",
-        "src": "יד ושם 7050276 · פמיאט נרודה 7122880, 66986792 (1946) · עדכון משפחתי"
+        "role": "בתם של שייע וחיה גיטה ארנבורג · אשתו של ישראל שוב",
+        "bio": "נולדה בשם שרה ארנבורג לשייע (שייע לייב) וחיה גיטה ארנבורג (לבית מכטין) במשפחה גדולה של 8–9 אחים ואחיות בשצ'דרין — בהם לייב (~1884–1942), נחום (1899–1942) ואח/ות שהיגרו לפילדלפיה ב-1912 (ושלחו חבילות ומגפיים!). נרשמה בפינוי 1942 כ'סרפימה שייבנה שוב, ילידת 1903'; הצילה בפינוי חמישה ילדים ואת חמותה חיה בת ה-77! בפמיאט נרודה (שאלונים מ-29.3 ו-6.5.1946) רשומה כ'שוב שרה שייבנה' בכתובת 'מחוז קרים, נפת קרסנוגווארדייסק, מועצת קלינובסקי, קולחוז מולוטוב, חלקה 2' — באותה מועצה כפרית שבה גרה אתי מלמוד!",
+        "src": "אימות משפחתי (2026) · יד ושם 7050276 · פמיאט נרודה 7122880, 66986792 · L'Dor V'Dor"
       },
       "ru": {
         "name": "Сара (Серафима) Шуб (Эренбург)",
         "years": "род. 1903 ✨",
         "flag": "🇧🇾 Щедрин → Найлебен / Клиновский с/с",
-        "role": "Дочь Шаи Эренбурга · супруга Израиля Шуба",
-        "bio": "Урождённая Эренбург, дочь Шаи Эренбурга из многодетной семьи в Щедрине — у Сары было 8–9 братьев и сестёр (часть семьи эмигрировала в 1912 г. в Филадельфию и присылала посылки, включая сапоги!). В списке эвакуации 1942 г. — «Серафима Шаевна Шуб, 1903 г.р.»; спасла пятерых детей и 77-летнюю свекровь Хаю Гиту! В анкетах «Памяти народа» от 29.03 и 06.05.1946 указана как «Шуб Сара Шайевна», адрес: «Крымская обл., Красногвардейский р-н, Клиновский с/с, к/з Молотова, уч. № 2» — в том же сельсовете, где жила Этя Маламуд!",
-        "src": "Яд Вашем 7050276 · Память народа 7122880, 66986792 (1946) · семейные сведения"
+        "role": "Дочь Шаи и Хаи Гиты Эренбург · супруга Израиля Шуба",
+        "bio": "Урождённая Эренбург, дочь Шаи (Шаи Лейба) и Хаи Гиты Эренбург (урожд. Махтин) из многодетной семьи (8–9 братьев и сестёр в Щедрине — включая Лейба ~1884–1942, Нахума 1899–1942 и брата/сестру, уехавших в Филадельфию в 1912 г. и присылавших посылки с сапогами!). В списке эвакуации 1942 г. — «Серафима Шаевна Шуб, 1903 г.р.»; спасла пятерых детей и 77-летнюю свекровь Хаю! В анкетах «Памяти народа» от 29.03 и 06.05.1946 указана по адресу «Клиновский с/с, к/з Молотова, уч. № 2» — в том же сельсовете, где жила Этя Маламуд!",
+        "src": "Семейное подтверждение (2026) · Яд Вашем 7050276 · Память народа 7122880, 66986792"
       },
       "en": {
         "name": "Sara (Serafima) Shub (née Erenburg)",
         "years": "b. 1903 ✨",
         "flag": "🇧🇾 Shchedrin → Nayleben / Klinovskiy",
-        "role": "Daughter of Shaya Erenburg · Wife of Israel Shub",
-        "bio": "Born Sara Erenburg to Shaya Erenburg in a large Shchedrin family with 8–9 siblings (sibling(s) emigrated to Philadelphia in 1912 and sent care parcels including boots!). Recorded in the 1942 evacuation list as 'Serafima Shaevna Shub, b. 1903'; saved 5 children and her 77-year-old mother-in-law Khaya Gita! On Pamyat Naroda (March & May 1946 inquiries), she is listed as 'Shub Sara Shayevna' at 'Krasnogvardeysky district, Klinovskiy village council, Kolkhoz Molotova, Plot #2'—the exact same village council where Eti Malamud lived!",
+        "role": "Daughter of Shaya & Khaya Gita Erenburg · Wife of Israel Shub",
+        "bio": "Born Sara Erenburg to Shaya (Shaya Leyb) and Khaya Gita Erenburg (née Machtin) in a large Shchedrin family of 8–9 siblings—including Leyb (~1884–1942), Nakhum (1899–1942), and sibling(s) who emigrated to Philadelphia in 1912 (sending parcels with boots!). Recorded in the 1942 evacuation list as 'Serafima Shaevna Shub, b. 1903'; saved 5 children and her 77-year-old mother-in-law Khaya! On Pamyat Naroda (Mar & May 1946 inquiries), she is listed at 'Klinovskiy village council, Kolkhoz Molotova, Plot #2'—the exact same village council where Eti Malamud lived!",
         "src": "Yad Vashem 7050276 · Pamyat Naroda 7122880, 66986792 (1946) · family records"
       }
     },
@@ -1088,7 +1138,7 @@
         "name": "אח / אחות של שרה ארנבורג (פילדלפיה, 1912)",
         "years": "היגרו ב-1912 לארה\"ב ✨",
         "flag": "🇺🇸 שצ'דרין ← פילדלפיה (1912)",
-        "role": "בן/בת שייע ארנבורג · מתוך 8–9 אחי שרה",
+        "role": "בן/בת שייע וחיה גיטה ארנבורג · מתוך 8–9 אחי שרה",
         "bio": "לפי עדות המשפחה, לשרה ארנבורג היו 8–9 אחים ואחיות בשצ'דרין, ומתוכם היגרו לפילדלפיה (ארה\"ב) בשנת 1912! הם שמרו על קשר ושלחו למשפחת שרה חבילות מארה\"ב (ובזיכרון המשפחתי נשלחו אף מגפיים). שנת ההגירה המדויקת 1912 היא מפתח זהב לאיתור מניפסט האונייה בנמל פילדלפיה (NARA T840) או באליס איילנד (שם נרשם במפורש שם האב 'שייע ארנבורג, שצ'דרין' והכתובת בפילדלפיה!). בתמונה: צילום ארכיון של אלי ארנבורג (סקרנטון PA) להצלבה.",
         "src": "עדות משפחתית (2026: הגירה 1912, חבילת מגפיים, 8–9 אחים) · KehilaLinks Scadryn"
       },
@@ -1096,7 +1146,7 @@
         "name": "Брат / сестра Сары Эренбург (Филадельфия, 1912)",
         "years": "Эмигрировали в США в 1912 г. ✨",
         "flag": "🇺🇸 Щедрин → Филадельфия (1912)",
-        "role": "Ребёнок Шаи Эренбурга · из 8–9 братьев и сестёр Сары",
+        "role": "Ребёнок Шаи и Хаи Гиты Эренбург · из 8–9 братьев и сестёр Сары",
         "bio": "По семейным воспоминаниям, у Сары Эренбург в Щедрине было 8–9 братьев и сестёр, и часть из них эмигрировала в Филадельфию (США) в 1912 году! Они поддерживали связь и присылали семье Сары посылки из Америки (в семейной памяти сохранились присланные сапоги). Точный год эмиграции 1912 — золотой ключ к судовым манифестам порта Филадельфии (NARA T840) и Эллис-Айленда (где указывались отец Шая в Щедрине и точный адрес в Филадельфии!). На фото — архивный портрет Эли Эренбурга (Пенсильвания) для сверки.",
         "src": "Семейное свидетельство (2026: 1912 г., посылка с сапогами, 8–9 детей) · KehilaLinks"
       },
@@ -1104,7 +1154,7 @@
         "name": "Sibling(s) of Sara Erenburg (Philadelphia, 1912)",
         "years": "Emigrated to USA in 1912 ✨",
         "flag": "🇺🇸 Shchedrin → Philadelphia (1912)",
-        "role": "Child(ren) of Shaya Erenburg · Among Sara's 8–9 Siblings",
+        "role": "Child(ren) of Shaya & Khaya Gita Erenburg · Among Sara's 8–9 Siblings",
         "bio": "According to family testimony, Sara Erenburg came from a large Shchedrin family of 8–9 siblings, and her sibling(s) emigrated to Philadelphia, USA in 1912! They stayed in touch and sent parcels from America to Sara's family (remembered in the family as including boots). The exact migration year 1912 is a golden key to 1912 Philadelphia (NARA T840) & Ellis Island two-page ship manifests, which explicitly recorded the father's name in Shchedrin and the Philadelphia destination address! Archive photo: Eli Erenburg (PA) shown for comparison.",
         "src": "Family Testimony (2026: 1912 emigration, boots parcel, 8–9 siblings) · KehilaLinks"
       }
@@ -1112,32 +1162,208 @@
     "mediaKey": "erenburgEli"
   },
   {
-    "id": "erenburg_shchedrin_branches",
+    "id": "leyb_erenburg",
     "gen": 3,
-    "col": 18.2,
+    "col": 26.8,
     "branch": "shub",
     "isNew": true,
-    "initials": "ЭЩ",
-    "orig": "Эренбург (Шая Лейб, Лейба, Нахум, Эли, Иза) · Махтин",
+    "initials": "ЛЭ",
+    "orig": "Лейба (Лейб) Эренбург (~1884/1888–1942)",
     "links": [
       {
-        "url": "https://collections.yadvashem.org/en/names/14332764",
-        "he": "יד ושם 14332764 — נחום בן שייע ארנבורג (1899–1942, שצ'דרין)",
-        "ru": "Яд Вашем 14332764 — Нахум Шаевич Эренбург (1899–1942, Щедрин)",
-        "en": "Yad Vashem 14332764 — Nokhim s/o Shaya Erenburg (1899–1942, Shchedrin)"
+        "url": "https://collections.yadvashem.org/en/names/9824022",
+        "he": "דף עד יד ושם 9824022 — לייבה בן שייע ארנבורג",
+        "ru": "Лист Яд Вашем 9824022 — Лейба Шаевич Эренбург",
+        "en": "Yad Vashem 9824022 — Leyba son of Shaya Erenburg"
       },
       {
+        "url": "https://collections.yadvashem.org/en/names/6446093",
+        "he": "רשימת נספי שצ'דרין מרץ 1942 — לייבה ארנבורג (6446093)",
+        "ru": "Список погибших Щедрина март 1942 — Лейба Эренбург (6446093)",
+        "en": "Shchedrin Mar 1942 List — Leyba Erenburg (6446093)"
+      }
+    ],
+    "t": {
+      "he": {
+        "name": "לייב (לייבה) ארנבורג",
+        "years": "~1884/1888 – 8.3.1942 ✨",
+        "flag": "🇧🇾 שצ'דרין (נספה בשואה)",
+        "role": "בנם של שייע וחיה גיטה · אחיה של שרה · בעלה של פייגה",
+        "bio": "בנם של שייע (שייע לייב) וחיה גיטה ארנבורג, ואחיה של שרה שוב (1903) — דוד מצד אם של סבתא אולגה! אומת ביד ושם (9824022 ו-6446093, יליד ~1884/1888, בן שייע): נשוי לפייגה, אב למוטל (1926–1942, תיק 6446124) ולבת (~1920, L'Dor V'Dor). נרצח בחיסול גטו שצ'דרין ב-8–10 במרץ 1942.",
+        "src": "יד ושם 9824022, 6446093, 6446124 · L'Dor V'Dor · אימות משפחתי"
+      },
+      "ru": {
+        "name": "Лейб (Лейба) Эренбург",
+        "years": "~1884/1888 – 08.03.1942 ✨",
+        "flag": "🇧🇾 Щедрин (погиб в Холокосте)",
+        "role": "Сын Шаи и Хаи Гиты · брат Сары · муж Фейги",
+        "bio": "Сын Шаи (Шаи Лейба) и Хаи Гиты Эренбург, брат Сары Шуб (1903) — дядя бабушки Ольги по матери! Подтверждён в Яд Вашем (№ 9824022 и 6446093, род. ~1884/1888, отец Шая): был женат на Фейге, отец Мотеля (1926–1942, № 6446124) и дочери (~1920, L'Dor V'Dor). Расстрелян при ликвидации гетто Щедрина 8–10 марта 1942 г.",
+        "src": "Яд Вашем 9824022, 6446093, 6446124 · L'Dor V'Dor · семейное подтверждение"
+      },
+      "en": {
+        "name": "Leyb (Leyba) Erenburg",
+        "years": "c. 1884/1888 – 8 Mar 1942 ✨",
+        "flag": "🇧🇾 Shchedrin (Holocaust Victim)",
+        "role": "Son of Shaya & Khaya Gita · Brother of Sara · Husband of Feyga",
+        "bio": "Son of Shaya (Shaya Leyb) & Khaya Gita Erenburg, brother of Sara Shub (1903)—maternal uncle of Grandma Olga! Verified in Yad Vashem (#9824022 & #6446093, b. ~1884/1888, father Shaya): married to Feyga, father of Motel (1926–1942, #6446124) and a daughter (~1920, L'Dor V'Dor). Murdered in the Shchedrin ghetto liquidation on March 8–10, 1942.",
+        "src": "Yad Vashem 9824022, 6446093, 6446124 · L'Dor V'Dor · family confirmation"
+      }
+    },
+    "mediaKey": "shchedrinMon"
+  },
+  {
+    "id": "feyga_erenburg",
+    "gen": 3,
+    "col": 28,
+    "branch": "shub",
+    "isNew": true,
+    "initials": "ФЭ",
+    "orig": "Фейга Эренбург",
+    "links": [
+      {
         "url": "https://collections.yadvashem.org/en/names/9824022",
-        "he": "יד ושם 9824022 — לייבה בן שייע ארנבורג (1884/88–1942, שצ'דרין)",
-        "ru": "Яд Вашем 9824022 — Лейба Шаевич Эренбург (1884/88–1942, Щедрин)",
-        "en": "Yad Vashem 9824022 — Leyba s/o Shaya Erenburg (1884/88–1942, Shchedrin)"
+        "he": "יד ושם 9824022 — פייגה אשת לייבה ארנבורג",
+        "ru": "Яд Вашем 9824022 — Фейга, супруга Лейбы Эренбурга",
+        "en": "Yad Vashem 9824022 — Feyga, Wife of Leyba Erenburg"
       },
       {
         "url": "https://collections.yadvashem.org/en/names/6446124",
-        "he": "יד ושם 6446124 — מוטל בן לייבה ופייגה ארנבורג (1926–1942)",
-        "ru": "Яд Вашем 6446124 — Мотель Лейбович Эренбург (1926–1942)",
-        "en": "Yad Vashem 6446124 — Motel s/o Leyba & Feyga Erenburg (1926–1942)"
+        "he": "יד ושם 6446124 — בנם מוטל ארנבורג (1926–1942)",
+        "ru": "Яд Вашем 6446124 — сын Мотель Эренбург (1926–1942)",
+        "en": "Yad Vashem 6446124 — Son Motel Erenburg (1926–1942)"
+      }
+    ],
+    "t": {
+      "he": {
+        "name": "פייגה ארנבורג",
+        "years": "שצ'דרין ✨",
+        "flag": "🇧🇾 שצ'דרין, בלארוס",
+        "role": "אשתו של לייב (לייבה) ארנבורג · אם מוטל (1926)",
+        "bio": "נחשפה במסמכי יד ושם (9824022 ו-6446124): אשתו של לייב (לייבה) בן שייע ארנבורג בשצ'דרין ואמו של מוטל ארנבורג (1926–1942) ושל בת נוספת (~1920).",
+        "src": "יד ושם 9824022, 6446124"
       },
+      "ru": {
+        "name": "Фейга Эренбург",
+        "years": "Щедрин ✨",
+        "flag": "🇧🇾 Щедрин, Беларусь",
+        "role": "Супруга Лейбы Эренбурга · мать Мотеля (1926)",
+        "bio": "Установлена по документам Яд Вашем (№ 9824022 и 6446124): супруга Лейбы Шаевича Эренбурга из Щедрина, мать Мотеля Эренбурга (1926–1942) и дочери (~1920).",
+        "src": "Яд Вашем 9824022, 6446124"
+      },
+      "en": {
+        "name": "Feyga Erenburg",
+        "years": "Shchedrin ✨",
+        "flag": "🇧🇾 Shchedrin, Belarus",
+        "role": "Wife of Leyba Erenburg · Mother of Motel (1926)",
+        "bio": "Identified via Yad Vashem records (#9824022 & #6446124): wife of Leyba son of Shaya Erenburg in Shchedrin and mother of Motel Erenburg (1926–1942) and a daughter (~1920).",
+        "src": "Yad Vashem 9824022, 6446124"
+      }
+    },
+    "mediaKey": "shchedrinMon"
+  },
+  {
+    "id": "nakhum_erenburg",
+    "gen": 3,
+    "col": 29.6,
+    "branch": "shub",
+    "isNew": true,
+    "initials": "НЭ",
+    "orig": "Нахум (Нохим) Эренбург",
+    "links": [
+      {
+        "url": "https://collections.yadvashem.org/en/names/14332764",
+        "he": "דף עד יד ושם 14332764 — נחום ארנבורג (1899–1942)",
+        "ru": "Лист Яд Вашем 14332764 — Нахум Эренбург (1899–1942)",
+        "en": "Yad Vashem 14332764 — Nokhim Erenburg (1899–1942)"
+      },
+      {
+        "url": "https://www.ldorvdor.net/schedrinnernecrology.html",
+        "he": "נקרולוג שצ'דרין — נחום ארנבורג 1899–1942 (L'Dor V'Dor)",
+        "ru": "Некролог Щедрина — Нахум Эренбург 1899–1942 (L'Dor V'Dor)",
+        "en": "Shchedrin Necrology — Nakhum Erenburg 1899–1942 (L'Dor V'Dor)"
+      }
+    ],
+    "t": {
+      "he": {
+        "name": "נחום (נוחים) ארנבורג",
+        "years": "1899 – 8.3.1942 ✨",
+        "flag": "🇧🇾 שצ'דרין (נספה בשואה)",
+        "role": "בנם של שייע וחיה גיטה · אחיה של שרה · בעלה של ריבה אוקון",
+        "bio": "נולד ב-1899 בשצ'דרין לשייע וחיה גיטה ארנבורג — אחיה של שרה (1903) ודוד של סבתא אולגה! נישא לריבה לבית אוקון (1902–1942) ואב לשייע (1925) ומוטל (1931). נרצח עם אשתו וילדיו בחיסול גטו שצ'דרין ב-8 במרץ 1942. הונצח בדף עד ביד ושם (תיק 14332764 / 1082082, 1981) ע\"י גיסו נחום (נאום) אוקונב.",
+        "src": "יד ושם 14332764 (1082082, נחום אוקונב) · L'Dor V'Dor · אימות משפחתי"
+      },
+      "ru": {
+        "name": "Нахум (Нохим) Эренбург",
+        "years": "1899 – 08.03.1942 ✨",
+        "flag": "🇧🇾 Щедрин (погиб в Холокосте)",
+        "role": "Сын Шаи и Хаи Гиты · брат Сары · муж Ривы Окунь",
+        "bio": "Родился в 1899 г. в Щедрине в семье Шаи и Хаи Гиты Эренбург — родной брат Сары (1903) и дядя бабушки Ольги! Был женат на Риве (урожд. Окунь, 1902–1942), отец Шаи (1925) и Мотла (1931). Расстрелян вместе с семьёй при ликвидации гетто в Щедрине 8 марта 1942 г. Увековечен в Яд Вашем (№ 14332764 / 1082082, 1981) шурином Нахумом (Наумом) Окуневым.",
+        "src": "Яд Вашем 14332764 (1082082, Нахум Окунев) · L'Dor V'Dor"
+      },
+      "en": {
+        "name": "Nakhum (Nokhim) Erenburg",
+        "years": "1899 – 8 Mar 1942 ✨",
+        "flag": "🇧🇾 Shchedrin (Holocaust Victim)",
+        "role": "Son of Shaya & Khaya Gita · Brother of Sara · Husband of Riva Okun",
+        "bio": "Born 1899 in Shchedrin to Shaya & Khaya Gita Erenburg—brother of Sara (1903) and maternal uncle of Grandma Olga! Married Riva née Okun (1902–1942); father of Shaya (1925) and Motl (1931). Murdered with his wife and sons during the Shchedrin ghetto massacre on March 8, 1942. Memorialized in Yad Vashem (#14332764 / PoT #1082082, 1981) by his brother-in-law Nakhum (Naum) Okunev.",
+        "src": "Yad Vashem 14332764 (1082082, Nakhum Okunev) · L'Dor V'Dor"
+      }
+    },
+    "mediaKey": "shchedrinMon"
+  },
+  {
+    "id": "riva_okun_erenburg",
+    "gen": 3,
+    "col": 30.8,
+    "branch": "shub",
+    "isNew": true,
+    "initials": "РЭ",
+    "orig": "Эренбург (Окунь) Рива",
+    "links": [
+      {
+        "url": "https://collections.yadvashem.org/en/names/14332793",
+        "he": "דף עד יד ושם 14332793 — ריבה ארנבורג לבית אוקון (1902–1942)",
+        "ru": "Лист Яд Вашем 14332793 — Рива Эренбург урожд. Окунь (1902–1942)",
+        "en": "Yad Vashem 14332793 — Riva Erenburg née Okun (1902–1942)"
+      }
+    ],
+    "t": {
+      "he": {
+        "name": "ריבה ארנבורג (לבית אוקון)",
+        "years": "1902 – 8.3.1942 ✨",
+        "flag": "🇧🇾 שצ'דרין (נספתה בשואה)",
+        "role": "אשתו של נחום ארנבורג · בת שמערל אוקון ואסתר פינסקי",
+        "bio": "נולדה ב-1902 בשצ'דרין לשמערל אוקון ואסתר לבית פינסקי (אחותו של נחום/נאום אוקונב). אשתו של נחום ארנבורג ואמם של שייע (1925) ומוטל (1931). נרצחה עם בעלה וילדיה בחיסול גטו שצ'דרין ב-8 במרץ 1942; הונצחה ביד ושם (תיק 14332793 / 1082088, 1981) ע\"י אחיה נחום אוקונב.",
+        "src": "יד ושם 14332793 (1082088, נחום אוקונב) · L'Dor V'Dor"
+      },
+      "ru": {
+        "name": "Рива Эренбург (урожд. Окунь)",
+        "years": "1902 – 08.03.1942 ✨",
+        "flag": "🇧🇾 Щедрин (погибла в Холокосте)",
+        "role": "Супруга Нахума Эренбурга · дочь Шмерла Окуня и Эстер Пинской",
+        "bio": "Родилась в 1902 г. в Щедрине в семье Шмерла Окуня и Эстер (урожд. Пинской), сестра Нахума (Наума) Окунева. Супруга Нахума Эренбурга, мать Шаи (1925) и Мотла (1931). Погибла с мужем и детьми в гетто Щедрина 8 марта 1942 г.; увековечена в Яд Вашем (№ 14332793 / 1082088, 1981) братом Нахумом Окуневым.",
+        "src": "Яд Вашем 14332793 (1082088, Нахум Окунев) · L'Dor V'Dor"
+      },
+      "en": {
+        "name": "Riva Erenburg (née Okun)",
+        "years": "1902 – 8 Mar 1942 ✨",
+        "flag": "🇧🇾 Shchedrin (Holocaust Victim)",
+        "role": "Wife of Nakhum Erenburg · Daughter of Shmerl Okun & Esther Pinski",
+        "bio": "Born 1902 in Shchedrin to Shmerl Okun and Esther née Pinski; sister of Nakhum (Naum) Okunev. Wife of Nakhum Erenburg and mother of Shaya (1925) and Motl (1931). Murdered with her husband and sons in the Shchedrin ghetto massacre on March 8, 1942; memorialized in Yad Vashem (#14332793 / PoT #1082088, 1981) by her brother Nakhum Okunev.",
+        "src": "Yad Vashem 14332793 (1082088, Nakhum Okunev) · L'Dor V'Dor"
+      }
+    },
+    "mediaKey": "shchedrinMon"
+  },
+  {
+    "id": "erenburg_shchedrin_branches",
+    "gen": 3,
+    "col": 32.4,
+    "branch": "shub",
+    "isNew": true,
+    "initials": "ЭЩ",
+    "orig": "Эли, Авром, Иза, Григорий Эренбург · Махтин",
+    "links": [
       {
         "url": "https://www.ldorvdor.net/schedrinnernecrology.html",
         "he": "נקרולוג שצ'דרין — משפחות ארנבורג ומכטין (L'Dor V'Dor)",
@@ -1165,28 +1391,28 @@
     ],
     "t": {
       "he": {
-        "name": "ענפי ארנבורג ומכטין בשצ'דרין (מועמדים לאימות)",
+        "name": "ענפי ארנבורג ומכטין הנוספים בשצ'דרין ובארה\"ב",
         "years": "1869 – 1942 ✨",
         "flag": "🇧🇾 שצ'דרין · 🇺🇸 ארה\"ב",
-        "role": "ענפי שבט ארנבורג ומכטין ביד ושם — לאימות מול אולגה",
-        "bio": "רשומות מאומתות בארכיונים הממתינות לאימות משפחתי מול סבתא אולגה לפני חיבור ישיר לעץ: (1) מועמד מוביל למשפחת שייע ארנבורג בשצ'דרין (יד ושם ו-L'Dor V'Dor): שייע לייב ארנבורג ואשתו חיה גיטה מכטין — בניהם לייבה (~1884/88–8.3.1942, תיקים 9824022, 6446093; אשתו פייגה ובנם מוטל 1926 — 6446124) ונחום (1899–8.3.1942, תיק 14332764; אשתו ריבה אוקון 14332793 ובניהם שייע 1925 — 13450973 ומוטל 1931 — 14332786). (2) משפחת מכטין בשצ'דרין (19 תיקי יד ושם: אהרן יודא 6449160, מויסיי 6449172, אבא ואסתר מכטין). (3) ענפים נוספים: עץ שמואל ואלי ארנבורג (סקרנטון PA), אברהם ארנברג (4 אחיות בארה\"ב), איזיה לבוביץ' (1905 ← שיקגו), אלסי ארנברג בריינר (1917), גריגורי ארנבורג (1927, Centropa) וסמיון נחומיץ' ארנבורג (1914–1941, פמיאט נרודה 93452319).",
-        "src": "יד ושם (14332764, 9824022, 6446124, 6449160) · L'Dor V'Dor · KehilaLinks · Centropa"
+        "role": "ענפים נוספים משבטי ארנבורג ומכטין המתועדים בארכיונים",
+        "bio": "ענפים מתועדים נוספים בשצ'דרין (לצד משפחת שייע וחיה גיטה ארנבורג שאושרה וחוברה לעץ): (1) שבט מכטין (Махтин) בשצ'דרין (משפחת נעוריה של חיה גיטה — 19 תיקים ביד ושם: אהרן יודא בן ישראל מכטין 1892–1942 תיק 6449160, מויסיי מכטין 1906–1942 תיק 6449172, אבא ואסתר מכטין שבתם זינאידה ניצלה והיגרה לארה\"ב). (2) עץ שמואל ואלי ארנבורג (1869–1926 סקרנטון PA). (3) אברהם ארנברג (4 אחיות בארה\"ב), איזיה לבוביץ' ארנברג (1905 ← 1923 שיקגו), אלסי ארנברג בריינר (1917), גריגורי ארנבורג (1927, Centropa) וסמיון נחומיץ' ארנבורג (1914–1941, פמיאט נרודה 93452319).",
+        "src": "יד ושם (6449160, 6449172) · L'Dor V'Dor · KehilaLinks · Centropa · OpenList"
       },
       "ru": {
-        "name": "Ветви Эренбург и Махтин в Щедрине (кандидаты на проверку)",
+        "name": "Другие ветви Эренбург и Махтин (Щедрин и США)",
         "years": "1869 – 1942 ✨",
         "flag": "🇧🇾 Щедрин · 🇺🇸 США",
-        "role": "Документированные ветви Щедрина — на сверку с Ольгой",
-        "bio": "Документированные записи Яд Вашем и архивов Щедрина, ожидающие подтверждения у бабушки Ольги до прямого присоединения к древу: (1) Главный кандидат в семью Шаи Эренбурга (Яд Вашем и L'Dor V'Dor): Шая Лейб Эренбург и Хая Гита Махтин — сыновья Лейба (~1884/88–08.03.1942, № 9824022, 6446093; жена Фейга и сын Мотель 1926 — № 6446124) и Нахум (1899–08.03.1942, № 14332764; жена Рива Окунь № 14332793, сыновья Шая 1925 — № 13450973 и Мотл 1931 — № 14332786). (2) Род Махтин в Щедрине (19 записей в Яд Вашем: Арн Юде 6449160, Моисей 6449172, Аба и Эстер). (3) Другие ветви: Шмуэль и Эли Эренбург (Скрантон, PA), Авром Эренберг (4 сестры в США), Иза Львович (1905 → Чикаго), Элси Эренберг Брайнер (1917), Григорий Эренбург (1927, Centropa) и Семён Наумович Эренбург (1914–1941, Память народа 93452319).",
-        "src": "Яд Вашем (14332764, 9824022, 6446124, 6449160) · L'Dor V'Dor · KehilaLinks · Centropa"
+        "role": "Дополнительные ветви родов Эренбург и Махтин из Щедрина",
+        "bio": "Другие документированные ветви Щедрина (помимо подтверждённой семьи Шаи и Хаи Гиты на древе): (1) Род Махтин (девичья семья Хаи Гиты — 19 записей в Яд Вашем: Арн Юде Израилевич Махтин 1892–1942 № 6449160, Моисей Махтин 1906–1942 № 6449172, Аба и Эстер Махтины, чья дочь Зинаида выжила и уехала в США). (2) Древо Шмуэля и Эли Эренбург (Скрантон, PA). (3) Авром Эренберг (4 сестры в США), Иза Львович (1905 → 1923 Чикаго), Элси Эренберг Брайнер (1917), Григорий Эренбург (1927, Centropa) и Семён Наумович Эренбург (1914–1941, Память народа 93452319).",
+        "src": "Яд Вашем (6449160, 6449172) · L'Dor V'Dor · KehilaLinks · Centropa · OpenList"
       },
       "en": {
-        "name": "Shchedrin Erenburg & Makhtin Branches (Archival Candidates)",
+        "name": "Other Shchedrin Erenburg & Makhtin Branches",
         "years": "1869 – 1942 ✨",
         "flag": "🇧🇾 Shchedrin · 🇺🇸 USA",
-        "role": "Documented Shchedrin Records — Pending Olga's Confirmation",
-        "bio": "Verified Yad Vashem & Shchedrin records preserved as archival candidates pending Grandma Olga's confirmation before direct bloodline linking: (1) Leading candidate household for Sara's father Shaya (Yad Vashem & L'Dor V'Dor): Shaya Leyb Erenburg & Khaya Gita Machtin—sons Leyba (~1884/88–8 Mar 1942, #9824022, #6446093; wife Feyga & son Motel 1926 #6446124) and Nakhum (1899–8 Mar 1942, #14332764; wife Riva Okun #14332793, sons Shaya 1925 #13450973 & Motl 1931 #14332786). (2) Shchedrin Makhtin clan (19 YV entries: Arn Yude #6449160, Moisey #6449172, Aba & Ester). (3) Additional branches: Samuel & Eli Erenburg (Scranton, PA), Avrom Erenberg (4 US sisters), Iza Lvovich (1905 → Chicago), Elsie Ehrenberg Briner (1917), Grigory Erenburg (1927, Centropa) & Semyon Naumovich Erenburg (1914–1941, Pamyat Naroda #93452319).",
-        "src": "Yad Vashem (14332764, 9824022, 6446124, 6449160) · L'Dor V'Dor · KehilaLinks · Centropa"
+        "role": "Additional Documented Erenburg & Makhtin Clan Branches",
+        "bio": "Additional documented Shchedrin branches (alongside the confirmed Shaya & Khaya Gita household on the tree): (1) Shchedrin Makhtin clan (Khaya Gita's birth clan — 19 Yad Vashem entries: Arn Yude s/o Izrail Makhtin 1892–1942 #6449160, Moisey Makhtin 1906–1942 #6449172, Aba & Ester Makhtin whose daughter Zinaida survived to USA). (2) Samuel & Eli Erenburg (Scranton, PA). (3) Avrom Erenberg (4 US sisters), Iza Lvovich (1905 → 1923 Chicago), Elsie Ehrenberg Briner (1917), Grigory Erenburg (1927, Centropa) & Semyon Naumovich Erenburg (1914–1941, Pamyat Naroda #93452319).",
+        "src": "Yad Vashem (6449160, 6449172) · L'Dor V'Dor · KehilaLinks · Centropa · OpenList"
       }
     },
     "mediaKey": "shchedrin1914"
@@ -1704,6 +1930,138 @@
       }
     },
     "mediaKey": ""
+  },
+  {
+    "id": "motel_leyb_erenburg_1926",
+    "gen": 4,
+    "col": 27.4,
+    "branch": "shub",
+    "isNew": true,
+    "initials": "МЭ",
+    "orig": "Мотель Лейбович Эренбург (1926–1942)",
+    "links": [
+      {
+        "url": "https://collections.yadvashem.org/en/names/6446124",
+        "he": "יד ושם 6446124 — מוטל בן לייבה ופייגה ארנבורג (1926–1942)",
+        "ru": "Яд Вашем 6446124 — Мотель, сын Лейбы и Фейги Эренбург (1926–1942)",
+        "en": "Yad Vashem 6446124 — Motel son of Leyba & Feyga Erenburg (1926–1942)"
+      }
+    ],
+    "t": {
+      "he": {
+        "name": "מוטל ארנבורג (בן לייב)",
+        "years": "1926 – 8.3.1942 ✨",
+        "flag": "🇧🇾 שצ'דרין (נספה בשואה)",
+        "role": "בנם של לייב ופייגה ארנבורג · בן-דוד של סבתא אולגה",
+        "bio": "נולד ב-1926 בשצ'דרין ללייב (אחיה של שרה) ופייגה ארנבורג — בן-דוד ראשון של סבתא אולגה! נרצח בגיל 16 בחיסול גטו שצ'דרין ב-8–10 במרץ 1942 (רשימת שצ'דרין ביד ושם, תיק 6446124).",
+        "src": "יד ושם 6446124 (רשימת נספי שצ'דרין, מרץ 1942)"
+      },
+      "ru": {
+        "name": "Мотель Эренбург (сын Лейбы)",
+        "years": "1926 – 08.03.1942 ✨",
+        "flag": "🇧🇾 Щедрин (погиб в Холокосте)",
+        "role": "Сын Лейбы и Фейги Эренбург · двоюродный брат Ольги",
+        "bio": "Родился в 1926 г. в Щедрине в семье Лейбы (брата Сары) и Фейги Эренбург — двоюродный брат бабушки Ольги! Расстрелян в возрасте 16 лет при ликвидации гетто Щедрина 8–10 марта 1942 г. (Яд Вашем № 6446124).",
+        "src": "Яд Вашем 6446124 (список Щедрина, март 1942)"
+      },
+      "en": {
+        "name": "Motel Erenburg (Son of Leyba)",
+        "years": "1926 – 8 Mar 1942 ✨",
+        "flag": "🇧🇾 Shchedrin (Holocaust Victim)",
+        "role": "Son of Leyba & Feyga Erenburg · 1st Cousin of Grandma Olga",
+        "bio": "Born 1926 in Shchedrin to Leyba (Sara's brother) & Feyga Erenburg—first cousin of Grandma Olga! Murdered at age 16 during the Shchedrin ghetto liquidation on March 8–10, 1942 (Yad Vashem #6446124).",
+        "src": "Yad Vashem 6446124 (Shchedrin March 1942 List)"
+      }
+    },
+    "mediaKey": "shchedrinMon"
+  },
+  {
+    "id": "shaya_erenburg_1925",
+    "gen": 4,
+    "col": 29.6,
+    "branch": "shub",
+    "isNew": true,
+    "initials": "ШЭ",
+    "orig": "Шая Эренбург (1925–1942)",
+    "links": [
+      {
+        "url": "https://collections.yadvashem.org/en/names/13450973",
+        "he": "דף עד יד ושם 13450973 — שייע בן נוחים וריבה ארנבורג (1925–1942)",
+        "ru": "Лист Яд Вашем 13450973 — Шая Нохимович Эренбург (1925–1942)",
+        "en": "Yad Vashem 13450973 — Shaya son of Nokhim & Riva Erenburg (1925–1942)"
+      }
+    ],
+    "t": {
+      "he": {
+        "name": "שייע ארנבורג (הנכד)",
+        "years": "1925 – 8.3.1942 ✨",
+        "flag": "🇧🇾 שצ'דרין (נספה בשואה)",
+        "role": "בנם של נחום וריבה · בן-דוד של סבתא אולגה",
+        "bio": "נולד ב-1925 בשצ'דרין לנחום (אחיה של שרה) וריבה אוקון — נקרא על שם הסב שייע ארנבורג! בן-דוד ראשון של סבתא אולגה ואחיו של מוטל (1931). נרצח בגיל 17 בחיסול גטו שצ'דרין ב-8 במרץ 1942; הונצח ביד ושם (תיק 13450973 / 1100960) ע\"י דודו נאום אוקונב.",
+        "src": "יד ושם 13450973 (1100960, נאום אוקונב) · L'Dor V'Dor"
+      },
+      "ru": {
+        "name": "Шая Эренбург (внук)",
+        "years": "1925 – 08.03.1942 ✨",
+        "flag": "🇧🇾 Щедрин (погиб в Холокосте)",
+        "role": "Сын Нахума и Ривы · двоюродный брат Ольги",
+        "bio": "Родился в 1925 г. в Щедрине в семье Нахума (брата Сары) и Ривы Окунь — назван в честь деда Шаи Эренбурга! Двоюродный брат бабушки Ольги, старший брат Мотла (1931). Погиб в возрасте 17 лет в гетто Щедрина 8 марта 1942 г.; увековечен в Яд Вашем (№ 13450973 / 1100960) дядей Наумом Окуневым.",
+        "src": "Яд Вашем 13450973 (1100960, Наум Окунев) · L'Dor V'Dor"
+      },
+      "en": {
+        "name": "Shaya Erenburg (Grandson)",
+        "years": "1925 – 8 Mar 1942 ✨",
+        "flag": "🇧🇾 Shchedrin (Holocaust Victim)",
+        "role": "Son of Nakhum & Riva · 1st Cousin of Grandma Olga",
+        "bio": "Born 1925 in Shchedrin to Nakhum (Sara's brother) & Riva née Okun—named after grandfather Shaya Erenburg! First cousin of Grandma Olga and older brother of Motl (1931). Murdered at 17 during the Shchedrin ghetto liquidation on March 8, 1942; memorialized in Yad Vashem (#13450973 / PoT #1100960) by uncle Naum Okunev.",
+        "src": "Yad Vashem 13450973 (1100960, Naum Okunev) · L'Dor V'Dor"
+      }
+    },
+    "mediaKey": "shchedrinMon"
+  },
+  {
+    "id": "motl_erenburg_1931",
+    "gen": 4,
+    "col": 30.8,
+    "branch": "shub",
+    "isNew": true,
+    "initials": "МЭ",
+    "orig": "Мотл (Мотель) Эренбург (1931–1942)",
+    "links": [
+      {
+        "url": "https://collections.yadvashem.org/en/names/14332786",
+        "he": "דף עד יד ושם 14332786 — מוטל בן נוחים וריבה ארנבורג (1931–1942)",
+        "ru": "Лист Яд Вашем 14332786 — Мотл Нохимович Эренбург (1931–1942)",
+        "en": "Yad Vashem 14332786 — Motl son of Nokhin & Riva Erenburg (1931–1942)"
+      }
+    ],
+    "t": {
+      "he": {
+        "name": "מוטל ארנבורג (בן נחום)",
+        "years": "1931 – 8.3.1942 ✨",
+        "flag": "🇧🇾 שצ'דרין (נספה בשואה)",
+        "role": "בנם של נחום וריבה · בן-דוד של סבתא אולגה",
+        "bio": "נולד ב-1931 בשצ'דרין לנחום (אחיה של שרה) וריבה אוקון — בן-דוד ראשון של סבתא אולגה ואחיו הצעיר של שייע (1925). נרצח בגיל 11 יחד עם הוריו ואחיו בחיסול גטו שצ'דרין ב-8 במרץ 1942; הונצח בדף עד ביד ושם (תיק 14332786 / 1100866, 2.10.1981) ע\"י דודו נחום אוקונב.",
+        "src": "יד ושם 14332786 (1100866, נחום אוקונב) · L'Dor V'Dor"
+      },
+      "ru": {
+        "name": "Мотл Эренбург (сын Нахума)",
+        "years": "1931 – 08.03.1942 ✨",
+        "flag": "🇧🇾 Щедрин (погиб в Холокосте)",
+        "role": "Сын Нахума и Ривы · двоюродный брат Ольги",
+        "bio": "Родился в 1931 г. в Щедрине в семье Нахума (брата Сары) и Ривы Окунь — двоюродный брат бабушки Ольги, младший брат Шаи (1925). Погиб в возрасте 11 лет вместе с родителями и братом в гетто Щедрина 8 марта 1942 г.; увековечен в Яд Вашем (№ 14332786 / 1100866, 02.10.1981) дядей Нахумом Окуневым.",
+        "src": "Яд Вашем 14332786 (1100866, Нахум Окунев) · L'Dor V'Dor"
+      },
+      "en": {
+        "name": "Motl Erenburg (Son of Nakhum)",
+        "years": "1931 – 8 Mar 1942 ✨",
+        "flag": "🇧🇾 Shchedrin (Holocaust Victim)",
+        "role": "Son of Nakhum & Riva · 1st Cousin of Grandma Olga",
+        "bio": "Born 1931 in Shchedrin to Nakhum (Sara's brother) & Riva née Okun—first cousin of Grandma Olga and younger brother of Shaya (1925). Murdered at age 11 alongside his parents and brother in the Shchedrin ghetto massacre on March 8, 1942; memorialized in Yad Vashem (#14332786 / PoT #1100866, Oct 2, 1981) by uncle Nakhum Okunev.",
+        "src": "Yad Vashem 14332786 (1100866, Nakhum Okunev) · L'Dor V'Dor"
+      }
+    },
+    "mediaKey": "shchedrinMon"
   },
   {
     "id": "vyacheslav_kobzar",

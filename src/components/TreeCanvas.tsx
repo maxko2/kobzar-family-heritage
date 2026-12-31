@@ -286,6 +286,21 @@ export const TreeCanvas = React.forwardRef<TreeCanvasHandle, TreeCanvasProps>(
       const paths: { key: string; d: string; ids: string[]; isSpouse: boolean; isDivorced: boolean }[] = [];
       const rings: { key: string; x: number; y: number; divorced: boolean }[] = [];
 
+      // Collect all horizontal parent->child bus segments per source generation band
+      // so Greedy Interval Coloring assigns each overlapping family its own dedicated Y lane!
+      interface BusJob {
+        bandGen: number;
+        baseY: number;
+        stemStartX: number;
+        stemStartY: number;
+        minX: number;
+        maxX: number;
+        keyPrefix: string;
+        parentIds: string[];
+        kids: { cid: string; cx: number; cy: number }[];
+      }
+      const busJobs: BusJob[] = [];
+
       unions.forEach(un => {
         const a = graph.nodeMap[un.p1];
         const b = graph.nodeMap[un.p2];
@@ -306,27 +321,24 @@ export const TreeCanvas = React.forwardRef<TreeCanvasHandle, TreeCanvasProps>(
         });
         rings.push({ key: `r-${un.id}`, x: uMidX, y: yMid, divorced: !!un.divorced });
 
-        const visKids = un.children.filter(cid => !hiddenSet.has(cid) && graph.nodeMap[cid]);
-        if (visKids.length) {
-          const busY = left.y + CARD_H + 38;
-          paths.push({
-            key: `us-${un.id}`,
-            d: `M ${uMidX} ${yMid + 13} L ${uMidX} ${busY}`,
-            ids: [un.p1, un.p2, ...visKids],
-            isSpouse: false,
-            isDivorced: false
-          });
-          visKids.forEach(cid => {
+        const visKids = un.children
+          .filter(cid => !hiddenSet.has(cid) && graph.nodeMap[cid])
+          .map(cid => {
             const c = graph.nodeMap[cid];
-            const cx = c.x + CARD_W / 2;
-            const cy = c.y;
-            paths.push({
-              key: `uc-${un.id}-${cid}`,
-              d: `M ${uMidX} ${busY} L ${cx} ${busY} L ${cx} ${cy}`,
-              ids: [un.p1, un.p2, cid],
-              isSpouse: false,
-              isDivorced: false
-            });
+            return { cid, cx: c.x + CARD_W / 2, cy: c.y };
+          });
+        if (visKids.length) {
+          const allX = [uMidX, ...visKids.map(k => k.cx)];
+          busJobs.push({
+            bandGen: left.gen,
+            baseY: left.y + CARD_H,
+            stemStartX: uMidX,
+            stemStartY: yMid + 13,
+            minX: Math.min(...allX),
+            maxX: Math.max(...allX),
+            keyPrefix: `u-${un.id}`,
+            parentIds: [un.p1, un.p2],
+            kids: visKids
           });
         }
       });
@@ -336,18 +348,96 @@ export const TreeCanvas = React.forwardRef<TreeCanvasHandle, TreeCanvasProps>(
         if (!p || hiddenSet.has(sl.parent)) return;
         const px = p.x + CARD_W / 2;
         const py = p.y + CARD_H;
-        const busY = py + 34;
-        sl.children.forEach(cid => {
-          const c = graph.nodeMap[cid];
-          if (!c || hiddenSet.has(cid)) return;
-          const cx = c.x + CARD_W / 2;
-          const cy = c.y;
+        const visKids = sl.children
+          .filter(cid => !hiddenSet.has(cid) && graph.nodeMap[cid])
+          .map(cid => {
+            const c = graph.nodeMap[cid];
+            return { cid, cx: c.x + CARD_W / 2, cy: c.y };
+          });
+        if (visKids.length) {
+          const allX = [px, ...visKids.map(k => k.cx)];
+          busJobs.push({
+            bandGen: p.gen,
+            baseY: py,
+            stemStartX: px,
+            stemStartY: py,
+            minX: Math.min(...allX),
+            maxX: Math.max(...allX),
+            keyPrefix: `sl-${idx}-${sl.parent}`,
+            parentIds: [sl.parent],
+            kids: visKids
+          });
+        }
+      });
+
+      // Helper for crisp rounded orthogonal elbow from (x1, busY) -> (x2, busY) -> (x2, y2)
+      const makeBusChildPath = (startX: number, busY: number, endX: number, endY: number) => {
+        const dx = endX - startX;
+        const dy = endY - busY;
+        const r = Math.min(8, Math.abs(dx) / 2, Math.abs(dy) / 2);
+        if (r < 1.5) {
+          return `M ${startX} ${busY} L ${endX} ${busY} L ${endX} ${endY}`;
+        }
+        const sx = dx > 0 ? 1 : -1;
+        return `M ${startX} ${busY} L ${endX - sx * r} ${busY} Q ${endX} ${busY} ${endX} ${busY + r} L ${endX} ${endY}`;
+      };
+
+      // Assign non-overlapping Y lanes per generation band via Greedy Interval Coloring
+      const jobsByBand: Record<number, BusJob[]> = {};
+      busJobs.forEach(j => {
+        (jobsByBand[j.bandGen] = jobsByBand[j.bandGen] || []).push(j);
+      });
+
+      Object.values(jobsByBand).forEach(bandJobs => {
+        // Short spans get inner lanes first; wide spans get distinct separate tracks
+        bandJobs.sort((a, b) => a.maxX - a.minX - (b.maxX - b.minX) || a.minX - b.minX);
+        const lanes: { minX: number; maxX: number }[][] = [];
+        const assignedLane = new Map<BusJob, number>();
+
+        for (const job of bandJobs) {
+          let chosen = -1;
+          for (let li = 0; li < lanes.length; li++) {
+            const collides = lanes[li].some(
+              iv => !(job.maxX + 16 < iv.minX || job.minX - 16 > iv.maxX)
+            );
+            if (!collides) {
+              chosen = li;
+              break;
+            }
+          }
+          if (chosen === -1) {
+            chosen = lanes.length;
+            lanes.push([]);
+          }
+          lanes[chosen].push({ minX: job.minX, maxX: job.maxX });
+          assignedLane.set(job, chosen);
+        }
+
+        const totalLanes = lanes.length;
+        // Vertical whitespace between row g (bottom = baseY) and row g+1 (top = baseY + ROW_STEP - CARD_H = baseY + 98)
+        // Reserve top 18px below parent card and bottom 34px above next gen's header label
+        const usableH = 46;
+        const step = totalLanes > 1 ? Math.min(14, usableH / (totalLanes - 1)) : 0;
+        const startOffset = 20 + Math.max(0, (usableH - step * (totalLanes - 1)) / 2);
+
+        bandJobs.forEach(job => {
+          const li = assignedLane.get(job) ?? 0;
+          const busY = Math.round(job.baseY + startOffset + li * step);
           paths.push({
-            key: `sl-${idx}-${sl.parent}-${cid}`,
-            d: `M ${px} ${py} L ${px} ${busY} L ${cx} ${busY} L ${cx} ${cy}`,
-            ids: [sl.parent, cid],
+            key: `${job.keyPrefix}-stem`,
+            d: `M ${job.stemStartX} ${job.stemStartY} L ${job.stemStartX} ${busY}`,
+            ids: [...job.parentIds, ...job.kids.map(k => k.cid)],
             isSpouse: false,
             isDivorced: false
+          });
+          job.kids.forEach(k => {
+            paths.push({
+              key: `${job.keyPrefix}-${k.cid}`,
+              d: makeBusChildPath(job.stemStartX, busY, k.cx, k.cy),
+              ids: [...job.parentIds, k.cid],
+              isSpouse: false,
+              isDivorced: false
+            });
           });
         });
       });

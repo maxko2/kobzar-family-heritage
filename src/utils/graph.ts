@@ -1,9 +1,10 @@
 import type { BranchId, PersonNode, PositionedNode, SingleLink, UnionLink } from '../types/tree';
 import { resolveMedia } from '../data/media';
 import { makeAvatar } from './avatar';
+import { computeTreeLayout } from './layout';
 
 export const COL_STEP = 234;
-export const ROW_STEP = 198;
+export const ROW_STEP = 218;
 export const CARD_W = 206;
 export const CARD_H = 120;
 export const PAD_X = 60;
@@ -32,13 +33,17 @@ export function buildGraph(
   const spouseOf: Record<string, string[]> = {};
   const formerSpouseOf: Record<string, string[]> = {};
 
+  const { colById } = computeTreeLayout(rawNodes, unions, singleLinks);
+
   const nodes: PositionedNode[] = rawNodes.map(n => {
-    const x = PAD_X + (n.col - 1) * COL_STEP;
+    const computedCol = colById[n.id] ?? n.col;
+    const x = PAD_X + (computedCol - 1) * COL_STEP;
     const y = PAD_Y + (n.gen - 1) * ROW_STEP;
     const fallbackAvatar = makeAvatar(n.initials || 'FM', n.branch);
     const webUrl = resolveMedia(n.mediaKey, n.photo);
     const positioned: PositionedNode = {
       ...n,
+      col: computedCol,
       x,
       y,
       fallbackAvatar,

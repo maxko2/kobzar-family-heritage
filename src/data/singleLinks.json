@@ -67,13 +67,6 @@
     ]
   },
   {
-    "parent": "shaya",
-    "children": [
-      "sara_shub",
-      "shaya_philadelphia"
-    ]
-  },
-  {
     "parent": "tanya_levin",
     "children": [
       "rita",

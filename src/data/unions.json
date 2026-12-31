@@ -18,6 +18,34 @@
     ]
   },
   {
+    "id": "u_shaya_khaya_gita",
+    "p1": "shaya",
+    "p2": "khaya_gita_erenburg",
+    "children": [
+      "sara_shub",
+      "shaya_philadelphia",
+      "leyb_erenburg",
+      "nakhum_erenburg"
+    ]
+  },
+  {
+    "id": "u_leyb_feyga",
+    "p1": "leyb_erenburg",
+    "p2": "feyga_erenburg",
+    "children": [
+      "motel_leyb_erenburg_1926"
+    ]
+  },
+  {
+    "id": "u_nakhum_riva",
+    "p1": "nakhum_erenburg",
+    "p2": "riva_okun_erenburg",
+    "children": [
+      "shaya_erenburg_1925",
+      "motl_erenburg_1931"
+    ]
+  },
+  {
     "id": "u_grigory_etya",
     "p1": "grigory_malamud",
     "p2": "etya_radetskaya",
