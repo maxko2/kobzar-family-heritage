@@ -1275,25 +1275,25 @@
       "he": {
         "name": "פימה (יפים)",
         "years": "בעלה של סוניה מלמוד ✨",
-        "flag": "🇮🇱 אשדוד",
-        "role": "בעלה של סוניה מלמוד · אביה של דינה שרי",
-        "bio": "בעלה של סוניה מלמוד (אחותו של ולנטין מלמוד). חיו באשדוד, אביה של דינה שרי וסבו של ניק שרי.",
+        "flag": "🇮🇱 חיפה / ישראל",
+        "role": "בעלה של סוניה מלמוד · אביהם של דינה שרי ואחיה",
+        "bio": "בעלה של סוניה מלמוד (אחותו הגדולה של ולנטין מלמוד). אביהם של דינה שרי (ישראל) ושל בן נוסף (רוסיה או אוקראינה), וסבו של ניק שרי.",
         "src": "עדכון משפחתי"
       },
       "ru": {
         "name": "Фима (Ефим)",
         "years": "Супруг Сони Маламуд ✨",
-        "flag": "🇮🇱 Ашдод",
-        "role": "Супруг Сони Маламуд · отец Дины Шери",
-        "bio": "Супруг Сони Маламуд (сестры Валентина Маламуда), отец Дины Шери.",
+        "flag": "🇮🇱 Хайфа / Израиль",
+        "role": "Супруг Сони Маламуд · отец Дины Шери и её брата",
+        "bio": "Супруг Сони Маламуд (старшей сестры Валентина Маламуда), отец Дины Шери (Израиль) и её брата (Россия или Украина), дед Ника Шери.",
         "src": "Семейные сведения"
       },
       "en": {
         "name": "Fima (Yefim)",
         "years": "Husband of Sonya Malamud ✨",
-        "flag": "🇮🇱 Ashdod",
-        "role": "Husband of Sonya Malamud · Father of Dina Sheri",
-        "bio": "Husband of Sonya Malamud (sister of Valentin Malamud) and father of Dina Sheri.",
+        "flag": "🇮🇱 Haifa / Israel",
+        "role": "Husband of Sonya Malamud · Father of Dina Sheri & Her Brother",
+        "bio": "Husband of Sonya Malamud (older sister of Valentin Malamud); father of Dina Sheri (Israel) and a son (Russia or Ukraine), and grandfather of Nick Sheri.",
         "src": "Family update"
       }
     },
@@ -1304,41 +1304,41 @@
     "gen": 4,
     "col": 5.6,
     "branch": "malamud",
-    "isNew": false,
+    "isNew": true,
     "initials": "СМ",
     "orig": "Соня (Софья) Маламуд",
     "links": [
       {
         "url": "https://gravez.me/en/deceased/5B9B0164-C325-4580-A86C-BC11EB86889C",
-        "he": "מועמדת חמה ב-Gravez (לבדיקה): סופיה קליקה בת גריגורי ואטיה (חיפה 2005)",
-        "ru": "Сильное совпадение Gravez (на проверку): София Клика, дочь Григория и Эти (Хайфа 2005)",
-        "en": "Strong Gravez Candidate (to verify): Sofia Klika d/o Grigory & Etya (Haifa 2005)"
+        "he": "מצבה בחיפה ב-Gravez (חיזוק חזק — לבדיקת שם משפחה): סופיה קליקה בת גריגורי ואטיה (27.11.2005)",
+        "ru": "Памятник в Хайфе на Gravez (сильное совпадение — проверить фамилию): София Клика, дочь Григория и Эти (27.11.2005)",
+        "en": "Haifa Gravestone on Gravez (Strong Match — Confirm Surname): Sofia Klika d/o Grigory & Etya (27 Nov 2005)"
       }
     ],
     "t": {
       "he": {
-        "name": "סוניה מלמוד",
-        "years": "נפטרה בישראל",
-        "flag": "🇮🇱 פריילבן ← ישראל",
-        "role": "בתם של גריגורי ואתי · אשתו של פימה",
-        "bio": "בתם של גריגורי ואתי מלמוד (התפנתה מפריילבן בקרים עם אמה ואחיה ולנטין — יד ושם 6421930) ואחותו של ולנטין. הייתה נשואה לפימה, אמא של דינה שרי וסבתו של ניק שרי (חיפה). הצלבה חמה ב-Gravez (לבדיקה משפחתית): 'סופיה קליקה בת גריגורי ואטיה', נפטרה ב-27.11.2005 ונקברה בשדה יהושע בחיפה (חלקה דכ, שורה 6, קבר 84) — האם שם משפחתו של פימה היה קליקה?",
-        "src": "תיעוד משפחתי + יד ושם 6421930 + Gravez חיפה (מועמדת לאימות)"
+        "name": "סוניה (סופיה) מלמוד",
+        "years": "נולדה לפני 1937 · קבורה בחיפה ✨",
+        "flag": "🇮🇱 פריילבן ← חיפה, ישראל",
+        "role": "בתם של גריגורי ואתי · אחותו הבכורה של ולנטין · אשתו של פימה",
+        "bio": "בתם הבכורה של גריגורי ואתי מלמוד (מבוגרת מוולנטין יליד 1937; התפנתה מפריילבן בקרים עם אמה ואחיה — יד ושם 6421930). הייתה נשואה לפימה, אמא לדינה שרי (ישראל) ולבן נוסף שגר ברוסיה או באוקראינה, וסבתו של ניק שרי. אושר במשפחה שסוניה קבורה בחיפה — חיזוק משמעותי להתאמה ב-Gravez בשדה יהושע בחיפה: 'סופיה קליקה בת גריגורי ואטיה', נפטרה ב-27.11.2005 (חלקה דכ, שורה 6, קבר 84; שם משפחתו של פימה — קליקה? — בבדיקה).",
+        "src": "עדכון משפחתי (2026: מבוגרת מוולנטין, קבורה בחיפה, 2 ילדים) · יד ושם 6421930 · Gravez חיפה"
       },
       "ru": {
         "name": "Соня (Софья) Маламуд",
-        "years": "умерла в Израиле",
-        "flag": "🇮🇱 Фрайлебен → Израиль",
-        "role": "Дочь Григория и Эти · супруга Фимы",
-        "bio": "Дочь Григория и Эти Маламуд (эвакуирована из Фрайлебена с матерью и братом Валентином — Яд Вашем 6421930), сестра Валентина. Была замужем за Фимой, мать Дины Шери и бабушка Ника Шери (Хайфа). Сильное совпадение в Gravez (на проверку в семье): «София Клика, дочь Григория и Эти», скончалась 27.11.2005, похоронена на кладбище Сде-Йеошуа в Хайфе (уч. דכ, ряд 6, место 84) — была ли фамилия Фимы Клика?",
-        "src": "Семейные записи + Яд Вашем 6421930 + Gravez Хайфа (на проверку)"
+        "years": "род. до 1937 · похоронена в Хайфе ✨",
+        "flag": "🇮🇱 Фрайлебен → Хайфа, Израиль",
+        "role": "Дочь Григория и Эти · старшая сестра Валентина · супруга Фимы",
+        "bio": "Старшая дочь Григория и Эти Маламуд (старше Валентина 1937 г.р.; эвакуирована из Фрайлебена с матерью и братом — Яд Вашем 6421930). Была замужем за Фимой; мать Дины Шери (Израиль) и сына, живущего в России или Украине; бабушка Ника Шери. В семье подтверждено, что Соня похоронена в Хайфе — сильное подтверждение записи Gravez на кладбище Сде-Йеошуа в Хайфе: «София Клика, дочь Григория и Эти», ум. 27.11.2005 (уч. דכ, ряд 6, место 84; фамилия Фимы Клика уточняется).",
+        "src": "Семейное обновление (2026: старше Валентина, Хайфа, 2 детей) · Яд Вашем 6421930 · Gravez"
       },
       "en": {
         "name": "Sonya (Sofya) Malamud",
-        "years": "Deceased in Israel",
-        "flag": "🇮🇱 Frayleben → Israel",
-        "role": "Daughter of Grigory & Eti · Wife of Fima",
-        "bio": "Daughter of Grigory and Eti Malamud (evacuated from Frayleben, Crimea with her mother & brother Valentin—Yad Vashem #6421930), sister of Valentin. Married to Fima; mother of Dina Sheri and grandmother of Nick Sheri (Haifa). High-probability Gravez match (to verify with family): 'Sofia Klika, daughter of Grigory & Etya', died 27 Nov 2005, buried at Haifa Sde Yehoshua Cemetery (Plot דכ, Row 6, Spot 84)—was Fima's surname Klika?",
-        "src": "Family records + Yad Vashem 6421930 + Gravez Haifa (to verify)"
+        "years": "b. before 1937 · Buried in Haifa ✨",
+        "flag": "🇮🇱 Frayleben → Haifa, Israel",
+        "role": "Daughter of Grigory & Eti · Older Sister of Valentin · Wife of Fima",
+        "bio": "Older child of Grigory & Eti Malamud (older than Valentin b. 1937; evacuated from Frayleben, Crimea with her mother & brother—Yad Vashem #6421930). Married to Fima; mother of Dina Sheri (Israel) and a son living in Russia or Ukraine; grandmother of Nick Sheri. Confirmed by family to be buried in Haifa—strongly corroborating the Haifa Sde Yehoshua Gravez record for 'Sofia Klika, daughter of Grigory & Etya', died 27 Nov 2005 (Plot דכ, Row 6, Spot 84; surname Klika pending confirmation).",
+        "src": "Family update (2026: older sister, Haifa burial, 2 children) · YV 6421930 · Gravez Haifa"
       }
     },
     "mediaKey": ""
@@ -1814,37 +1814,81 @@
     "mediaKey": ""
   },
   {
+    "id": "sonya_fima_son",
+    "gen": 5,
+    "col": 5.8,
+    "branch": "malamud",
+    "isNew": true,
+    "initials": "БД",
+    "orig": "Брат Дины Шери (сын Сони и Фимы)",
+    "t": {
+      "he": {
+        "name": "אח של דינה שרי (בן סוניה ופימה)",
+        "years": "דור 5 ✨",
+        "flag": "🇷🇺 / 🇺🇦 רוסיה או אוקראינה",
+        "role": "בנם של סוניה מלמוד ופימה · אחיה של דינה שרי",
+        "bio": "בנם של סוניה מלמוד ופימה ואחיה של דינה שרי. לא עלה לישראל ומתגורר כנראה ברוסיה או באוקראינה (שמו הפרטי בבדיקה משפחתית).",
+        "src": "עדכון משפחתי (2026)"
+      },
+      "ru": {
+        "name": "Брат Дины Шери (сын Сони и Фимы)",
+        "years": "Поколение 5 ✨",
+        "flag": "🇷🇺 / 🇺🇦 Россия или Украина",
+        "role": "Сын Сони Маламуд и Фимы · брат Дины Шери",
+        "bio": "Сын Сони Маламуд и Фимы, брат Дины Шери. Не живёт в Израиле — предположительно проживает в России или Украине (имя уточняется).",
+        "src": "Семейное обновление (2026)"
+      },
+      "en": {
+        "name": "Brother of Dina Sheri (Son of Sonya & Fima)",
+        "years": "Generation 5 ✨",
+        "flag": "🇷🇺 / 🇺🇦 Russia or Ukraine",
+        "role": "Son of Sonya Malamud & Fima · Brother of Dina Sheri",
+        "bio": "Son of Sonya Malamud & Fima and brother of Dina Sheri. Does not live in Israel—likely resides in Russia or Ukraine (first name pending family confirmation).",
+        "src": "Family update (2026)"
+      }
+    },
+    "mediaKey": ""
+  },
+  {
     "id": "dina_sheri",
     "gen": 5,
-    "col": 6.2,
+    "col": 6.8,
     "branch": "malamud",
     "isNew": true,
     "initials": "ДШ",
     "orig": "Дина Шери",
+    "links": [
+      {
+        "url": "https://collections.yadvashem.org/en/names/1204179",
+        "he": "דף עד יד ושם 1204179 — מילאה דינה שרי לזכר סבה גריגורי מלמוד",
+        "ru": "Лист Яд Вашем 1204179 — подала Дина Шери о дедушке Григории Маламуде",
+        "en": "Yad Vashem 1204179 — Submitted by Dina Sheri for Grandfather Grigori Malamud"
+      }
+    ],
     "t": {
       "he": {
         "name": "דינה שרי",
         "years": "דור 5 ✨",
-        "flag": "🇮🇱 ישראל",
-        "role": "בתם של סוניה ופימה · אמו של ניק שרי",
-        "bio": "בתם של סוניה מלמוד ופימה מאשדוד ואמו של ניק שרי.",
-        "src": "מידע משפחתי חדש"
+        "flag": "🇮🇱 חיפה / ישראל",
+        "role": "בתם של סוניה ופימה · אמו של ניק שרי (בן יחיד)",
+        "bio": "בתם של סוניה מלמוד ופימה (אחות לבן נוסף שחי ברוסיה/אוקראינה) ואמו של ניק שרי (בנה היחיד). מילאה את דף העד ביד ושם (תיק 1204179) שחשף את מקום הולדתו של סבה גריגורי בז'בוקריץ' ואת שם סבתה מילה מלמוד!",
+        "src": "עדכון משפחתי (2026) + יד ושם 1204179"
       },
       "ru": {
         "name": "Дина Шери",
         "years": "Поколение 5 ✨",
-        "flag": "🇮🇱 Израиль",
-        "role": "Дочь Сони Маламуд и Фимы · мать Ника Шери",
-        "bio": "Дочь Сони Маламуд и Фимы, мать Ника Шери.",
-        "src": "Новые семейные данные"
+        "flag": "🇮🇱 Хайфа / Израиль",
+        "role": "Дочь Сони Маламуд и Фимы · мать Ника Шери (единственный сын)",
+        "bio": "Дочь Сони Маламуд и Фимы (имеет брата в России/Украине) и мать Ника Шери (единственный ребёнок). Заполнила Лист показаний в Яд Вашем (№ 1204179), благодаря которому удалось установить рождение деда Григория в Жабокриче и имя прабабушки Милы Маламуд!",
+        "src": "Семейное обновление (2026) + Яд Вашем 1204179"
       },
       "en": {
         "name": "Dina Sheri",
         "years": "Generation 5 ✨",
-        "flag": "🇮🇱 Israel",
-        "role": "Daughter of Sonya Malamud & Fima · Mother of Nick Sheri",
-        "bio": "Daughter of Sonya Malamud and Fima; mother of Nick Sheri.",
-        "src": "New family information"
+        "flag": "🇮🇱 Haifa / Israel",
+        "role": "Daughter of Sonya Malamud & Fima · Mother of Nick Sheri (Only Child)",
+        "bio": "Daughter of Sonya Malamud & Fima (has a brother in Russia/Ukraine) and mother of only child Nick Sheri. Submitted Yad Vashem Page of Testimony #1204179, which revealed grandfather Grigory's birthplace in Zhabokrich and great-grandmother Mila Malamud's name!",
+        "src": "Family update (2026) + Yad Vashem 1204179"
       }
     },
     "mediaKey": ""
@@ -2464,7 +2508,7 @@
   {
     "id": "nick_sheri",
     "gen": 6,
-    "col": 6.2,
+    "col": 6.8,
     "branch": "malamud",
     "isNew": true,
     "initials": "НШ",
@@ -2473,27 +2517,27 @@
     "t": {
       "he": {
         "name": "ניק שרי",
-        "years": "דור 6 ✨",
+        "years": "נולד סביב 1989–1990 ✨",
         "flag": "🇮🇱 חיפה, ישראל",
-        "role": "בנה של דינה שרי (נכדה של סוניה מלמוד)",
-        "bio": "בנה של דינה שרי ונכדה של סוניה מלמוד. תושב חיפה, קצין משוחרר (בתפקידו האחרון מפקד בביה\"ס לקצינים של חיל האוויר). עסק בהטמעת מערכות ניהול ידע בבתי ספר לחינוך מיוחד (הופיע גם בוועדת החינוך של הכנסת, 2014), התנדב במנהיגות הצעירה של שותפות חיפה–בוסטון וברוטראקט, ובוגר מאיץ היזמות The Haifa Project 2014.",
-        "src": "אישור משפחתי + The Haifa Project 2014 + ועדת החינוך"
+        "role": "בנה היחיד של דינה שרי (נכדה של סוניה מלמוד)",
+        "bio": "בנה היחיד של דינה שרי ונכדה של סוניה מלמוד, נולד סביב 1989–1990; נשוי (בינתיים ללא ילדים). תושב חיפה, קצין משוחרר (בתפקידו האחרון מפקד בביה\"ס לקצינים של חיל האוויר). עסק בהטמעת מערכות ניהול ידע בבתי ספר לחינוך מיוחד (הופיע גם בוועדת החינוך של הכנסת, 2014), התנדב במנהיגות הצעירה של שותפות חיפה–בוסטון וברוטראקט, ובוגר מאיץ היזמות The Haifa Project 2014.",
+        "src": "עדכון משפחתי (2026) + The Haifa Project 2014 + ועדת החינוך"
       },
       "ru": {
         "name": "Ник Шери",
-        "years": "Поколение 6 ✨",
+        "years": "род. ок. 1989–1990 ✨",
         "flag": "🇮🇱 Хайфа, Израиль",
-        "role": "Сын Дины Шери (внук Сони Маламуд)",
-        "bio": "Сын Дины Шери и внук Сони Маламуд. Житель Хайфы, офицер запаса (служил командиром в Офицерской школе ВВС ЦАХАЛа). Занимался внедрением систем управления знаниями в школах специального образования (выступал на комиссии Кнессета по образованию, 2014), волонтёр молодёжного лидерства Хайфа–Бостон и клуба Ротаракт, выпускник The Haifa Project 2014.",
-        "src": "Семейное подтверждение + The Haifa Project 2014 + Кнессет"
+        "role": "Единственный сын Дины Шери (внук Сони Маламуд)",
+        "bio": "Единственный сын Дины Шери и внук Сони Маламуд, родился ок. 1989–1990 гг.; женат (детей пока нет). Житель Хайфы, офицер запаса (служил командиром в Офицерской школе ВВС ЦАХАЛа). Занимался внедрением систем управления знаниями в школах специального образования (выступал на комиссии Кнессета по образованию, 2014), волонтёр молодёжного лидерства Хайфа–Бостон и клуба Ротаракт, выпускник The Haifa Project 2014.",
+        "src": "Семейное обновление (2026) + The Haifa Project 2014 + Кнессет"
       },
       "en": {
         "name": "Nick Sheri",
-        "years": "Generation 6 ✨",
+        "years": "b. circa 1989–1990 ✨",
         "flag": "🇮🇱 Haifa, Israel",
-        "role": "Son of Dina Sheri (Grandson of Sonya Malamud)",
-        "bio": "Son of Dina Sheri and grandson of Sonya Malamud. Haifa resident and retired IDF officer (last served as a commander at the IAF Officers School). Worked on knowledge-management systems in special education (appeared at the Knesset Education Committee, 2014), volunteered with Haifa–Boston Young Leadership & Rotaract, and graduated from The Haifa Project 2014 accelerator.",
-        "src": "Family confirmation + The Haifa Project 2014 + Knesset"
+        "role": "Only Child of Dina Sheri (Grandson of Sonya Malamud)",
+        "bio": "Only child of Dina Sheri and grandson of Sonya Malamud, born circa 1989–1990; married (no children yet). Haifa resident and retired IDF officer (last served as a commander at the IAF Officers School). Worked on knowledge-management systems in special education (appeared at the Knesset Education Committee, 2014), volunteered with Haifa–Boston Young Leadership & Rotaract, and graduated from The Haifa Project 2014 accelerator.",
+        "src": "Family update (2026) + The Haifa Project 2014 + Knesset"
       }
     },
     "mediaKey": "nickSheri"
