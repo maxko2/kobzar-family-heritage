@@ -1573,61 +1573,61 @@
         "name": "ברוניה לוינה (שוב)",
         "years": "1928 – 2022",
         "flag": "🇮🇱 ניילבן ← אשדוד",
-        "role": "בתם של ישראל ושרה שוב · אשתו של מיטיה לוין",
-        "bio": "נולדה ב-1928 (מופיעה בפינוי 1942 כ'טוניה שוב'). נישאה למיטיה (דמיטרי) לוין, עלו לאשדוד ונפטרה ב-2022. אמא ל-3 ילדים באשדוד: בוריס לוין, גלינה פרטקין (לוין) וגריגורי לוין.",
+        "role": "בתם של ישראל ושרה שוב · אשתו של ויטיה (ויקטור) לוין",
+        "bio": "נולדה ב-1928 (מופיעה בפינוי 1942 כ'טוניה שוב'). נישאה לוויטיה (ויקטור) לוין, עלו לאשדוד ונפטרה ב-2022. אמא ל-3 ילדים באשדוד: בוריס לוין, גלינה פרטקין (לוין) וגריגורי לוין.",
         "src": "תיעוד משפחתי + יד ושם 7050304"
       },
       "ru": {
         "name": "Броня Левина (Шуб)",
         "years": "1928 – 2022",
         "flag": "🇮🇱 Найлебен → Ашдод",
-        "role": "Дочь Израиля и Сары Шуб · супруга Мити Левина",
-        "bio": "Родилась в 1928 г. (в списке 1942 г. — «Тоня Шуб»). Вышла замуж за Митю (Дмитрия) Левина, жила в Ашдоде, скончалась в 2022 г. Мать троих детей: Бориса Левина, Галины Парткин (Левиной) и Григория Левина.",
+        "role": "Дочь Израиля и Сары Шуб · супруга Вити (Виктора) Левина",
+        "bio": "Родилась в 1928 г. (в списке 1942 г. — «Тоня Шуб»). Вышла замуж за Витю (Виктора) Левина, жила в Ашдоде, скончалась в 2022 г. Мать троих детей: Бориса Левина, Галины Парткин (Левиной) и Григория Левина.",
         "src": "Семейные данные + Яд Вашем 7050304"
       },
       "en": {
         "name": "Bronya Levina (née Shub)",
         "years": "1928 – 2022",
         "flag": "🇮🇱 Crimea → Ashdod",
-        "role": "Daughter of Israel & Sara Shub · Wife of Mitya",
-        "bio": "Born 1928 (listed as 'Tonya Shub' in 1942 evacuation). Married Mitya (Dmitry) Levin, lived in Ashdod, Israel, and passed away in 2022. Mother of Boris Levin, Galina Partkin (née Levin), and Grigory Levin.",
+        "role": "Daughter of Israel & Sara Shub · Wife of Vitya (Viktor)",
+        "bio": "Born 1928 (listed as 'Tonya Shub' in 1942 evacuation). Married Vitya (Viktor) Levin, lived in Ashdod, Israel, and passed away in 2022. Mother of Boris Levin, Galina Partkin (née Levin), and Grigory Levin.",
         "src": "Family records & Yad Vashem 7050304"
       }
     },
     "mediaKey": "doc1942"
   },
   {
-    "id": "mitya_levin",
+    "id": "vitya_levin",
     "gen": 4,
     "col": 20.7,
     "branch": "levin",
     "isNew": true,
-    "initials": "МЛ",
-    "orig": "Дмитрий (Митя) Левин",
+    "initials": "ВЛ",
+    "orig": "Виктор (Витя) Левин",
     "t": {
       "he": {
-        "name": "מיטיה (דמיטרי) לוין",
+        "name": "ויטיה (ויקטור) לוין",
         "years": "המאה ה-20 ✨",
         "flag": "🇮🇱 אשדוד",
         "role": "בעלה של ברוניה לוינה (שוב)",
         "bio": "בעלה של ברוניה לוינה (לבית שוב) ואביהם של בוריס לוין, גלינה פרטקין וגריגורי לוין (כולם באשדוד).",
-        "src": "מידע משפחתי חדש"
+        "src": "עדכון משפחתי"
       },
       "ru": {
-        "name": "Митя (Дмитрий) Левин",
+        "name": "Витя (Виктор) Левин",
         "years": "XX век ✨",
         "flag": "🇮🇱 Ашдод",
         "role": "Супруг Брони Левиной (Шуб)",
         "bio": "Муж Брони Левиной (Шуб), отец Бориса Левина, Галины Парткин и Григория Левина (ветвь в Ашдоде).",
-        "src": "Новые семейные сведения"
+        "src": "Семейное уточнение"
       },
       "en": {
-        "name": "Mitya (Dmitry) Levin",
+        "name": "Vitya (Viktor) Levin",
         "years": "20th Century ✨",
         "flag": "🇮🇱 Ashdod",
         "role": "Husband of Bronya Levina (née Shub)",
         "bio": "Husband of Bronya Levina (née Shub); father of Boris Levin, Galina Partkin, and Grigory Levin (Ashdod branch).",
-        "src": "New family information"
+        "src": "Family correction"
       }
     },
     "mediaKey": ""
@@ -2114,24 +2114,24 @@
         "name": "בוריס לוין",
         "years": "המאה ה-20 ✨",
         "flag": "🇮🇱 אשדוד",
-        "role": "בנם של ברוניה ומיטיה · בעלה של ליליה",
-        "bio": "בנם של ברוניה (שוב) ומיטיה לוין, ואחיהם של גלינה פרטקין וגריגורי לוין. גר באשדוד, נשוי לליליה ואביהן של טניה ואנה.",
+        "role": "בנם של ברוניה וויטיה · בעלה של ליליה",
+        "bio": "בנם של ברוניה (שוב) וויטיה לוין, ואחיהם של גלינה פרטקין וגריגורי לוין. גר באשדוד, נשוי לליליה ואביהן של טניה ואנה.",
         "src": "מידע משפחתי + עדכון אשדוד"
       },
       "ru": {
         "name": "Борис Левин",
         "years": "XX век ✨",
         "flag": "🇮🇱 Ашдод",
-        "role": "Сын Брони и Мити Левиных · супруг Лилии",
-        "bio": "Сын Брони (Шуб) и Мити Левиных, брат Галины Парткин и Григория Левина. Живёт в Ашдоде, женат на Лилии, отец Тани и Анны.",
+        "role": "Сын Брони и Вити Левиных · супруг Лилии",
+        "bio": "Сын Брони (Шуб) и Вити Левиных, брат Галины Парткин и Григория Левина. Живёт в Ашдоде, женат на Лилии, отец Тани и Анны.",
         "src": "Новые семейные данные"
       },
       "en": {
         "name": "Boris Levin",
         "years": "20th Century ✨",
         "flag": "🇮🇱 Ashdod",
-        "role": "Son of Bronya & Mitya · Husband of Liliya",
-        "bio": "Son of Bronya (née Shub) and Mitya Levin; brother of Galina Partkin and Grigory Levin. Lives in Ashdod, married to Liliya, and father of Tanya and Anna.",
+        "role": "Son of Bronya & Vitya · Husband of Liliya",
+        "bio": "Son of Bronya (née Shub) and Vitya Levin; brother of Galina Partkin and Grigory Levin. Lives in Ashdod, married to Liliya, and father of Tanya and Anna.",
         "src": "New family information"
       }
     },
@@ -2186,24 +2186,24 @@
         "name": "גלינה פרטקין (לוין)",
         "years": "דור 5 ✨",
         "flag": "🇮🇱 אשדוד",
-        "role": "בתם של ברוניה ומיטיה לוין",
-        "bio": "בתם של ברוניה (שוב) ומיטיה לוין, נולדה לוין והתחתנה לשם המשפחה פרטקין. אחותם של בוריס לוין וגריגורי לוין; מתגוררת באשדוד.",
+        "role": "בתם של ברוניה וויטיה לוין",
+        "bio": "בתם של ברוניה (שוב) וויטיה לוין, נולדה לוין והתחתנה לשם המשפחה פרטקין. אחותם של בוריס לוין וגריגורי לוין; מתגוררת באשדוד.",
         "src": "עדכון משפחתי"
       },
       "ru": {
         "name": "Галина Парткин (Левина)",
         "years": "Поколение 5 ✨",
         "flag": "🇮🇱 Ашдод",
-        "role": "Дочь Брони и Мити Левиных",
-        "bio": "Дочь Брони (Шуб) и Мити Левиных (в девичестве Левина, в замужестве Парткин), сестра Бориса и Григория Левиных; живёт в Ашдоде.",
+        "role": "Дочь Брони и Вити Левиных",
+        "bio": "Дочь Брони (Шуб) и Вити Левиных (в девичестве Левина, в замужестве Парткин), сестра Бориса и Григория Левиных; живёт в Ашдоде.",
         "src": "Семейные сведения"
       },
       "en": {
         "name": "Galina Partkin (née Levin)",
         "years": "Generation 5 ✨",
         "flag": "🇮🇱 Ashdod",
-        "role": "Daughter of Bronya & Mitya Levin",
-        "bio": "Daughter of Bronya (née Shub) and Mitya Levin; married into the surname Partkin. Sister of Boris Levin and Grigory Levin; lives in Ashdod.",
+        "role": "Daughter of Bronya & Vitya Levin",
+        "bio": "Daughter of Bronya (née Shub) and Vitya Levin; married into the surname Partkin. Sister of Boris Levin and Grigory Levin; lives in Ashdod.",
         "src": "Family update"
       }
     },
@@ -2222,24 +2222,24 @@
         "name": "גריגורי לוין",
         "years": "דור 5 ✨",
         "flag": "🇮🇱 אשדוד",
-        "role": "בנם של ברוניה ומיטיה לוין · אב למקסים וואדים",
-        "bio": "בנם של ברוניה (שוב) ומיטיה לוין, אחיהם של בוריס לוין וגלינה פרטקין. מתגורר באשדוד ואביהם של מקסים לוין וואדים לוין.",
+        "role": "בנם של ברוניה וויטיה לוין · אב למקסים וואדים",
+        "bio": "בנם של ברוניה (שוב) וויטיה לוין, אחיהם של בוריס לוין וגלינה פרטקין. מתגורר באשדוד ואביהם של מקסים לוין וואדים לוין.",
         "src": "עדכון משפחתי"
       },
       "ru": {
         "name": "Григорий Левин",
         "years": "Поколение 5 ✨",
         "flag": "🇮🇱 Ашдод",
-        "role": "Сын Брони и Мити Левиных · отец Максима и Вадима",
-        "bio": "Сын Брони (Шуб) и Мити Левиных, брат Бориса Левина и Галины Парткин. Живёт в Ашдоде, отец Максима Левина и Вадима Левина.",
+        "role": "Сын Брони и Вити Левиных · отец Максима и Вадима",
+        "bio": "Сын Брони (Шуб) и Вити Левиных, брат Бориса Левина и Галины Парткин. Живёт в Ашдоде, отец Максима Левина и Вадима Левина.",
         "src": "Семейные сведения"
       },
       "en": {
         "name": "Grigory Levin",
         "years": "Generation 5 ✨",
         "flag": "🇮🇱 Ashdod",
-        "role": "Son of Bronya & Mitya Levin · Father of Maxim & Vadim",
-        "bio": "Son of Bronya (née Shub) and Mitya Levin; brother of Boris Levin and Galina Partkin. Lives in Ashdod and father of Maxim Levin and Vadim Levin.",
+        "role": "Son of Bronya & Vitya Levin · Father of Maxim & Vadim",
+        "bio": "Son of Bronya (née Shub) and Vitya Levin; brother of Boris Levin and Galina Partkin. Lives in Ashdod and father of Maxim Levin and Vadim Levin.",
         "src": "Family update"
       }
     },
@@ -2656,7 +2656,7 @@
         "years": "דור 6 ✨",
         "flag": "🇮🇱 ישראל",
         "role": "בת-דודה שנייה (בתם של בוריס וליליה לוין)",
-        "bio": "בתם של בוריס וליליה לוין ונכדתם של ברוניה ומיטיה. נשואה ואמא לריטה ויניב.",
+        "bio": "בתם של בוריס וליליה לוין ונכדתם של ברוניה וויטיה. נשואה ואמא לריטה ויניב.",
         "src": "מידע משפחתי חדש"
       },
       "ru": {
@@ -2664,7 +2664,7 @@
         "years": "Поколение 6 ✨",
         "flag": "🇮🇱 Израиль",
         "role": "Троюродная сестра (дочь Бориса и Лилии)",
-        "bio": "Дочь Бориса и Лилии Левиных, внучка Брони и Мити. Замужем, мама двоих детей: Риты и Янива.",
+        "bio": "Дочь Бориса и Лилии Левиных, внучка Брони и Вити. Замужем, мама двоих детей: Риты и Янива.",
         "src": "Новые семейные данные"
       },
       "en": {
@@ -2672,7 +2672,7 @@
         "years": "Generation 6 ✨",
         "flag": "🇮🇱 Israel",
         "role": "Second Cousin (Daughter of Boris & Liliya Levin)",
-        "bio": "Daughter of Boris & Liliya Levin and granddaughter of Bronya & Mitya; married, mother of Rita and Yaniv.",
+        "bio": "Daughter of Boris & Liliya Levin and granddaughter of Bronya & Vitya; married, mother of Rita and Yaniv.",
         "src": "New family information"
       }
     },
@@ -2692,7 +2692,7 @@
         "years": "דור 6 ✨",
         "flag": "🇮🇱 ישראל",
         "role": "בת-דודה שנייה (בתם של בוריס וליליה לוין)",
-        "bio": "בתם של בוריס וליליה לוין ונכדתם של ברוניה ומיטיה. נשואה ואמא ליוסי.",
+        "bio": "בתם של בוריס וליליה לוין ונכדתם של ברוניה וויטיה. נשואה ואמא ליוסי.",
         "src": "מידע משפחתי חדש"
       },
       "ru": {
@@ -2700,7 +2700,7 @@
         "years": "Поколение 6 ✨",
         "flag": "🇮🇱 Израиль",
         "role": "Троюродная сестра (дочь Бориса и Лилии)",
-        "bio": "Дочь Бориса и Лилии Левиных, внучка Брони и Мити. Замужем, мама сына Йоси.",
+        "bio": "Дочь Бориса и Лилии Левиных, внучка Брони и Вити. Замужем, мама сына Йоси.",
         "src": "Новые семейные данные"
       },
       "en": {
@@ -2708,7 +2708,7 @@
         "years": "Generation 6 ✨",
         "flag": "🇮🇱 Israel",
         "role": "Second Cousin (Daughter of Boris & Liliya Levin)",
-        "bio": "Daughter of Boris & Liliya Levin and granddaughter of Bronya & Mitya; married, mother of Yossi.",
+        "bio": "Daughter of Boris & Liliya Levin and granddaughter of Bronya & Vitya; married, mother of Yossi.",
         "src": "New family information"
       }
     },
@@ -2728,7 +2728,7 @@
         "years": "דור 6 ✨",
         "flag": "🇮🇱 אשדוד",
         "role": "בנו של גריגורי לוין · אח של ואדים לוין",
-        "bio": "בנו של גריגורי לוין (ונכדם של ברוניה ומיטיה לוין), אחיו של ואדים לוין. מתגורר באשדוד.",
+        "bio": "בנו של גריגורי לוין (ונכדם של ברוניה וויטיה לוין), אחיו של ואדים לוין. מתגורר באשדוד.",
         "src": "עדכון משפחתי"
       },
       "ru": {
@@ -2736,7 +2736,7 @@
         "years": "Поколение 6 ✨",
         "flag": "🇮🇱 Ашдод",
         "role": "Сын Григория Левина · брат Вадима",
-        "bio": "Сын Григория Левина, внук Брони и Мити Левиных, брат Вадима Левина; живёт в Ашдоде.",
+        "bio": "Сын Григория Левина, внук Брони и Вити Левиных, брат Вадима Левина; живёт в Ашдоде.",
         "src": "Семейные сведения"
       },
       "en": {
@@ -2744,7 +2744,7 @@
         "years": "Generation 6 ✨",
         "flag": "🇮🇱 Ashdod",
         "role": "Son of Grigory Levin · Brother of Vadim",
-        "bio": "Son of Grigory Levin and grandson of Bronya & Mitya Levin; brother of Vadim Levin; lives in Ashdod.",
+        "bio": "Son of Grigory Levin and grandson of Bronya & Vitya Levin; brother of Vadim Levin; lives in Ashdod.",
         "src": "Family update"
       }
     },
@@ -2764,7 +2764,7 @@
         "years": "דור 6 ✨",
         "flag": "🇮🇱 אשדוד",
         "role": "בנו של גריגורי לוין · אח של מקסים לוין",
-        "bio": "בנו של גריגורי לוין (ונכדם של ברוניה ומיטיה לוין), אחיו של מקסים לוין. מתגורר באשדוד.",
+        "bio": "בנו של גריגורי לוין (ונכדם של ברוניה וויטיה לוין), אחיו של מקסים לוין. מתגורר באשדוד.",
         "src": "עדכון משפחתי"
       },
       "ru": {
@@ -2772,7 +2772,7 @@
         "years": "Поколение 6 ✨",
         "flag": "🇮🇱 Ашдод",
         "role": "Сын Григория Левина · брат Максима",
-        "bio": "Сын Григория Левина, внук Брони и Мити Левиных, брат Максима Левина; живёт в Ашдоде.",
+        "bio": "Сын Григория Левина, внук Брони и Вити Левиных, брат Максима Левина; живёт в Ашдоде.",
         "src": "Семейные сведения"
       },
       "en": {
@@ -2780,7 +2780,7 @@
         "years": "Generation 6 ✨",
         "flag": "🇮🇱 Ashdod",
         "role": "Son of Grigory Levin · Brother of Maxim",
-        "bio": "Son of Grigory Levin and grandson of Bronya & Mitya Levin; brother of Maxim Levin; lives in Ashdod.",
+        "bio": "Son of Grigory Levin and grandson of Bronya & Vitya Levin; brother of Maxim Levin; lives in Ashdod.",
         "src": "Family update"
       }
     },
@@ -2943,7 +2943,7 @@
         "name": "ריטה (נשואה)",
         "years": "דור 7 ✨",
         "flag": "🇮🇱 ישראל",
-        "role": "בתה של טניה (נינתם של ברוניה ומיטיה)",
+        "role": "בתה של טניה (נינתם של ברוניה וויטיה)",
         "bio": "בתה של טניה ונכדתם של בוריס וליליה לוין – כבר נשואה!",
         "src": "מידע משפחתי חדש"
       },
@@ -2951,7 +2951,7 @@
         "name": "Рита (замужем)",
         "years": "Поколение 7 ✨",
         "flag": "🇮🇱 Израиль",
-        "role": "Дочь Тани (правнучка Брони и Мити)",
+        "role": "Дочь Тани (правнучка Брони и Вити)",
         "bio": "Дочь Тани, внучка Бориса и Лилии Левиных, замужем.",
         "src": "Новые семейные данные"
       },
@@ -2959,7 +2959,7 @@
         "name": "Rita (Married)",
         "years": "Generation 7 ✨",
         "flag": "🇮🇱 Israel",
-        "role": "Daughter of Tanya (Great-Granddaughter of Bronya & Mitya)",
+        "role": "Daughter of Tanya (Great-Granddaughter of Bronya & Vitya)",
         "bio": "Daughter of Tanya and granddaughter of Boris & Liliya Levin; married.",
         "src": "New family information"
       }
@@ -2979,7 +2979,7 @@
         "name": "יניב",
         "years": "דור 7 ✨",
         "flag": "🇮🇱 ישראל",
-        "role": "בנה של טניה (נינם של ברוניה ומיטיה)",
+        "role": "בנה של טניה (נינם של ברוניה וויטיה)",
         "bio": "בנה של טניה ונכדם של בוריס וליליה לוין.",
         "src": "מידע משפחתי חדש"
       },
@@ -2987,7 +2987,7 @@
         "name": "Янив",
         "years": "Поколение 7 ✨",
         "flag": "🇮🇱 Израиль",
-        "role": "Сын Тани (правнук Брони и Мити)",
+        "role": "Сын Тани (правнук Брони и Вити)",
         "bio": "Сын Тани, внук Бориса и Лилии Левиных.",
         "src": "Новые семейные данные"
       },
@@ -2995,7 +2995,7 @@
         "name": "Yaniv",
         "years": "Generation 7 ✨",
         "flag": "🇮🇱 Israel",
-        "role": "Son of Tanya (Great-Grandson of Bronya & Mitya)",
+        "role": "Son of Tanya (Great-Grandson of Bronya & Vitya)",
         "bio": "Son of Tanya and grandson of Boris & Liliya Levin.",
         "src": "New family information"
       }
@@ -3015,7 +3015,7 @@
         "name": "יוסי",
         "years": "דור 7 ✨",
         "flag": "🇮🇱 ישראל",
-        "role": "בנה של אנה (נינם של ברוניה ומיטיה)",
+        "role": "בנה של אנה (נינם של ברוניה וויטיה)",
         "bio": "בנה של אנה ונכדם של בוריס וליליה לוין.",
         "src": "מידע משפחתי חדש"
       },
@@ -3023,7 +3023,7 @@
         "name": "Йоси",
         "years": "Поколение 7 ✨",
         "flag": "🇮🇱 Израиль",
-        "role": "Сын Анны (правнук Брони и Мити)",
+        "role": "Сын Анны (правнук Брони и Вити)",
         "bio": "Сын Анны, внук Бориса и Лилии Левиных.",
         "src": "Новые семейные данные"
       },
@@ -3031,7 +3031,7 @@
         "name": "Yossi",
         "years": "Generation 7 ✨",
         "flag": "🇮🇱 Israel",
-        "role": "Son of Anna (Great-Grandson of Bronya & Mitya)",
+        "role": "Son of Anna (Great-Grandson of Bronya & Vitya)",
         "bio": "Son of Anna and grandson of Boris & Liliya Levin.",
         "src": "New family information"
       }
