@@ -2508,7 +2508,7 @@
   {
     "id": "nick_sheri",
     "gen": 6,
-    "col": 6.8,
+    "col": 6.2,
     "branch": "malamud",
     "isNew": true,
     "initials": "НШ",
@@ -2519,33 +2519,69 @@
         "name": "ניק שרי",
         "years": "נולד סביב 1989–1990 ✨",
         "flag": "🇮🇱 חיפה, ישראל",
-        "role": "בנה היחיד של דינה שרי (נכדה של סוניה מלמוד)",
-        "bio": "בנה היחיד של דינה שרי ונכדה של סוניה מלמוד, נולד סביב 1989–1990; נשוי (בינתיים ללא ילדים). תושב חיפה, קצין משוחרר (בתפקידו האחרון מפקד בביה\"ס לקצינים של חיל האוויר). עסק בהטמעת מערכות ניהול ידע בבתי ספר לחינוך מיוחד (הופיע גם בוועדת החינוך של הכנסת, 2014), התנדב במנהיגות הצעירה של שותפות חיפה–בוסטון וברוטראקט, ובוגר מאיץ היזמות The Haifa Project 2014.",
+        "role": "בנה היחיד של דינה שרי · בעלה של קרינה שרי",
+        "bio": "בנה היחיד של דינה שרי ונכדה של סוניה מלמוד, נולד סביב 1989–1990; נשוי לקרינה שרי (בינתיים ללא ילדים). תושב חיפה, קצין משוחרר (בתפקידו האחרון מפקד בביה\"ס לקצינים של חיל האוויר). עסק בהטמעת מערכות ניהול ידע בבתי ספר לחינוך מיוחד (הופיע גם בוועדת החינוך של הכנסת, 2014), התנדב במנהיגות הצעירה של שותפות חיפה–בוסטון וברוטראקט, ובוגר מאיץ היזמות The Haifa Project 2014.",
         "src": "עדכון משפחתי (2026) + The Haifa Project 2014 + ועדת החינוך"
       },
       "ru": {
         "name": "Ник Шери",
         "years": "род. ок. 1989–1990 ✨",
         "flag": "🇮🇱 Хайфа, Израиль",
-        "role": "Единственный сын Дины Шери (внук Сони Маламуд)",
-        "bio": "Единственный сын Дины Шери и внук Сони Маламуд, родился ок. 1989–1990 гг.; женат (детей пока нет). Житель Хайфы, офицер запаса (служил командиром в Офицерской школе ВВС ЦАХАЛа). Занимался внедрением систем управления знаниями в школах специального образования (выступал на комиссии Кнессета по образованию, 2014), волонтёр молодёжного лидерства Хайфа–Бостон и клуба Ротаракт, выпускник The Haifa Project 2014.",
+        "role": "Единственный сын Дины Шери · супруг Карины Шери",
+        "bio": "Единственный сын Дины Шери и внук Сони Маламуд, родился ок. 1989–1990 гг.; женат на Карине Шери (детей пока нет). Житель Хайфы, офицер запаса (служил командиром в Офицерской школе ВВС ЦАХАЛа). Занимался внедрением систем управления знаниями в школах специального образования (выступал на комиссии Кнессета по образованию, 2014), волонтёр молодёжного лидерства Хайфа–Бостон и клуба Ротаракт, выпускник The Haifa Project 2014.",
         "src": "Семейное обновление (2026) + The Haifa Project 2014 + Кнессет"
       },
       "en": {
         "name": "Nick Sheri",
         "years": "b. circa 1989–1990 ✨",
         "flag": "🇮🇱 Haifa, Israel",
-        "role": "Only Child of Dina Sheri (Grandson of Sonya Malamud)",
-        "bio": "Only child of Dina Sheri and grandson of Sonya Malamud, born circa 1989–1990; married (no children yet). Haifa resident and retired IDF officer (last served as a commander at the IAF Officers School). Worked on knowledge-management systems in special education (appeared at the Knesset Education Committee, 2014), volunteered with Haifa–Boston Young Leadership & Rotaract, and graduated from The Haifa Project 2014 accelerator.",
+        "role": "Only Child of Dina Sheri · Husband of Karina Sheri",
+        "bio": "Only child of Dina Sheri and grandson of Sonya Malamud, born circa 1989–1990; married to Karina Sheri (no children yet). Haifa resident and retired IDF officer (last served as a commander at the IAF Officers School). Worked on knowledge-management systems in special education (appeared at the Knesset Education Committee, 2014), volunteered with Haifa–Boston Young Leadership & Rotaract, and graduated from The Haifa Project 2014 accelerator.",
         "src": "Family update (2026) + The Haifa Project 2014 + Knesset"
       }
     },
     "mediaKey": "nickSheri"
   },
   {
+    "id": "karina_sheri",
+    "gen": 6,
+    "col": 7.35,
+    "branch": "malamud",
+    "isNew": true,
+    "initials": "КШ",
+    "orig": "Карина Шери",
+    "t": {
+      "he": {
+        "name": "קרינה שרי",
+        "years": "אשתו של ניק שרי ✨",
+        "flag": "🇮🇱 חיפה, ישראל",
+        "role": "אשתו של ניק שרי",
+        "bio": "נשואה לניק שרי (בינתיים ללא ילדים).",
+        "src": "עדכון משפחתי (2026)"
+      },
+      "ru": {
+        "name": "Карина Шери",
+        "years": "Супруга Ника Шери ✨",
+        "flag": "🇮🇱 Хайфа, Израиль",
+        "role": "Супруга Ника Шери",
+        "bio": "Замужем за Ником Шери (детей пока нет).",
+        "src": "Семейное обновление (2026)"
+      },
+      "en": {
+        "name": "Karina Sheri",
+        "years": "Wife of Nick Sheri ✨",
+        "flag": "🇮🇱 Haifa, Israel",
+        "role": "Wife of Nick Sheri",
+        "bio": "Married to Nick Sheri (no children yet).",
+        "src": "Family update (2026)"
+      }
+    },
+    "mediaKey": ""
+  },
+  {
     "id": "nikolai_shchukin",
     "gen": 6,
-    "col": 7.9,
+    "col": 8.6,
     "branch": "malamud",
     "isNew": false,
     "initials": "НЩ",
@@ -2581,7 +2617,7 @@
   {
     "id": "ilya_shchukin",
     "gen": 6,
-    "col": 9.1,
+    "col": 9.8,
     "branch": "malamud",
     "isNew": true,
     "initials": "ИЩ",
@@ -2617,7 +2653,7 @@
   {
     "id": "aleksei_lyosha",
     "gen": 6,
-    "col": 10.3,
+    "col": 11,
     "branch": "shub",
     "isNew": true,
     "initials": "АЛ",
@@ -2653,7 +2689,7 @@
   {
     "id": "vladik",
     "gen": 6,
-    "col": 11.5,
+    "col": 12.2,
     "branch": "shub",
     "isNew": true,
     "initials": "ВЛ",
@@ -2905,7 +2941,7 @@
   {
     "id": "lyosha_7_children",
     "gen": 7,
-    "col": 10.3,
+    "col": 11,
     "branch": "shub",
     "isNew": true,
     "initials": "7×",
@@ -2941,7 +2977,7 @@
   {
     "id": "vladik_daughter",
     "gen": 7,
-    "col": 11.5,
+    "col": 12.2,
     "branch": "shub",
     "isNew": true,
     "initials": "ДВ",
