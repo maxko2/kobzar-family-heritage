@@ -1355,26 +1355,26 @@
       "he": {
         "name": "ולנטין (פאלי) מלמוד",
         "years": "נולד ב-1937",
-        "flag": "🌊 גר\"ס ← ישראל",
-        "role": "בנו של גריגורי מלמוד · בעלה של אולגה",
-        "bio": "נולד ב-1937 לגריגורי מלמוד (בארץ עוברת שמו לפאלי). חי עם אולגה ביישוב האנרגיה גר\"ס (Грэсовский) בסימפרופול, שם נולדו סבטלנה ואינה, וב-1984 עוטר במדליית 'ותיק העבודה'.",
-        "src": "תעודת מדליית ותיק עבודה (1984)"
+        "flag": "🌊 פריילבן ← גר\"ס ← ישראל",
+        "role": "בנם של גריגורי ואתי מלמוד · בעלה של אולגה",
+        "bio": "נולד ב-1937 לגריגורי ואתי מלמוד (התפנה בילדותו מפריילבן בקרים עם אמו ואחותו סוניה; בארץ עוברת שמו לפאלי). חי עם אולגה ביישוב האנרגיה גר\"ס (Грэсовский) בסימפרופול, שם נולדו סבטלנה ואינה; לפי זיכרון המשפחה עבד כנהג של מעבדה (הסיע ציוד וחומרים), וב-1984 עוטר במדליית 'ותיק העבודה'.",
+        "src": "תעודת מדליית ותיק עבודה (1984) + עדכון משפחתי"
       },
       "ru": {
         "name": "Валентин (Пали) Маламуд",
         "years": "род. 1937",
-        "flag": "🌊 ГРЭС → Израиль",
-        "role": "Сын Григория Маламуда · «Ветеран труда» (1984)",
-        "bio": "Родился в 1937 г., сын Григория Маламуда (в Израиле ивритское имя — Пали). Жил с Ольгой в пос. Грэсовский (Симферополь), награждён медалью «Ветеран труда» в 1984 г.",
-        "src": "Удостоверение «Ветеран труда» (1984)"
+        "flag": "🌊 Фрайлебен → ГРЭС → Израиль",
+        "role": "Сын Григория и Эти Маламуд · «Ветеран труда» (1984)",
+        "bio": "Родился в 1937 г., сын Григория и Эти Маламуд (в детстве эвакуирован из Фрайлебена с матерью и сестрой Соней; в Израиле ивритское имя — Пали). Жил с Ольгой в пос. Грэсовский (Симферополь), по семейным воспоминаниям работал водителем при лаборатории (перевозил оборудование/материалы); награждён медалью «Ветеран труда» в 1984 г.",
+        "src": "Удостоверение «Ветеран труда» (1984) + семейные сведения"
       },
       "en": {
         "name": "Valentin (Pali) Malamud",
         "years": "b. 1937",
-        "flag": "🌊 GRES → Israel",
-        "role": "Son of Grigory Malamud · Veteran of Labor (1984)",
-        "bio": "Born 1937 to Grigory Malamud (Hebraized in Israel to Pali). Lived with Olga in Gresovskiy (Simferopol GRES) and awarded the Veteran of Labor medal in 1984.",
-        "src": "1984 Veteran of Labor Certificate"
+        "flag": "🌊 Frayleben → GRES → Israel",
+        "role": "Son of Grigory & Eti Malamud · Veteran of Labor (1984)",
+        "bio": "Born 1937 to Grigory & Eti Malamud (evacuated as a child from Frayleben, Crimea with his mother & sister Sonya; Hebraized in Israel to Pali). Lived with Olga in Gresovskiy (Simferopol GRES); recalled by family as working as a driver for a laboratory (transporting equipment/materials), and awarded the Veteran of Labor medal in 1984.",
+        "src": "1984 Veteran of Labor Certificate + family update"
       }
     },
     "mediaKey": "simferopol"
