@@ -729,7 +729,7 @@
         "src": "Family confirmation (2026: Khaya Gita Erenburg) + Yad Vashem 14332764 + L'Dor V'Dor"
       }
     },
-    "mediaKey": "shchedrin1914"
+    "mediaKey": "grandma1926"
   },
   {
     "id": "shika_malamud",
@@ -1045,7 +1045,7 @@
         "src": "Pamyat Naroda 33999937 (TsAMO 58-18004-1443, 1196) · YV 1182270"
       }
     },
-    "mediaKey": "pot1996",
+    "mediaKey": "israelShub1926",
     "links": [
       {
         "url": "https://pamyat-naroda.ru/heroes/person-hero33999937/",
@@ -1101,7 +1101,7 @@
         "src": "Yad Vashem 7050276 · Pamyat Naroda 7122880, 66986792 (1946) · family records"
       }
     },
-    "mediaKey": "doc1942",
+    "mediaKey": "saraShub1950s",
     "links": [
       {
         "url": "https://pamyat-naroda.ru/heroes/memorial-chelovek_dopolnitelnoe_donesenie7122880/",
@@ -1576,31 +1576,31 @@
     "branch": "malamud",
     "isNew": false,
     "initials": "ВМ",
-    "orig": "Маламуд Валентин",
+    "orig": "Меломуд Валентин (Фали Григорьевич)",
     "t": {
       "he": {
         "name": "ולנטין (פאלי) מלמוד",
         "years": "נולד ב-1937",
         "flag": "🌊 פריילבן ← גר\"ס ← ישראל",
         "role": "בנם של גריגורי ואתי מלמוד · בעלה של אולגה",
-        "bio": "נולד ב-1937 לגריגורי ואתי מלמוד (התפנה בילדותו מפריילבן בקרים עם אמו ואחותו סוניה; בארץ עוברת שמו לפאלי). חי עם אולגה ביישוב האנרגיה גר\"ס (Грэсовский) בסימפרופול, שם נולדו סבטלנה ואינה; לפי זיכרון המשפחה עבד כנהג של מעבדה (הסיע ציוד וחומרים), ב-1984 עוטר במדליית 'ותיק העבודה', ובקיץ 1999 (כנראה באוגוסט) עלה עם אולגה לישראל.",
-        "src": "תעודת מדליית ותיק עבודה (1984) + עדכון משפחתי"
+        "bio": "נולד ב-1937 לגריגורי ואתי מלמוד (התפנה בילדותו מפריילבן בקרים עם אמו ואחותו סוניה). בתעודת הלידה הסובייטית של אינה רשום בשמו הרשמי המלא 'פאלי גריגורייביץ' מלומוד' (Меломуд Фали Григорьевич — אותו איות מדויק 'Меломуд' כמו במסמכי הצבא של אביו גריגורי, סבו מויסיי צילייביץ' ודודיו שיקה ואברם!). חי עם אולגה ביישוב האנרגיה גר\"ס (Грэсовский) בסימפרופול, עבד כנהג של מעבדה, ב-1984 עוטר במדליית 'ותיק העבודה', ובקיץ 1999 (כנראה באוגוסט) עלה עם אולגה לישראל.",
+        "src": "תעודת לידה של אינה (Меломуд Фали Григорьевич) + ותיק עבודה (1984) + עדכון משפחתי"
       },
       "ru": {
-        "name": "Валентин (Пали) Маламуд",
+        "name": "Валентин (Фали / Пали) Маламуд",
         "years": "род. 1937",
         "flag": "🌊 Фрайлебен → ГРЭС → Израиль",
-        "role": "Сын Григория и Эти Маламуд · «Ветеран труда» (1984)",
-        "bio": "Родился в 1937 г., сын Григория и Эти Маламуд (в детстве эвакуирован из Фрайлебена с матерью и сестрой Соней; в Израиле ивритское имя — Пали). Жил с Ольгой в пос. Грэсовский (Симферополь), по семейным воспоминаниям работал водителем при лаборатории (перевозил оборудование/материалы); награждён медалью «Ветеран труда» в 1984 г., репатриировался с Ольгой в Израиль летом 1999 г. (вероятно, в августе).",
-        "src": "Удостоверение «Ветеран труда» (1984) + семейные сведения"
+        "role": "Сын Григория и Эти Меломуд · «Ветеран труда» (1984)",
+        "bio": "Родился в 1937 г., сын Григория и Эти Маламуд (в детстве эвакуирован из Фрайлебена с матерью и сестрой Соней). В свидетельстве о рождении Инны записан как «Меломуд Фали Григорьевич» — то же написание фамилии «Меломуд», что в военных документах отца Григория, деда Моисея Цильевича и дядей Шики и Абрама! Жил с Ольгой в пос. Грэсовский (Симферополь), работал водителем при лаборатории; награждён медалью «Ветеран труда» (1984), репатриировался с Ольгой летом 1999 г. (вероятно, в августе).",
+        "src": "Свидетельство о рождении Инны (Меломуд Фали Григорьевич) + «Ветеран труда» (1984)"
       },
       "en": {
-        "name": "Valentin (Pali) Malamud",
+        "name": "Valentin (Fali / Pali) Malamud",
         "years": "b. 1937",
         "flag": "🌊 Frayleben → GRES → Israel",
-        "role": "Son of Grigory & Eti Malamud · Veteran of Labor (1984)",
-        "bio": "Born 1937 to Grigory & Eti Malamud (evacuated as a child from Frayleben, Crimea with his mother & sister Sonya; Hebraized in Israel to Pali). Lived with Olga in Gresovskiy (Simferopol GRES); recalled by family as working as a driver for a laboratory (transporting equipment/materials), awarded the Veteran of Labor medal in 1984, and made Aliyah to Israel with Olga in Summer 1999 (likely August).",
-        "src": "1984 Veteran of Labor Certificate + family update"
+        "role": "Son of Grigory & Eti Melomud · Veteran of Labor (1984)",
+        "bio": "Born 1937 to Grigory & Eti Malamud (evacuated as a child from Frayleben, Crimea with his mother & sister Sonya). On daughter Ina's official Soviet birth certificate his full legal name is 'Fali Grigoryevich Melomud' (Меломуд Фали Григорьевич)—the exact same 'Melomud' spelling as his father Grigory, grandfather Moisey Tsilyevich & uncles Shika and Abram in WWII TsAMO records! Lived with Olga in Gresovskiy (Simferopol GRES), worked as a laboratory driver, awarded Veteran of Labor (1984), and made Aliyah in Summer 1999 (likely August).",
+        "src": "Ina's Birth Certificate (Fali Grigoryevich Melomud) + 1984 Labor Medal + family update"
       }
     },
     "mediaKey": "simferopol"
@@ -1639,7 +1639,7 @@
         "src": "Family records & Yad Vashem 7050330"
       }
     },
-    "mediaKey": "doc1942"
+    "mediaKey": "olgaShub1950s"
   },
   {
     "id": "aleksei_shub_1926",
@@ -1797,30 +1797,30 @@
     "t": {
       "he": {
         "name": "ברוניה לוינה (שוב)",
-        "years": "1928 – 2022",
+        "years": "22.4.1928 – 30.11.2022 ✨",
         "flag": "🇮🇱 ניילבן ← אשדוד",
         "role": "בתם של ישראל ושרה שוב · אשתו של ויטיה (ויקטור) לוין",
-        "bio": "נולדה ב-1928 (מופיעה בפינוי 1942 כ'טוניה שוב'). נישאה לוויטיה (ויקטור) לוין, עלו לאשדוד ונפטרה ב-2022. אמא ל-3 ילדים באשדוד: בוריס לוין, גלינה פרטקין (לוין) וגריגורי לוין.",
-        "src": "תיעוד משפחתי + יד ושם 7050304"
+        "bio": "נולדה ב-22 באפריל 1928 (ב' באייר התרפ\"ח; מופיעה בפינוי 1942 כ'טוניה שוב'). נישאה לוויטיה (ויקטור) לוין, עלו לאשדוד, ונפטרה ב-30 בנובמבר 2022 (ו' בכסלו התשפ\"ג, אלמנה). אמא ל-3 ילדים באשדוד: בוריס לוין, גלינה פרטקין (לוין) וגריגורי לוין.",
+        "src": "תעודת פטירה (משרד הפנים אשדוד, 2022) + יד ושם 7050304"
       },
       "ru": {
         "name": "Броня Левина (Шуб)",
-        "years": "1928 – 2022",
+        "years": "22.04.1928 – 30.11.2022 ✨",
         "flag": "🇮🇱 Найлебен → Ашдод",
         "role": "Дочь Израиля и Сары Шуб · супруга Вити (Виктора) Левина",
-        "bio": "Родилась в 1928 г. (в списке 1942 г. — «Тоня Шуб»). Вышла замуж за Витю (Виктора) Левина, жила в Ашдоде, скончалась в 2022 г. Мать троих детей: Бориса Левина, Галины Парткин (Левиной) и Григория Левина.",
-        "src": "Семейные данные + Яд Вашем 7050304"
+        "bio": "Родилась 22 апреля 1928 г. (2 Ияра 5688; в списке 1942 г. — «Тоня Шуб»). Вышла замуж за Витю (Виктора) Левина, жила в Ашдоде, скончалась 30 ноября 2022 г. (6 Кислева 5783, вдова). Мать троих детей: Бориса Левина, Галины Парткин (Левиной) и Григория Левина.",
+        "src": "Свидетельство о смерти (МВД Израиля, Ашдод 2022) + Яд Вашем 7050304"
       },
       "en": {
         "name": "Bronya Levina (née Shub)",
-        "years": "1928 – 2022",
+        "years": "22 Apr 1928 – 30 Nov 2022 ✨",
         "flag": "🇮🇱 Crimea → Ashdod",
         "role": "Daughter of Israel & Sara Shub · Wife of Vitya (Viktor)",
-        "bio": "Born 1928 (listed as 'Tonya Shub' in 1942 evacuation). Married Vitya (Viktor) Levin, lived in Ashdod, Israel, and passed away in 2022. Mother of Boris Levin, Galina Partkin (née Levin), and Grigory Levin.",
-        "src": "Family records & Yad Vashem 7050304"
+        "bio": "Born 22 April 1928 (2 Iyar 5688; listed as 'Tonya Shub' in 1942 evacuation). Married Vitya (Viktor) Levin, lived in Ashdod, Israel, and passed away on 30 November 2022 (6 Kislev 5783, widowed). Mother of Boris Levin, Galina Partkin (née Levin), and Grigory Levin.",
+        "src": "Israeli Death Certificate (Ashdod, 2022) & Yad Vashem 7050304"
       }
     },
-    "mediaKey": "doc1942"
+    "mediaKey": "bronyaShub1950s"
   },
   {
     "id": "vitya_levin",
@@ -1856,7 +1856,7 @@
         "src": "Family correction"
       }
     },
-    "mediaKey": ""
+    "mediaKey": "vityaLevin1950s"
   },
   {
     "id": "mikhail_shub",
@@ -2070,31 +2070,31 @@
     "branch": "kobzar",
     "isNew": false,
     "initials": "ВК",
-    "orig": "Кобзарь Вячеслав",
+    "orig": "Кобзарь Вячеслав Александрович",
     "t": {
       "he": {
         "name": "ויאצ'סלב קובזר",
         "years": "המאה ה-20",
         "flag": "🌊 סימפרופול",
         "role": "בנם של אלכסנדר ולנה קובזר",
-        "bio": "בנם של אלכסנדר קובזר ולנה (אלנה) מליטא. רשום כאוקראיני בסימפרופול. אביהם של יוליה ומקסים מנישואיו הקודמים לאינה.",
-        "src": "מסמכי משפחה"
+        "bio": "ויאצ'סלב אלכסנדרוביץ' קובזר, בנם של אלכסנדר קובזר ולנה (אלנה) מליטא. רשום כאוקראיני בסימפרופול. נישא לאינה פאלייבנה מלומוד ב-22.8.1992 ביישוב גר\"ס בסימפרופול (התגרשו ב-21.7.1998); אביהם של יוליה (1992) ומקסים (1997).",
+        "src": "תעודות לידה ונישואין (סימפרופול 1992–1998)"
       },
       "ru": {
         "name": "Вячеслав Кобзарь",
         "years": "XX век",
         "flag": "🌊 Симферополь",
         "role": "Сын Александра и Елены Кобзарь",
-        "bio": "Сын Александра Кобзаря и Елены (Лены) из Литвы, Симферополь. Отец Юлии и Максима (в разводе с Инной).",
-        "src": "Семейные документы"
+        "bio": "Вячеслав Александрович Кобзарь, сын Александра Кобзаря и Елены (Лены) из Литвы, Симферополь. Женился на Инне Фалиевне Меломуд 22.08.1992 в Грэсовском поссовете г. Симферополя (развод 21.07.1998); отец Юлии (1992) и Максима (1997).",
+        "src": "Справка ЗАГСа о браке и свидетельства о рождении (1992–1998)"
       },
       "en": {
         "name": "Vyacheslav Kobzar",
         "years": "20th Century",
         "flag": "🌊 Simferopol",
         "role": "Son of Alexander & Lena Kobzar",
-        "bio": "Son of Alexander Kobzar and Lena (Elena) from Lithuania; father of Yulia and Maxim in Simferopol (divorced from Ina).",
-        "src": "Family documents"
+        "bio": "Vyacheslav Alexandrovich Kobzar, son of Alexander Kobzar and Lena (Elena) from Lithuania; Simferopol. Married Ina Faliyevna Melomud on 22 Aug 1992 in Gresovskiy, Simferopol (divorced 21 Jul 1998); father of Yulia (1992) and Maxim (1997).",
+        "src": "Civil Marriage & Birth Certificates (Simferopol 1992–1998)"
       }
     },
     "mediaKey": ""
@@ -2106,31 +2106,31 @@
     "branch": "malamud",
     "isNew": false,
     "initials": "ИК",
-    "orig": "Кобзарь (Маламуд) Инна",
+    "orig": "Кобзарь (Меломуд) Инна Фалиевна",
     "t": {
       "he": {
         "name": "אינה קובזר (מלמוד)",
         "years": "נולדה ב-18.6.1970",
         "flag": "🇮🇱 גר\"ס ← ישראל",
-        "role": "בתם של ולנטין ואולגה · נשואה לאלכסנדר חזנוב",
-        "bio": "נולדה ב-18.6.1970 ביישוב גר\"ס בסימפרופול לוולנטין ואולגה מלמוד. אמא של יוליה ומקסים מנישואיה הקודמים לויאצ'סלב קובזר (התגרשו באוקראינה). עלתה לישראל בקיץ 1999; נשואה לאלכסנדר חזנוב (ללא ילדים משותפים) ושמרה על שם המשפחה קובזר.",
-        "src": "מסמכי משפחה + עדכון משפחתי"
+        "role": "בתם של ולנטין (פאלי) ואולגה · נשואה לאלכסנדר חזנוב",
+        "bio": "אינה פאלייבנה מלומוד, נולדה ב-18.6.1970 בסימפרופול לפאלי גריגורייביץ' מלומוד (ולנטין) ואולגה איבנובנה. נישאה לוויאצ'סלב אלכסנדרוביץ' קובזר ב-22.8.1992 בגר\"ס (התגרשו ב-21.7.1998) ושמרה על שם המשפחה קובזר; אמא של יוליה (14.9.1992) ומקסים (4.7.1997). עלתה לישראל בקיץ 1999; נשואה לאלכסנדר חזנוב (ללא ילדים משותפים).",
+        "src": "תעודת לידה (1970/1988) ותעודת נישואין (1992/1998)"
       },
       "ru": {
-        "name": "Инна (Ина) Кобзарь (Маламуд)",
+        "name": "Инна (Ина) Кобзарь (Меломуд)",
         "years": "род. 18.06.1970",
         "flag": "🇮🇱 ГРЭС → Израиль",
-        "role": "Дочь Валентина и Ольги · супруга Александра Хазанова",
-        "bio": "Родилась 18.06.1970 в пос. ГРЭС (Симферополь) в семье Валентина и Ольги Маламуд. Репатриировалась в Израиль летом 1999 г. с детьми Юлией и Максимом. В разводе с Вячеславом Кобзарём; замужем за Александром Хазановым (общих детей нет), фамилию Кобзарь сохранила.",
-        "src": "Семейные документы + обновление"
+        "role": "Дочь Валентина (Фали) и Ольги · супруга Александра Хазанова",
+        "bio": "Инна Фалиевна Меломуд, родилась 18.06.1970 в Симферополе в семье Фали Григорьевича Меломуда (Валентина) и Ольги Ивановны. Вышла замуж за Вячеслава Александровича Кобзаря 22.08.1992 в пос. ГРЭС (развод 21.07.1998), фамилию Кобзарь сохранила; мама Юлии (14.09.1992) и Максима (04.07.1997). Репатриировалась в Израиль летом 1999 г.; замужем за Александром Хазановым (общих детей нет).",
+        "src": "Свидетельство о рождении (1970/1988) и справка ЗАГСа (1992/1998)"
       },
       "en": {
-        "name": "Ina Kobzar (née Malamud)",
+        "name": "Ina Kobzar (née Melomud / Malamud)",
         "years": "b. 18 Jun 1970",
         "flag": "🇮🇱 GRES → Israel",
-        "role": "Daughter of Valentin & Olga · Married to Alexander Khazanov",
-        "bio": "Born 18 Jun 1970 in Gresovskiy (Simferopol GRES) to Valentin & Olga Malamud; made Aliyah to Israel in Summer 1999 with Yulia and Maxim. Divorced from Vyacheslav Kobzar; married to Alexander Khazanov (no shared children), retaining the surname Kobzar.",
-        "src": "Family documents & update"
+        "role": "Daughter of Valentin (Fali) & Olga · Married to Alexander Khazanov",
+        "bio": "Ina Faliyevna Melomud, born 18 Jun 1970 in Simferopol to Fali Grigoryevich Melomud (Valentin) & Olga Ivanovna. Married Vyacheslav Alexandrovich Kobzar on 22 Aug 1992 in Gresovskiy (divorced 21 Jul 1998), retaining the surname Kobzar; mother of Yulia (14 Sep 1992) and Maxim (4 Jul 1997). Made Aliyah to Israel in Summer 1999; married to Alexander Khazanov (no shared children).",
+        "src": "Birth Certificate (1970/1988) & Marriage Record (1992/1998)"
       }
     },
     "mediaKey": ""
@@ -2766,27 +2766,27 @@
     "t": {
       "he": {
         "name": "יוליה אנדרייב (קובזר)",
-        "years": "נולדה ב-1992",
+        "years": "נולדה ב-14.9.1992",
         "flag": "🇮🇱 סימפרופול ← ישראל",
         "role": "בתם של ויאצ'סלב ואינה · נשואה לוואדים אנדרייב",
-        "bio": "נולדה ב-1992 בסימפרופול, עלתה לישראל בקיץ 1999. נשואה לוואדים אנדרייב ואמם של עידן (2022) וליאן (ינואר 2026).",
-        "src": "מסמכי משפחה + עדכון משפחתי"
+        "bio": "נולדה ב-14.9.1992 בסימפרופול, עלתה לישראל בקיץ 1999. נשואה לוואדים אנדרייב ואמם של עידן (2022) וליאן (ינואר 2026).",
+        "src": "תעודת לידה (סימפרופול 1992) + עדכון משפחתי"
       },
       "ru": {
         "name": "Юлия Андреева (Кобзарь)",
-        "years": "род. 1992",
+        "years": "род. 14.09.1992",
         "flag": "🇮🇱 Симферополь → Израиль",
         "role": "Дочь Вячеслава и Инны · супруга Вадима Андреева",
-        "bio": "Родилась в 1992 г. в Симферополе, репатриировалась в Израиль летом 1999 г. Замужем за Вадимом Андреевым, мама Идана (2022) и Лиан (январь 2026).",
-        "src": "Семейные данные"
+        "bio": "Родилась 14.09.1992 в Симферополе, репатриировалась в Израиль летом 1999 г. Замужем за Вадимом Андреевым, мама Идана (2022) и Лиан (январь 2026).",
+        "src": "Свидетельство о рождении (1992) + семейные данные"
       },
       "en": {
         "name": "Yulia Andreyeva (née Kobzar)",
-        "years": "b. 1992",
+        "years": "b. 14 Sep 1992",
         "flag": "🇮🇱 Simferopol → Israel",
         "role": "Daughter of Vyacheslav & Ina · Married to Vadim Andreyev",
-        "bio": "Born 1992 in Simferopol, Crimea; immigrated to Israel in Summer 1999. Married to Vadim Andreyev; mother of Idan (2022) and Lian (Jan 2026).",
-        "src": "Family records"
+        "bio": "Born 14 Sep 1992 in Simferopol, Crimea; immigrated to Israel in Summer 1999. Married to Vadim Andreyev; mother of Idan (2022) and Lian (Jan 2026).",
+        "src": "Birth Certificate (1992) + family records"
       }
     },
     "mediaKey": ""
@@ -2798,31 +2798,31 @@
     "branch": "kobzar",
     "isNew": false,
     "initials": "МК",
-    "orig": "Максим Кобзарь",
+    "orig": "Максим Вячеславович Кобзарь",
     "t": {
       "he": {
         "name": "מקסים קובזר",
-        "years": "נולד ב-1997",
+        "years": "נולד ב-4.7.1997",
         "flag": "🇮🇱 סימפרופול ← ישראל",
         "role": "בנם של ויאצ'סלב ואינה · נשוי ליעל ברגר",
-        "bio": "נולד ב-1997 בסימפרופול שבקרים ועלה לישראל בקיץ 1999 בגיל שנתיים. נשוי ליעל ברגר. מאחד את שושלות קובזר (אוקראינה), ליטא (לנה), מלמוד ושוב!",
-        "src": "מסמכי משפחה + עדכון משפחתי"
+        "bio": "נולד ב-4.7.1997 בסימפרופול שבקרים ועלה לישראל בקיץ 1999 בגיל שנתיים. נשוי ליעל ברגר. מאחד את שושלות קובזר (אוקראינה), ליטא (לנה), מלמוד ושוב!",
+        "src": "תעודת לידה (סימפרופול 1997) + עדכון משפחתי"
       },
       "ru": {
         "name": "Максим Кобзарь",
-        "years": "род. 1997",
+        "years": "род. 04.07.1997",
         "flag": "🇮🇱 Симферополь → Израиль",
         "role": "Сын Вячеслава и Инны · женат на Яэль Бергер",
-        "bio": "Родился в 1997 г. в Симферополе (Крым), репатриировался в Израиль летом 1999 г. Женат на Яэль Бергер. Объединяет украинский род Кобзарей, литовские корни Лены и еврейские роды Маламуд и Шуб!",
-        "src": "Семейные документы"
+        "bio": "Родился 04.07.1997 в Симферополе (Крым), репатриировался в Израиль летом 1999 г. Женат на Яэль Бергер. Объединяет украинский род Кобзарей, литовские корни Лены и еврейские роды Маламуд и Шуб!",
+        "src": "Свидетельство о рождении (1997) + семейные документы"
       },
       "en": {
         "name": "Maxim Kobzar",
-        "years": "b. 1997",
+        "years": "b. 4 Jul 1997",
         "flag": "🇮🇱 Simferopol → Israel",
         "role": "Son of Vyacheslav & Ina · Married to Yael Berger",
-        "bio": "Born 1997 in Simferopol, Crimea; made Aliyah to Israel in Summer 1999 at age 2. Married to Yael Berger. Unites the Ukrainian Kobzar lineage, Lena's Lithuanian roots, and the Malamud & Shub dynasties.",
-        "src": "Family documents"
+        "bio": "Born 4 Jul 1997 in Simferopol, Crimea; made Aliyah to Israel in Summer 1999 at age 2. Married to Yael Berger. Unites the Ukrainian Kobzar lineage, Lena's Lithuanian roots, and the Malamud & Shub dynasties.",
+        "src": "Birth Certificate (1997) + family documents"
       }
     },
     "mediaKey": ""
