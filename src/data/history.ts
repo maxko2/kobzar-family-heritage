@@ -141,6 +141,7 @@ export const ARCH_HEADS: Record<Lang, [string, string, string]> = {
 };
 
 export const ARCH_QUICK_LINKS: SourceLink[] = [
+  { url: 'https://uk.wikisource.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%96%D0%B0%D0%B1%D0%BE%D0%BA%D1%80%D0%B8%D1%87', he: '📚 ספרי מטריקה יהודיים של ז\'בוקריץ\' 1854–1899 (ДАХмО 227-5д, Wikisource)', ru: '📚 Еврейские метрические книги м. Жабокрич 1854–1899 (ДАХмО 227-5д)', en: '📚 Digitized Zhabokrich Jewish Metrical Books 1854–1899 (DAKhMO 227-5d)' },
   { url: 'https://pamyat-naroda.ru/heroes/person-hero84634504/', he: '🎖️ פמיאט נרודה 84634504 — גריגורי מלמוד (דיוו\' 351, קובאן 14.9.1943)', ru: '🎖️ Память народа 84634504 — Григорий Маламуд (351 сд, 14.09.1943)', en: '🎖️ Pamyat Naroda 84634504 — Grigory Malamud (351st Div., 14 Sep 1943)' },
   { url: 'https://pamyat-naroda.ru/heroes/person-hero33999937/', he: '🎖️ פמיאט נרודה 33999937 — ישראל שוב (18.8.1941, פלוגת הנדסה 3)', ru: '🎖️ Память народа 33999937 — Израиль Шуб (18.08.1941, 3 осапр)', en: '🎖️ Pamyat Naroda 33999937 — Israel Shub (18 Aug 1941, 3rd Sapper Co.)' },
   { url: 'https://pamyat-naroda.ru/heroes/memorial-chelovek_dopolnitelnoe_donesenie73180534/', he: '📜 ЦАМО 58-977522-17 — מויסיי צילייביץ\' מלמוד ו-3 בניו (ז\'בוקריץ\' 1948)', ru: '📜 ЦАМО 58-977522-17 — Моисей Цильевич Меломуд и 3 сына (Жабокрич 1948)', en: '📜 TsAMO 58-977522-17 — Moisey Tsilyevich Melomud & 3 Sons (1948)' },
