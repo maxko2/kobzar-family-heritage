@@ -1,0 +1,156 @@
+[
+  {
+    "id": "u_moisey_mila",
+    "p1": "moisey_malamud",
+    "p2": "mila_malamud",
+    "children": [
+      "shika_malamud",
+      "abram_malamud",
+      "grigory_malamud"
+    ]
+  },
+  {
+    "id": "u_moisey_khaya",
+    "p1": "moisey_shub",
+    "p2": "khaya_shub",
+    "children": [
+      "israel_shub"
+    ]
+  },
+  {
+    "id": "u_grigory_etya",
+    "p1": "grigory_malamud",
+    "p2": "etya_radetskaya",
+    "children": [
+      "sonya_malamud",
+      "valentin_malamud"
+    ]
+  },
+  {
+    "id": "u_sonya_fima",
+    "p1": "fima_sonya",
+    "p2": "sonya_malamud",
+    "children": [
+      "dina_sheri"
+    ]
+  },
+  {
+    "id": "u_israel_sara",
+    "p1": "israel_shub",
+    "p2": "sara_shub",
+    "children": [
+      "olga_shub",
+      "aleksei_shub_1926",
+      "boris_shub",
+      "bronya_shub",
+      "mikhail_shub"
+    ]
+  },
+  {
+    "id": "u_aleksei_polina",
+    "p1": "aleksei_shub_1926",
+    "p2": "polina_shub",
+    "children": [
+      "ira_maryasin",
+      "marik_shub"
+    ]
+  },
+  {
+    "id": "u_alex_lena",
+    "p1": "alexander_kobzar",
+    "p2": "lena_kobzar",
+    "children": [
+      "vyacheslav_kobzar"
+    ]
+  },
+  {
+    "id": "u_valentin_olga",
+    "p1": "valentin_malamud",
+    "p2": "olga_shub",
+    "children": [
+      "inna_malamud",
+      "svetlana_shchukina"
+    ]
+  },
+  {
+    "id": "u_boris_tsilya",
+    "p1": "boris_shub",
+    "p2": "tsilya_shub",
+    "children": [
+      "galina_volkov",
+      "leonid_shub",
+      "igor_shub"
+    ]
+  },
+  {
+    "id": "u_bronya_mitya",
+    "p1": "bronya_shub",
+    "p2": "mitya_levin",
+    "children": [
+      "boris_levin",
+      "galina_partkin",
+      "grigory_levin"
+    ]
+  },
+  {
+    "id": "u_slava_inna",
+    "p1": "vyacheslav_kobzar",
+    "p2": "inna_malamud",
+    "divorced": true,
+    "children": [
+      "yulia_kobzar",
+      "maxim_kobzar"
+    ]
+  },
+  {
+    "id": "u_inna_khazanov",
+    "p1": "inna_malamud",
+    "p2": "alexander_khazanov",
+    "divorced": false,
+    "children": []
+  },
+  {
+    "id": "u_vadim_yulia",
+    "p1": "vadim_andreyev",
+    "p2": "yulia_kobzar",
+    "divorced": false,
+    "children": [
+      "idan",
+      "lian"
+    ]
+  },
+  {
+    "id": "u_maxim_yael",
+    "p1": "maxim_kobzar",
+    "p2": "yael_berger",
+    "divorced": false,
+    "children": []
+  },
+  {
+    "id": "u_sveta_alex",
+    "p1": "svetlana_shchukina",
+    "p2": "alexander_shchukin",
+    "children": [
+      "nikolai_shchukin",
+      "ilya_shchukin"
+    ]
+  },
+  {
+    "id": "u_boris_liliya",
+    "p1": "boris_levin",
+    "p2": "liliya_levin",
+    "children": [
+      "tanya_levin",
+      "anna_levin"
+    ]
+  },
+  {
+    "id": "u_mikhail_lyuba",
+    "p1": "mikhail_shub",
+    "p2": "lyuba_shub",
+    "children": [
+      "sasha_shub",
+      "gennady_shub"
+    ]
+  }
+]

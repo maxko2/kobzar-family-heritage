@@ -1,0 +1,341 @@
+{
+  "he": {
+    "dir": "rtl",
+    "title": "עץ המשפחה המורחבת · קובזר · ליטא · מלמוד · שוב · לוין",
+    "subtitle": "7 דורות ו-{N} כרטיסים מחוברים (1649 – 2026) · לחץ על כרטיס להארת קו הדם",
+    "searchPh": "🔍 חפש בן משפחה...",
+    "noResults": "לא נמצאו תוצאות",
+    "share": "שתף למשפחה",
+    "suggestBtn": "הצע תיקון / ייעול",
+    "copied": "הקישור הועתק! ניתן להדביק ולשלוח בווטסאפ",
+    "tabs": {
+      "visual": "🌳 עץ ויזואלי",
+      "list": "👨‍👩‍👧‍👦 כל הדורות ({N})",
+      "gallery": "🖼️ תמונות ומצבות",
+      "doc1942": "📜 מסמך 1942",
+      "history": "🏛️ שושלות וציר זמן"
+    },
+    "mtabs": {
+      "visual": "עץ",
+      "list": "דורות",
+      "gallery": "תמונות",
+      "doc1942": "1942",
+      "history": "שושלות"
+    },
+    "legend": [
+      [
+        "kobzar",
+        "קובזר (אוקראינה)"
+      ],
+      [
+        "lithuania",
+        "לנה קובזר (ליטא)"
+      ],
+      [
+        "malamud",
+        "מלמוד (שנדרובקה/גר\"ס)"
+      ],
+      [
+        "shub",
+        "שוב (ביחוב/שצ'דרין/ניילבן)"
+      ],
+      [
+        "levin",
+        "ענף ברוניה ומיטיה לוין"
+      ]
+    ],
+    "centerMe": "🌳 הצג את כל העץ",
+    "layersBtn": "🗂️ הסתר/הצג ענפים",
+    "layersTitle": "בחר ענפים להצגה (או לחץ ▾ על כרטיס לקיפול צאצאים):",
+    "showAllBtn": "👁️ הצג הכל",
+    "clearHi": "✕ נקה הדגשה",
+    "newBadge": "✨ חדש",
+    "insp": {
+      "spouse": "💍 בן / בת זוג",
+      "formerSpouse": "💔 נישואים קודמים",
+      "parents": "⬆️ הורים",
+      "kids": "⬇️ ילדים",
+      "sibs": "↔️ אחים ואחיות",
+      "years": "📅 תקופת חיים:",
+      "place": "📍 אזור / מסלול:",
+      "bio": "📖 סיפור חיים וממצאים",
+      "photo": "🖼️ צילום מצבה / מסמך / תמונה (לחץ להגדלה)",
+      "source": "🔎 מקור תיעודי:",
+      "viewRec": "לצפייה ברשומה המקורית ↗"
+    },
+    "gens": {
+      "1": "דור 1 · שורשי השושלות (1649 – ~1840)",
+      "2": "דור 2 · שלהי המאה ה-19 (~1860–1880)",
+      "3": "דור 3 · ראשית המאה ה-20 ומלחה\"ע ה-2",
+      "4": "דור 4 · דור ותיקי המאה ה-20",
+      "5": "דור 5 · דור הביניים (שנות ה-60–70)",
+      "6": "דור 6 · דור הצעירים (שנות ה-80–90)",
+      "7": "דור 7 · דור ההמשך (2022–2026)"
+    },
+    "galTitle": "🖼️ גלריית מצבות המשפחה, מסמכי ארכיון מקוריים ותמונות היסטוריות",
+    "galDesc": "לחץ על כל תמונה להגדלה במסך מלא. כולל צילום דיוקן של ניק שרי (חיפה), צילומי המצבות של בוריס וציליה שוב (חיפה) ומיכאל שוב (פתח תקווה), סריקת המיקרופילם מ-1942, דף העד מ-1996, מדריך סטבלב 1913 (עם רשומת 'מלמוד'), צילום ארכיון אלי ארנבורג (שצ'דרין/פנסילבניה), ותמונות היסטוריות של הקובזרים, ליטא, ביחוב, שצ'דרין, סטבלב וסימפרופול.",
+    "fb": {
+      "title": "✏️ הצעת תיקון, הוספה או ייעול",
+      "cardBtn": "✏️ הצע תיקון / הוסף פרטים לכרטיסייה זו",
+      "editShort": "✏️ תקן",
+      "targetLbl": "על מה הפנייה?",
+      "optGeneral": "💡 הצעת ייעול כללית לאתר",
+      "optNewPerson": "➕ הוספת בן / בת משפחה חדש/ה לעץ",
+      "groupPeople": "👤 תיקון פרטים בכרטיסייה קיימת",
+      "fieldLbl": "איזה שדה לתקן / להשלים?",
+      "fields": {
+        "name": "שם / איות",
+        "years": "שנות לידה / פטירה",
+        "flag": "מקום / עיר / מסלול",
+        "role": "תפקיד / קרבה",
+        "bio": "סיפור חיים וביוגרפיה",
+        "relations": "קשרים משפחתיים (הורים / בן זוג / ילדים)",
+        "photo": "תמונה / מצבה / מקור",
+        "other": "אחר"
+      },
+      "currentLbl": "מה רשום כרגע בכרטיסייה:",
+      "emptyVal": "(לא צוין)",
+      "suggLbl": "מה התיקון, התוספת או הצעת הייעול?",
+      "suggPh": "למשל: שנת הלידה המדויקת היא..., שם הנעורים הוא..., נא להוסיף את הילדים...",
+      "senderLbl": "שמך (שנדע מי שלח)",
+      "senderPh": "למשל: דוד / סבטלנה",
+      "contactLbl": "טלפון או מייל לחזרה (אופציונלי)",
+      "contactPh": "050-... או אימייל",
+      "submitDirect": "📨 שלח תיקון",
+      "submitEmail": "📧 שלח באימייל",
+      "sending": "שולח...",
+      "waBtn": "💬 ווטסאפ",
+      "copyBtn": "📋 העתק",
+      "sentOk": "✅ תודה רבה! ההצעה נשלחה ונרשמה אוטומטית בגיליון התיקונים ובמייל.",
+      "sentEmailFallback": "📧 נפתחה טיוטת אימייל מוכנה לשליחה (ניתן גם לשלוח בווטסאפ או להעתיק).",
+      "copiedMsg": "✅ טקסט ההצעה הועתק ללוח!",
+      "needText": "נא לכתוב את פרטי התיקון או ההצעה לפני השליחה."
+    }
+  },
+  "ru": {
+    "dir": "ltr",
+    "title": "Родословное древо: Кобзарь · Литва · Маламуд · Шуб · Левин",
+    "subtitle": "7 поколений и {N} карточек на древе (1649 – 2026) · Нажмите на карточку, чтобы подсветить ветвь",
+    "searchPh": "🔍 Поиск родственника...",
+    "noResults": "Ничего не найдено",
+    "share": "Поделиться",
+    "suggestBtn": "Предложить правку",
+    "copied": "Ссылка скопирована! Можно отправить в WhatsApp",
+    "tabs": {
+      "visual": "🌳 Визуальное древо",
+      "list": "👨‍👩‍👧‍👦 Все поколения ({N})",
+      "gallery": "🖼️ Фото и памятники",
+      "doc1942": "📜 Список 1942 г.",
+      "history": "🏛️ Династии и хронология"
+    },
+    "mtabs": {
+      "visual": "Древо",
+      "list": "Люди",
+      "gallery": "Фото",
+      "doc1942": "1942",
+      "history": "История"
+    },
+    "legend": [
+      [
+        "kobzar",
+        "Кобзарь (Украина)"
+      ],
+      [
+        "lithuania",
+        "Елена Кобзарь (Литва)"
+      ],
+      [
+        "malamud",
+        "Маламуд (Шендеровка/ГРЭС)"
+      ],
+      [
+        "shub",
+        "Шуб (Быхов/Щедрин/Найлебен)"
+      ],
+      [
+        "levin",
+        "Ветвь Брони и Мити Левиных"
+      ]
+    ],
+    "centerMe": "🌳 Показать всё древо",
+    "layersBtn": "🗂️ Скрыть/показать ветви",
+    "layersTitle": "Видимость ветвей (или нажмите ▾ на карточке для сворачивания):",
+    "showAllBtn": "👁️ Показать все",
+    "clearHi": "✕ Сбросить подсветку",
+    "newBadge": "✨ Новое",
+    "insp": {
+      "spouse": "💍 Супруг(а)",
+      "formerSpouse": "💔 Предыдущий брак",
+      "parents": "⬆️ Родители",
+      "kids": "⬇️ Дети",
+      "sibs": "↔️ Братья и сёстры",
+      "years": "📅 Годы жизни:",
+      "place": "📍 Места:",
+      "bio": "📖 Биография и архивные находки",
+      "photo": "🖼️ Фото памятника / документа (нажмите для увеличения)",
+      "source": "🔎 Источник:",
+      "viewRec": "Открыть архивную запись ↗"
+    },
+    "gens": {
+      "1": "Поколение 1 · Истоки родов (1649 – ~1840)",
+      "2": "Поколение 2 · Конец XIX века (~1860–1880)",
+      "3": "Поколение 3 · Начало XX века и ВОВ",
+      "4": "Поколение 4 · Старшее поколение XX века",
+      "5": "Поколение 5 · Среднее поколение (1960–70-е)",
+      "6": "Поколение 6 · Молодое поколение (1980–90-е)",
+      "7": "Поколение 7 · Новое поколение (2022–2026)"
+    },
+    "galTitle": "🖼️ Галерея семейных памятников, архивных сканов и исторических фото",
+    "galDesc": "Нажмите на любое изображение для просмотра на весь экран: портрет Ника Шери (Хайфа), реальные фотографии памятников Бориса и Цили Шуб (Хайфа) и Михаила Шуба (Петах-Тиква), микрофильм эвакуации 1942 г., лист показаний 1996 г., скан справочника Стеблева 1913 г. (с записью «Маламудъ»), архивное фото Эли Эренбурга (Щедрин/США), а также фото кобзарей, Вильнюса, Быхова, Щедрина, Стеблева и Симферополя.",
+    "fb": {
+      "title": "✏️ Предложить правку или улучшение",
+      "cardBtn": "✏️ Предложить правку для этой карточки",
+      "editShort": "✏️ Править",
+      "targetLbl": "К чему относится сообщение?",
+      "optGeneral": "💡 Общее предложение по сайту",
+      "optNewPerson": "➕ Добавить нового родственника на древо",
+      "groupPeople": "👤 Исправить существующую карточку",
+      "fieldLbl": "Какое поле исправить / дополнить?",
+      "fields": {
+        "name": "Имя / написание",
+        "years": "Годы жизни / даты",
+        "flag": "Места / города",
+        "role": "Роль / родство",
+        "bio": "Биография и подробности",
+        "relations": "Родственные связи (родители / супруг / дети)",
+        "photo": "Фото / памятник / источник",
+        "other": "Другое"
+      },
+      "currentLbl": "Текущее значение в карточке:",
+      "emptyVal": "(не указано)",
+      "suggLbl": "Ваше исправление или дополнение:",
+      "suggPh": "Например: точная дата рождения..., девичья фамилия..., добавить детей...",
+      "senderLbl": "Ваше имя",
+      "senderPh": "Например: Светлана / Борис",
+      "contactLbl": "Телефон или email (необязательно)",
+      "contactPh": "Телефон или email",
+      "submitDirect": "📨 Отправить правку",
+      "submitEmail": "📧 Отправить по email",
+      "sending": "Отправка...",
+      "waBtn": "💬 WhatsApp",
+      "copyBtn": "📋 Копировать",
+      "sentOk": "✅ Спасибо! Правка отправлена и записана в журнал обновлений.",
+      "sentEmailFallback": "📧 Открыто готовое письмо для отправки (также можно отправить в WhatsApp или скопировать).",
+      "copiedMsg": "✅ Текст правки скопирован!",
+      "needText": "Пожалуйста, напишите текст правки перед отправкой."
+    }
+  },
+  "en": {
+    "dir": "ltr",
+    "title": "Extended Family Tree: Kobzar · Lithuania · Malamud · Shub · Levin",
+    "subtitle": "7 Generations & {N} Connected Cards (1649 – 2026) · Tap any card to trace bloodline",
+    "searchPh": "🔍 Search relative...",
+    "noResults": "No matches found",
+    "share": "Share Tree",
+    "suggestBtn": "Suggest Edit",
+    "copied": "Link copied! Paste anywhere to share",
+    "tabs": {
+      "visual": "🌳 Visual Tree",
+      "list": "👨‍👩‍👧‍👦 All Generations ({N})",
+      "gallery": "🖼️ Photos & Graves",
+      "doc1942": "📜 1942 Ledger",
+      "history": "🏛️ Dynasties & Timeline"
+    },
+    "mtabs": {
+      "visual": "Tree",
+      "list": "People",
+      "gallery": "Photos",
+      "doc1942": "1942",
+      "history": "History"
+    },
+    "legend": [
+      [
+        "kobzar",
+        "Kobzar (Ukraine)"
+      ],
+      [
+        "lithuania",
+        "Lena Kobzar (Lithuania)"
+      ],
+      [
+        "malamud",
+        "Malamud (Shenderovka/GRES)"
+      ],
+      [
+        "shub",
+        "Shub (Bykhov/Shchedrin/Crimea)"
+      ],
+      [
+        "levin",
+        "Bronya & Mitya Levin Branch"
+      ]
+    ],
+    "centerMe": "🌳 Fit Full Tree",
+    "layersBtn": "🗂️ Show/Hide Branches",
+    "layersTitle": "Toggle branches (or tap ▾ on any parent card to collapse):",
+    "showAllBtn": "👁️ Show All",
+    "clearHi": "✕ Clear Highlight",
+    "newBadge": "✨ New",
+    "insp": {
+      "spouse": "💍 Spouse",
+      "formerSpouse": "💔 Former Marriage",
+      "parents": "⬆️ Parents",
+      "kids": "⬇️ Children",
+      "sibs": "↔️ Siblings",
+      "years": "📅 Life Dates:",
+      "place": "📍 Places:",
+      "bio": "📖 Biography & Archival Discoveries",
+      "photo": "🖼️ Gravestone / Archival Photo (tap to zoom)",
+      "source": "🔎 Archival Source:",
+      "viewRec": "Open Original Record ↗"
+    },
+    "gens": {
+      "1": "Generation 1 · Ancestral Roots (1649 – ~1840)",
+      "2": "Generation 2 · Late 19th Century (~1860–1880)",
+      "3": "Generation 3 · Early 20th Century & WWII",
+      "4": "Generation 4 · 20th-Century Grandparents & Siblings",
+      "5": "Generation 5 · Middle Generation (1960s–70s)",
+      "6": "Generation 6 · Younger Adult Generation (1980s–90s)",
+      "7": "Generation 7 · Youngest Generation (2022–2026)"
+    },
+    "galTitle": "🖼️ Family Gravestones, Original Archival Scans & Historical Photos",
+    "galDesc": "Tap any image to view full screen: Nick Sheri's portrait (Haifa), photographs of Boris & Tsilya Shub's gravestone (Haifa) and Mikhail Shub's gravestone (Petah Tikva), the 1942 evacuation microfilm, 1996 Yad Vashem testimony, 1913 Stebliv directory scan (listing 'Malamud'), Eli Erenburg (Shchedrin/PA) archive photo, Ukrainian Kobzars, Lithuania, Bykhov, Shchedrin, Stebliv, and Simferopol.",
+    "fb": {
+      "title": "✏️ Suggest a Correction or Improvement",
+      "cardBtn": "✏️ Suggest an Edit for This Card",
+      "editShort": "✏️ Fix",
+      "targetLbl": "What is this about?",
+      "optGeneral": "💡 General Site Suggestion / Feedback",
+      "optNewPerson": "➕ Add a New Relative to the Tree",
+      "groupPeople": "👤 Edit an Existing Relative's Card",
+      "fieldLbl": "Which field should be updated?",
+      "fields": {
+        "name": "Name / Spelling",
+        "years": "Birth / Death Dates",
+        "flag": "Places / Locations",
+        "role": "Role / Relationship",
+        "bio": "Biography & Story",
+        "relations": "Family Links (Parents / Spouse / Children)",
+        "photo": "Photo / Gravestone / Source",
+        "other": "Other"
+      },
+      "currentLbl": "Currently shown on card:",
+      "emptyVal": "(not specified)",
+      "suggLbl": "Suggested correction or details:",
+      "suggPh": "e.g., Exact birth year is..., maiden name was..., please add children...",
+      "senderLbl": "Your Name",
+      "senderPh": "e.g., Dina / Boris",
+      "contactLbl": "Phone or Email (optional)",
+      "contactPh": "Phone or email",
+      "submitDirect": "📨 Submit Suggestion",
+      "submitEmail": "📧 Send via Email",
+      "sending": "Sending...",
+      "waBtn": "💬 WhatsApp",
+      "copyBtn": "📋 Copy",
+      "sentOk": "✅ Thank you! Your suggestion was sent and logged automatically.",
+      "sentEmailFallback": "📧 Opened a pre-filled email draft (you can also send via WhatsApp or copy).",
+      "copiedMsg": "✅ Suggestion copied to clipboard!",
+      "needText": "Please describe your correction or suggestion before sending."
+    }
+  }
+}

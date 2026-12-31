@@ -1,0 +1,115 @@
+[
+  {
+    "parent": "kobzar_roots",
+    "children": [
+      "kobzar_parents"
+    ]
+  },
+  {
+    "parent": "kobzar_parents",
+    "children": [
+      "alexander_kobzar"
+    ]
+  },
+  {
+    "parent": "lithuania_roots",
+    "children": [
+      "lena_parents"
+    ]
+  },
+  {
+    "parent": "lena_parents",
+    "children": [
+      "lena_kobzar"
+    ]
+  },
+  {
+    "parent": "malamud_roots",
+    "children": [
+      "moisey_malamud"
+    ]
+  },
+  {
+    "parent": "tsil_malamud",
+    "children": [
+      "moisey_malamud"
+    ]
+  },
+  {
+    "parent": "pavel_radetsky",
+    "children": [
+      "etya_radetskaya"
+    ]
+  },
+  {
+    "parent": "dina_sheri",
+    "children": [
+      "nick_sheri"
+    ]
+  },
+  {
+    "parent": "bykhov_shchedrin_roots",
+    "children": [
+      "bykhov_cousins"
+    ]
+  },
+  {
+    "parent": "betzalel",
+    "children": [
+      "khaya_shub"
+    ]
+  },
+  {
+    "parent": "erenburg_shchedrin_roots",
+    "children": [
+      "shaya",
+      "erenburg_shchedrin_branches"
+    ]
+  },
+  {
+    "parent": "shaya",
+    "children": [
+      "sara_shub",
+      "shaya_philadelphia"
+    ]
+  },
+  {
+    "parent": "tanya_levin",
+    "children": [
+      "rita",
+      "yaniv"
+    ]
+  },
+  {
+    "parent": "anna_levin",
+    "children": [
+      "yossi"
+    ]
+  },
+  {
+    "parent": "ira_maryasin",
+    "children": [
+      "aleksei_lyosha",
+      "vladik"
+    ]
+  },
+  {
+    "parent": "aleksei_lyosha",
+    "children": [
+      "lyosha_7_children"
+    ]
+  },
+  {
+    "parent": "vladik",
+    "children": [
+      "vladik_daughter"
+    ]
+  },
+  {
+    "parent": "grigory_levin",
+    "children": [
+      "maxim_levin",
+      "vadim_levin"
+    ]
+  }
+]
